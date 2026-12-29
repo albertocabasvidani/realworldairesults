@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context — Real World AI Results</title>
+  <meta name="description" content="Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions. Verified impact: 475 employees opened 1,948 dedicated code channels in a single day in December 2026.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://realworldairesults.com/cases/slack-speck-internal-coding-agent/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Real World AI Results — Latest case studies" href="../../feed.xml">
+  <link rel="describedby" href="../../llms.txt">
+  <meta property="article:published_time" content="2026-12-09">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Real World AI Results">
+  <meta property="og:title" content="Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context — Real World AI Results">
+  <meta property="og:description" content="Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions. Verified impact: 475 employees opened 1,948 dedicated code channels in a single day in December 2026.">
+  <meta property="og:url" content="https://realworldairesults.com/cases/slack-speck-internal-coding-agent/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context — Real World AI Results">
+  <meta name="twitter:description" content="Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions. Verified impact: 475 employees opened 1,948 dedicated code channels in a single day in December 2026.">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/slack-speck-internal-coding-agent/#article","headline":"Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context","name":"Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context","description":"Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions.","abstract":"Slack (Enterprise Software & SaaS, Software Engineering): 475 employees opened 1,948 dedicated code channels in a single day in December 2026","url":"https://realworldairesults.com/cases/slack-speck-internal-coding-agent/","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/slack-speck-internal-coding-agent/"},"about":[{"@type":"Organization","name":"Slack"},{"@type":"Thing","name":"Enterprise Software & SaaS","url":"https://realworldairesults.com/sectors/enterprise-software-and-saas/"},{"@type":"Thing","name":"Software Engineering","url":"https://realworldairesults.com/departments/software-engineering/"}],"articleSection":"Enterprise Software & SaaS","keywords":"Enterprise Software & SaaS, Software Engineering, Engineering Velocity, slack-agent, speck, coding-agents, channel-per-task, collaboration","citation":[{"@type":"CreativeWork","name":"Slack Engineering — Speck: We moved the agent, not the work","url":"https://slack.engineering/speck-we-moved-the-agent-not-the-work/"}],"isBasedOn":["https://slack.engineering/speck-we-moved-the-agent-not-the-work/"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Enterprise Software & SaaS","item":"https://realworldairesults.com/sectors/enterprise-software-and-saas/"},{"@type":"ListItem","position":4,"name":"Slack","item":"https://realworldairesults.com/cases/slack-speck-internal-coding-agent/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../" aria-label="Real World AI Results — Home">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span class="brand-text">
+          <strong>Real World AI Results</strong>
+          <span>Primary-source archive</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../../">Case Studies</a>
+        <a href="../../sectors/">Sectors</a>
+        <a href="../../departments/">Departments</a>
+        <a href="../../methodology/">Methodology</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="article-main">
+    <div class="container article-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../sectors/">Sectors</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../sectors/enterprise-software-and-saas/">Enterprise Software &amp; SaaS</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Slack</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="article-badges">
+          <a class="badge badge-sector" href="../../sectors/enterprise-software-and-saas/">Enterprise Software &amp; SaaS</a>
+          <a class="badge badge-dept" href="../../departments/software-engineering/">Software Engineering</a>
+          <span class="badge badge-impact">Engineering Velocity</span>
+        </div>
+        <p class="article-company">Slack</p>
+        <h1>Speck: Moving the Coding Agent Into Slack Instead of Relaying Context</h1>
+        <p class="article-lead">Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions.</p>
+
+        <div class="article-meta-row">
+          <div class="article-meta">
+            <span>Source date: <time datetime="2026-12-09">Dec 9, 2026</time></span>
+            <span aria-hidden="true">·</span>
+            <span>5 min read</span>
+          </div>
+          <button type="button" class="btn-copy" id="copy-link-btn" data-url="https://realworldairesults.com/cases/slack-speck-internal-coding-agent/">Copy link</button>
+          <span id="copy-feedback" class="sr-only" aria-live="polite"></span>
+        </div>
+      </header>
+
+      <section class="highlight-box" aria-label="Verified key outcome">
+        <span class="highlight-kicker">Verified key outcome from primary source</span>
+        <p class="highlight-text">475 employees opened 1,948 dedicated code channels in a single day in December 2026</p>
+      </section>
+
+      <section class="glance-box" aria-labelledby="glance-heading">
+        <h2 id="glance-heading">At a Glance: Key Takeaways</h2>
+        <p class="glance-answer"><strong>Slack</strong> — Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions. <strong>Verified key outcome:</strong> 475 employees opened 1,948 dedicated code channels in a single day in December 2026.</p>
+        <dl class="glance-facts">
+          <div><dt>Company</dt><dd>Slack</dd></div>
+          <div><dt>Sector</dt><dd><a href="../../sectors/enterprise-software-and-saas/">Enterprise Software &amp; SaaS</a></dd></div>
+          <div><dt>Department</dt><dd><a href="../../departments/software-engineering/">Software Engineering</a></dd></div>
+          <div><dt>Impact area</dt><dd>Engineering Velocity</dd></div>
+          <div><dt>Tools &amp; models</dt><dd>Speck (Slack internal AI agent), Agent SDK, Slack Channels &amp; MCP, Jira</dd></div>
+          <div><dt>Primary source date</dt><dd><time datetime="2026-12-09">Dec 9, 2026</time></dd></div>
+        </dl>
+        <h3>Verified results reported by the primary source</h3>
+        <ul class="bullet-list glance-results">
+          <li>Reached alpha release in roughly 3 months by building on an existing agent SDK.</li>
+          <li>Rapid internal adoption: on a single day in December 2026, 475 Slack employees opened 1,948 code channels.</li>
+          <li>Replaced fragmented copy-pasting across threads and terminals with a single shareable task link and history.</li>
+        </ul>
+      </section>
+
+      <nav class="toc" aria-labelledby="toc-heading">
+        <h2 id="toc-heading" class="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#initial-problem">Initial problem</a></li>
+          <li><a href="#workflow-architecture">Workflow &amp; architecture</a></li>
+          <li><a href="#tools-models">Tools &amp; models used</a></li>
+          <li><a href="#verified-results">Verified results</a></li>
+          <li><a href="#lessons-learned">Lessons learned</a></li>
+          <li><a href="#primary-sources">Primary sources &amp; citation</a></li>
+        </ol>
+      </nav>
+
+      <div class="article-body">
+        <section class="detail-section" id="initial-problem">
+          <h2>Initial Problem</h2>
+          <p>Terminal coding agents forced engineers to manually copy customer reports, Slack replies, and Jira tickets into local terminals, then relay agent questions back to teammates in Slack.</p>
+        </section>
+
+        <section class="detail-section" id="workflow-architecture">
+          <h2>Workflow &amp; Architecture</h2>
+          <p>Using an existing agent SDK (reaching alpha in ~3 months without writing a custom agent loop), Slack moved the agent directly into Slack with a &#39;one channel per task&#39; pattern. Speck reads the shared thread, collaborates with teammates in place, executes code changes, and archives the channel once shipped.</p>
+        </section>
+
+        <section class="detail-section" id="tools-models">
+          <h2>Tools &amp; Models Used</h2>
+          <ul class="tools-list">
+            <li>Speck (Slack internal AI agent)</li>
+            <li>Agent SDK</li>
+            <li>Slack Channels &amp; MCP</li>
+            <li>Jira</li>
+          </ul>
+        </section>
+
+        <section class="detail-section" id="verified-results">
+          <h2>Verified Results</h2>
+          <ul class="bullet-list">
+            <li>Reached alpha release in roughly 3 months by building on an existing agent SDK.</li>
+            <li>Rapid internal adoption: on a single day in December 2026, 475 Slack employees opened 1,948 code channels.</li>
+            <li>Replaced fragmented copy-pasting across threads and terminals with a single shareable task link and history.</li>
+          </ul>
+        </section>
+
+        <section class="detail-section" id="lessons-learned">
+          <h2>Lessons Learned</h2>
+          <ul class="bullet-list">
+            <li>Move the agent to where team collaboration already happens instead of making humans act as message relays.</li>
+            <li>One channel per task keeps context bounded, auditable, and easy to archive on completion.</li>
+          </ul>
+        </section>
+
+        <section class="detail-section sources-section" id="primary-sources">
+          <h2>Primary Sources &amp; Citation</h2>
+          <p class="citation-note">This case study summarizes Slack's own published account, dated <time datetime="2026-12-09">Dec 9, 2026</time>. Every figure above is taken from this primary source; nothing is estimated. Check the original for full context:</p>
+          <ul class="sources-list">
+            <li><a href="https://slack.engineering/speck-we-moved-the-agent-not-the-work/" target="_blank" rel="noopener noreferrer">Slack Engineering — Speck: We moved the agent, not the work ↗</a> <span class="source-url">https://slack.engineering/speck-we-moved-the-agent-not-the-work/</span></li>
+          </ul>
+          <p class="citation-suggest"><strong>How to cite this summary:</strong> <cite>Real World AI Results. “Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context.” https://realworldairesults.com/cases/slack-speck-internal-coding-agent/</cite></p>
+        </section>
+
+        <div class="article-tags" aria-label="Tags">
+          <a class="tag-link" href="../../?tag=slack-agent">#slack-agent</a>
+          <a class="tag-link" href="../../?tag=speck">#speck</a>
+          <a class="tag-link" href="../../?tag=coding-agents">#coding-agents</a>
+          <a class="tag-link" href="../../?tag=channel-per-task">#channel-per-task</a>
+          <a class="tag-link" href="../../?tag=collaboration">#collaboration</a>
+        </div>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related Case Studies</h2>
+        <p class="related-hubs">More in this sector: <a href="../../sectors/enterprise-software-and-saas/">Enterprise Software &amp; SaaS AI case studies</a> (15 case studies) · More in this department: <a href="../../departments/software-engineering/">Software Engineering AI case studies</a> (34 case studies)</p>
+        <div class="cases-grid related-grid">
+      <article class="case-card"
+        data-company="zapier"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,coding-agents,sidekick,merge-requests,graduated-autonomy"
+        data-date="2026-11-30"
+        data-search="zapier personal software factories for every engineer with sidekick zapier engineers run personal software factories pairing sidekick (context capture, job queue, learned rules) with coding agent harnesses to turn specs and prototypes into reviewed draft mrs. 1 epic, 16 stacked draft mrs &amp; 19 design questions resolved in ~2 hours from a prototype enterprise software &amp; saas software engineering engineering velocity software-factory coding-agents sidekick merge-requests graduated-autonomy sidekick (zapier) sidekick ingestions coding agent harness (cloving) shared team skills">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-11-30">Nov 30, 2026</time>
+        </div>
+        <p class="card-company">Zapier</p>
+        <h2 class="card-title"><a href="../zapier-software-factory-engineers/">Personal Software Factories for Every Engineer with Sidekick</a></h2>
+        <p class="card-summary">Zapier engineers run personal software factories pairing Sidekick (context capture, job queue, learned rules) with coding agent harnesses to turn specs and prototypes into reviewed draft MRs.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">1 epic, 16 stacked draft MRs &amp; 19 design questions resolved in ~2 hours from a prototype</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../zapier-software-factory-engineers/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="skai"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="autonomous-agents,pull-requests,ci-pass-rate,infrastructure,teamwork"
+        data-date="2026-12-16"
+        data-search="skai skai&#39;s autonomous engineering agent platform: 75% prs merged without regression skai&#39;s infrastructure and ai team launched an internal autonomous engineering agent platform, growing agent-authored code changes from ~1% to 12% with a 75% regression-free merge rate. 75% of agent prs merged without regression; 60% pass ci on first attempt; code share 1% → 12% enterprise software &amp; saas software engineering engineering velocity autonomous-agents pull-requests ci-pass-rate infrastructure teamwork skai internal autonomous agent platform automated ci checks &amp; pr review">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-16">Dec 16, 2026</time>
+        </div>
+        <p class="card-company">Skai</p>
+        <h2 class="card-title"><a href="../skai-akai-autonomous-engineering-agents/">Skai&#39;s Autonomous Engineering Agent Platform: 75% PRs Merged Without Regression</a></h2>
+        <p class="card-summary">Skai&#39;s Infrastructure and AI team launched an internal autonomous engineering agent platform, growing agent-authored code changes from ~1% to 12% with a 75% regression-free merge rate.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">75% of agent PRs merged without regression; 60% pass CI on first attempt; code share 1% → 12%</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../skai-akai-autonomous-engineering-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="hubspot"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="dev-containers,vms,agent-infrastructure,multi-agent,devex"
+        data-date="2026-12-10"
+        data-search="hubspot giving agents a real computer: dev containers and vms at hubspot hubspot engineering built persistent dev-container and vm infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation. persistent vm/container sandboxes supporting multi-agent conversations with suspend/resume enterprise software &amp; saas software engineering engineering velocity dev-containers vms agent-infrastructure multi-agent devex hubspot dev containers suspendable virtual machines multi-agent workspace runtime">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">HubSpot</p>
+        <h2 class="card-title"><a href="../hubspot-dev-containers-for-agents/">Giving Agents a Real Computer: Dev Containers and VMs at HubSpot</a></h2>
+        <p class="card-summary">HubSpot Engineering built persistent dev-container and VM infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Persistent VM/container sandboxes supporting multi-agent conversations with suspend/resume</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../hubspot-dev-containers-for-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="teamhood"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="product-rebuild,agent-roles,quality-gates,lean-team,saas"
+        data-date="2026-12-10"
+        data-search="teamhood 300 brutal days later: rebuilding teamhood v2 in 180 days with 10+ agent roles saas company teamhood documented its candid 300-day transformation from a 15-person team to 5 humans running 10+ specialized agent roles and strict quality gates to build teamhood v2 in 180 days. built full enterprise teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff) enterprise software &amp; saas software engineering engineering velocity product-rebuild agent-roles quality-gates lean-team saas 10+ specialized ai agent roles automated quality gates teamhood v2 delivery stack">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Teamhood</p>
+        <h2 class="card-title"><a href="../teamhood-300-days-agentic-product-company/">300 Brutal Days Later: Rebuilding Teamhood v2 in 180 Days with 10+ Agent Roles</a></h2>
+        <p class="card-summary">SaaS company Teamhood documented its candid 300-day transformation from a 15-person team to 5 humans running 10+ specialized agent roles and strict quality gates to build Teamhood v2 in 180 days.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Built full enterprise Teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../teamhood-300-days-agentic-product-company/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="salesforce"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="voice-agents,agentforce,testing-bottlenecks,ai-assisted-dev,scaling"
+        data-date="2026-12-03"
+        data-search="salesforce how writing less code accelerated agentforce voice engineering by 10× salesforce&#39;s agentforce voice team overcame production deployment bottlenecks—where fewer than 10 customers were live in june 2026—by redesigning testing and ai-assisted development to eliminate troubleshooting drag. 10× engineering acceleration by eliminating voice-agent production testing bottlenecks enterprise software &amp; saas software engineering engineering velocity voice-agents agentforce testing-bottlenecks ai-assisted-dev scaling agentforce voice platform ai-assisted development workflows conversational testing harnesses">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Salesforce</p>
+        <h2 class="card-title"><a href="../salesforce-agentforce-voice-10x-engineering/">How Writing Less Code Accelerated Agentforce Voice Engineering by 10×</a></h2>
+        <p class="card-summary">Salesforce&#39;s Agentforce Voice team overcame production deployment bottlenecks—where fewer than 10 customers were live in June 2026—by redesigning testing and AI-assisted development to eliminate troubleshooting drag.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">10× engineering acceleration by eliminating voice-agent production testing bottlenecks</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../salesforce-agentforce-voice-10x-engineering/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="replit"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="agent-swarms,replit-missions,billing,api,formal-verification"
+        data-date="2026-12-21"
+        data-search="replit replit missions: agent swarms to rebuild billing and ship an admin api replit deployed coordinated ai agent swarms via replit missions to build an in-house billing system (avoiding a 7-figure vendor cost) and ship 73 admin api endpoints in 27 hours. 73 admin api endpoints in 27 hours (vs 3 weeks) &amp; in-house billing replacing 7-figure/yr vendor developer tools &amp; cloud software engineering engineering velocity agent-swarms replit-missions billing api formal-verification replit missions ai agent swarms slack (human-in-the-loop) github pull requests">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">Replit</p>
+        <h2 class="card-title"><a href="../replit-missions-billing-admin-api/">Replit Missions: Agent Swarms to Rebuild Billing and Ship an Admin API</a></h2>
+        <p class="card-summary">Replit deployed coordinated AI agent swarms via Replit Missions to build an in-house billing system (avoiding a 7-figure vendor cost) and ship 73 Admin API endpoints in 27 hours.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">73 Admin API endpoints in 27 hours (vs 3 weeks) &amp; in-house billing replacing 7-figure/yr vendor</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../replit-missions-billing-admin-api/">Read case →</a>
+        </div>
+      </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Real World AI Results</strong>
+        <p>A curated directory of real-world company case studies on improving operations with AI. Verified primary sources only—zero hype, zero invented metrics.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Case archive</a>
+        <a href="../../sectors/">Browse by sector</a>
+        <a href="../../departments/">Browse by department</a>
+        <a href="../../methodology/">Methodology</a>
+        <a href="../../feed.xml">RSS feed</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Real World AI Results — Curated by Alberto Cabas Vidani</span>
+      <span>Last updated: Dec 23, 2026</span>
+    </div>
+  </footer>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

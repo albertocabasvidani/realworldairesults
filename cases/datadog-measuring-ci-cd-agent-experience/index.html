@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP — Real World AI Results</title>
+  <meta name="description" content="Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency. Verified impact: Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Real World AI Results — Latest case studies" href="../../feed.xml">
+  <link rel="describedby" href="../../llms.txt">
+  <meta property="article:published_time" content="2026-12-17">
+  <meta property="article:modified_time" content="2026-12-17">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Real World AI Results">
+  <meta property="og:title" content="Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP — Real World AI Results">
+  <meta property="og:description" content="Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency. Verified impact: Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22.">
+  <meta property="og:url" content="https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP — Real World AI Results">
+  <meta name="twitter:description" content="Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency. Verified impact: Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22.">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/#article","headline":"Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP","name":"Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP","description":"Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency.","abstract":"Datadog (Developer Tools & Cloud, Software Engineering): Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s & cost $0.26 → $0.21–$0.22","url":"https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/"},"about":[{"@type":"Organization","name":"Datadog"},{"@type":"Thing","name":"Developer Tools & Cloud","url":"https://realworldairesults.com/sectors/developer-tools-and-cloud/"},{"@type":"Thing","name":"Software Engineering","url":"https://realworldairesults.com/departments/software-engineering/"}],"articleSection":"Developer Tools & Cloud","keywords":"Developer Tools & Cloud, Software Engineering, Engineering Velocity, mcp, ci-cd, claude-code, agent-experience, benchmarking","citation":[{"@type":"CreativeWork","name":"Datadog Engineering — How we measured whether our CI/CD tooling was ready for AI agents","url":"https://www.datadoghq.com/blog/engineering/measuring-agent-experience/"}],"isBasedOn":["https://www.datadoghq.com/blog/engineering/measuring-agent-experience/"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Developer Tools & Cloud","item":"https://realworldairesults.com/sectors/developer-tools-and-cloud/"},{"@type":"ListItem","position":4,"name":"Datadog","item":"https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../" aria-label="Real World AI Results — Home">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span class="brand-text">
+          <strong>Real World AI Results</strong>
+          <span>Primary-source archive</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../../">Case Studies</a>
+        <a href="../../sectors/">Sectors</a>
+        <a href="../../departments/">Departments</a>
+        <a href="../../methodology/">Methodology</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="article-main">
+    <div class="container article-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../sectors/">Sectors</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../sectors/developer-tools-and-cloud/">Developer Tools &amp; Cloud</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Datadog</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="article-badges">
+          <a class="badge badge-sector" href="../../sectors/developer-tools-and-cloud/">Developer Tools &amp; Cloud</a>
+          <a class="badge badge-dept" href="../../departments/software-engineering/">Software Engineering</a>
+          <span class="badge badge-impact">Engineering Velocity</span>
+        </div>
+        <p class="article-company">Datadog</p>
+        <h1>Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP</h1>
+        <p class="article-lead">Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency.</p>
+
+        <div class="article-meta-row">
+          <div class="article-meta">
+            <span>Source date: <time datetime="2026-12-17">Dec 17, 2026</time></span>
+            <span aria-hidden="true">·</span>
+            <span>5 min read</span>
+          </div>
+          <button type="button" class="btn-copy" id="copy-link-btn" data-url="https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/">Copy link</button>
+          <span id="copy-feedback" class="sr-only" aria-live="polite"></span>
+        </div>
+      </header>
+
+      <section class="highlight-box" aria-label="Verified key outcome">
+        <span class="highlight-kicker">Verified key outcome from primary source</span>
+        <p class="highlight-text">Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22</p>
+      </section>
+
+      <section class="glance-box" aria-labelledby="glance-heading">
+        <h2 id="glance-heading">At a Glance: Key Takeaways</h2>
+        <p class="glance-answer"><strong>Datadog</strong> — Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency. <strong>Verified key outcome:</strong> Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22.</p>
+        <dl class="glance-facts">
+          <div><dt>Company</dt><dd>Datadog</dd></div>
+          <div><dt>Sector</dt><dd><a href="../../sectors/developer-tools-and-cloud/">Developer Tools &amp; Cloud</a></dd></div>
+          <div><dt>Department</dt><dd><a href="../../departments/software-engineering/">Software Engineering</a></dd></div>
+          <div><dt>Impact area</dt><dd>Engineering Velocity</dd></div>
+          <div><dt>Tools &amp; models</dt><dd>Datadog Software Delivery MCP, Claude Code (Sonnet 4.6), 16-Task CI/CD Agent Benchmark</dd></div>
+          <div><dt>Primary source date</dt><dd><time datetime="2026-12-17">Dec 17, 2026</time></dd></div>
+        </dl>
+        <h3>Verified results reported by the primary source</h3>
+        <ul class="bullet-list glance-results">
+          <li>Pass rate increased from 11/16 (baseline without MCP) to 14/16 with Datadog&#39;s Software Delivery MCP.</li>
+          <li>Average task latency dropped from 45 seconds (baseline) to 39 seconds (restricted) and 34 seconds (unrestricted).</li>
+          <li>Average task cost dropped from $0.26 (baseline) to $0.21–$0.22 with MCP enabled.</li>
+        </ul>
+      </section>
+
+      <nav class="toc" aria-labelledby="toc-heading">
+        <h2 id="toc-heading" class="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#initial-problem">Initial problem</a></li>
+          <li><a href="#workflow-architecture">Workflow &amp; architecture</a></li>
+          <li><a href="#tools-models">Tools &amp; models used</a></li>
+          <li><a href="#verified-results">Verified results</a></li>
+          <li><a href="#lessons-learned">Lessons learned</a></li>
+          <li><a href="#primary-sources">Primary sources &amp; citation</a></li>
+        </ol>
+      </nav>
+
+      <div class="article-body">
+        <section class="detail-section" id="initial-problem">
+          <h2>Initial Problem</h2>
+          <p>Building MCP servers without empirical agent benchmarks risked investing in capabilities coding agents could already solve using standard CLI tools.</p>
+        </section>
+
+        <section class="detail-section" id="workflow-architecture">
+          <h2>Workflow &amp; Architecture</h2>
+          <p>Datadog ran a controlled 16-task CI/CD benchmark (Sonnet 4.6) comparing three configurations: baseline without Datadog&#39;s Software Delivery MCP (CI Visibility, Test Optimization, Deployment Gates, DORA Metrics), restricted MCP, and unrestricted MCP—tracking pass rate, rounded average cost, and latency.</p>
+        </section>
+
+        <section class="detail-section" id="tools-models">
+          <h2>Tools &amp; Models Used</h2>
+          <ul class="tools-list">
+            <li>Datadog Software Delivery MCP</li>
+            <li>Claude Code (Sonnet 4.6)</li>
+            <li>16-Task CI/CD Agent Benchmark</li>
+          </ul>
+        </section>
+
+        <section class="detail-section" id="verified-results">
+          <h2>Verified Results</h2>
+          <ul class="bullet-list">
+            <li>Pass rate increased from 11/16 (baseline without MCP) to 14/16 with Datadog&#39;s Software Delivery MCP.</li>
+            <li>Average task latency dropped from 45 seconds (baseline) to 39 seconds (restricted) and 34 seconds (unrestricted).</li>
+            <li>Average task cost dropped from $0.26 (baseline) to $0.21–$0.22 with MCP enabled.</li>
+          </ul>
+        </section>
+
+        <section class="detail-section" id="lessons-learned">
+          <h2>Lessons Learned</h2>
+          <ul class="bullet-list">
+            <li>Always test a baseline with your MCP disabled first—seeing what agents already solve reshapes tool roadmap priorities.</li>
+            <li>Well-designed MCP tools improve accuracy while simultaneously cutting token cost and latency.</li>
+          </ul>
+        </section>
+
+        <section class="detail-section sources-section" id="primary-sources">
+          <h2>Primary Sources &amp; Citation</h2>
+          <p class="citation-note">This case study summarizes Datadog's own published account, dated <time datetime="2026-12-17">Dec 17, 2026</time>. Every figure above is taken from this primary source; nothing is estimated. Check the original for full context:</p>
+          <ul class="sources-list">
+            <li><a href="https://www.datadoghq.com/blog/engineering/measuring-agent-experience/" target="_blank" rel="noopener noreferrer">Datadog Engineering — How we measured whether our CI/CD tooling was ready for AI agents ↗</a> <span class="source-url">https://www.datadoghq.com/blog/engineering/measuring-agent-experience/</span></li>
+          </ul>
+          <p class="citation-suggest"><strong>How to cite this summary:</strong> <cite>Real World AI Results. “Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP.” https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/</cite></p>
+        </section>
+
+        <div class="article-tags" aria-label="Tags">
+          <a class="tag-link" href="../../?tag=mcp">#mcp</a>
+          <a class="tag-link" href="../../?tag=ci-cd">#ci-cd</a>
+          <a class="tag-link" href="../../?tag=claude-code">#claude-code</a>
+          <a class="tag-link" href="../../?tag=agent-experience">#agent-experience</a>
+          <a class="tag-link" href="../../?tag=benchmarking">#benchmarking</a>
+        </div>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related Case Studies</h2>
+        <p class="related-hubs">More in this sector: <a href="../../sectors/developer-tools-and-cloud/">Developer Tools &amp; Cloud AI case studies</a> (17 case studies) · More in this department: <a href="../../departments/software-engineering/">Software Engineering AI case studies</a> (34 case studies)</p>
+        <div class="cases-grid related-grid">
+      <article class="case-card"
+        data-company="hostinger"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="parallel-agents,claude-code,postmortem,memory-management,pull-requests"
+        data-date="2026-12-02"
+        data-search="hostinger running parallel coding agents at hostinger: lessons from 198 pull requests hostinger shared an engineering postmortem from running 5–10 parallel claude code agents—shipping 198 prs while debugging unexpected oom kills and broken package installs. 198 pull requests shipped via 5–10 parallel claude code agents; diagnosed local oom bottlenecks developer tools &amp; cloud software engineering engineering velocity parallel-agents claude-code postmortem memory-management pull-requests claude code (5–10 parallel instances) local dev workstations system memory diagnostics">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-02">Dec 2, 2026</time>
+        </div>
+        <p class="card-company">Hostinger</p>
+        <h2 class="card-title"><a href="../hostinger-parallel-ai-coding-agents-198-prs/">Running Parallel Coding Agents at Hostinger: Lessons from 198 Pull Requests</a></h2>
+        <p class="card-summary">Hostinger shared an engineering postmortem from running 5–10 parallel Claude Code agents—shipping 198 PRs while debugging unexpected OOM kills and broken package installs.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">198 pull requests shipped via 5–10 parallel Claude Code agents; diagnosed local OOM bottlenecks</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../hostinger-parallel-ai-coding-agents-198-prs/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="cortex"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="claude-code,ai-code-review,testing-infrastructure,pull-requests,adoption"
+        data-date="2026-12-01"
+        data-search="cortex from ai skeptics to nearly 4× monthly prs with fewer incidents at cortex cortex&#39;s senior engineering leadership went from skeptical of early coding agents to scaling nearly 4× monthly pull requests while pairing ai code review with stronger test infrastructure to reduce incidents. nearly 4× monthly pr volume paired with ai code review, stronger tests &amp; fewer incidents developer tools &amp; cloud software engineering engineering velocity claude-code ai-code-review testing-infrastructure pull-requests adoption claude code ai code review systems enhanced automated testing infrastructure">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-01">Dec 1, 2026</time>
+        </div>
+        <p class="card-company">Cortex</p>
+        <h2 class="card-title"><a href="../cortex-4x-monthly-prs-with-ai/">From AI Skeptics to Nearly 4× Monthly PRs with Fewer Incidents at Cortex</a></h2>
+        <p class="card-summary">Cortex&#39;s senior engineering leadership went from skeptical of early coding agents to scaling nearly 4× monthly pull requests while pairing AI code review with stronger test infrastructure to reduce incidents.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Nearly 4× monthly PR volume paired with AI code review, stronger tests &amp; fewer incidents</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../cortex-4x-monthly-prs-with-ai/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="replit"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="agent-swarms,replit-missions,billing,api,formal-verification"
+        data-date="2026-12-21"
+        data-search="replit replit missions: agent swarms to rebuild billing and ship an admin api replit deployed coordinated ai agent swarms via replit missions to build an in-house billing system (avoiding a 7-figure vendor cost) and ship 73 admin api endpoints in 27 hours. 73 admin api endpoints in 27 hours (vs 3 weeks) &amp; in-house billing replacing 7-figure/yr vendor developer tools &amp; cloud software engineering engineering velocity agent-swarms replit-missions billing api formal-verification replit missions ai agent swarms slack (human-in-the-loop) github pull requests">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">Replit</p>
+        <h2 class="card-title"><a href="../replit-missions-billing-admin-api/">Replit Missions: Agent Swarms to Rebuild Billing and Ship an Admin API</a></h2>
+        <p class="card-summary">Replit deployed coordinated AI agent swarms via Replit Missions to build an in-house billing system (avoiding a 7-figure vendor cost) and ship 73 Admin API endpoints in 27 hours.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">73 Admin API endpoints in 27 hours (vs 3 weeks) &amp; in-house billing replacing 7-figure/yr vendor</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../replit-missions-billing-admin-api/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="databricks"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,omnigent,pull-requests,git-worktrees,cross-harness-memory"
+        data-date="2026-12-17"
+        data-search="databricks how databricks runs 700+ software factories on omnigent databricks engineering teams run over 700 software factories on omnigent using dependency-driven workflows, isolated git worktrees, kanban boards, and cross-harness memory. 700+ software factories on omnigent merged 46,000 pull requests in a single month developer tools &amp; cloud software engineering engineering velocity software-factory omnigent pull-requests git-worktrees cross-harness-memory omnigent git worktrees dependency-graph workflows cross-harness memory">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-17">Dec 17, 2026</time>
+        </div>
+        <p class="card-company">Databricks</p>
+        <h2 class="card-title"><a href="../databricks-700-software-factories-omnigent/">How Databricks Runs 700+ Software Factories on Omnigent</a></h2>
+        <p class="card-summary">Databricks engineering teams run over 700 software factories on Omnigent using dependency-driven workflows, isolated git worktrees, Kanban boards, and cross-harness memory.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">700+ software factories on Omnigent merged 46,000 pull requests in a single month</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../databricks-700-software-factories-omnigent/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="qovery"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,plan-first,decision-records,merge-requests,agentic-infrastructure"
+        data-date="2026-12-15"
+        data-search="qovery how qovery built a plan-first ai software factory from issue to merge request qovery built a structured ai software factory where engineers agree on the implementation plan before agents write code, every change is reviewed, and decision records preserve architectural rationale. standardized issue-to-mr software factory with upfront plan agreement &amp; persistent decision records developer tools &amp; cloud software engineering engineering velocity software-factory plan-first decision-records merge-requests agentic-infrastructure qovery ai software factory plan-first spec workflows architectural decision records">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-15">Dec 15, 2026</time>
+        </div>
+        <p class="card-company">Qovery</p>
+        <h2 class="card-title"><a href="../qovery-ai-software-factory/">How Qovery Built a Plan-First AI Software Factory from Issue to Merge Request</a></h2>
+        <p class="card-summary">Qovery built a structured AI software factory where engineers agree on the implementation plan before agents write code, every change is reviewed, and decision records preserve architectural rationale.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Standardized issue-to-MR software factory with upfront plan agreement &amp; persistent decision records</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../qovery-ai-software-factory/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="nango"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="agent-tools,api-integrations,code-generation-pipeline,token-efficiency,scale"
+        data-date="2026-12-10"
+        data-search="nango how nango&#39;s agentic pipeline shipped 17,000+ new api agent tools in three weeks api integration platform nango built an automated agentic pipeline that scaled its library past 25,000+ token-efficient agent tools across 1,800+ apis—shipping 17,000+ new tools in just three weeks. 17,000+ new api agent tools shipped in 3 weeks (vs ~1 hour per tool by hand); 25,000+ total tools developer tools &amp; cloud software engineering engineering velocity agent-tools api-integrations code-generation-pipeline token-efficiency scale nango automated agentic tool pipeline 1,800+ external api specs token-efficiency validators">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Nango</p>
+        <h2 class="card-title"><a href="../nango-agentic-pipeline-25000-agent-tools/">How Nango&#39;s Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks</a></h2>
+        <p class="card-summary">API integration platform Nango built an automated agentic pipeline that scaled its library past 25,000+ token-efficient agent tools across 1,800+ APIs—shipping 17,000+ new tools in just three weeks.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">17,000+ new API agent tools shipped in 3 weeks (vs ~1 hour per tool by hand); 25,000+ total tools</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="../nango-agentic-pipeline-25000-agent-tools/">Read case →</a>
+        </div>
+      </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Real World AI Results</strong>
+        <p>A curated directory of real-world company case studies on improving operations with AI. Verified primary sources only—zero hype, zero invented metrics.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Case archive</a>
+        <a href="../../sectors/">Browse by sector</a>
+        <a href="../../departments/">Browse by department</a>
+        <a href="../../methodology/">Methodology</a>
+        <a href="../../feed.xml">RSS feed</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Real World AI Results — Curated by Alberto Cabas Vidani</span>
+      <span>Last updated: Dec 23, 2026</span>
+    </div>
+  </footer>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

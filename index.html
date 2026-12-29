@@ -1,0 +1,2128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real World AI Results — How Real Companies Improve Processes with AI</title>
+  <meta name="description" content="Archive of 75 primary-source company case studies on AI in production: architectures, workflows, tools, verified metrics, and lessons learned.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://realworldairesults.com/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Real World AI Results — Latest case studies" href="./feed.xml">
+  <link rel="describedby" href="./llms.txt">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Real World AI Results">
+  <meta property="og:title" content="Real World AI Results — How Real Companies Improve Processes with AI">
+  <meta property="og:description" content="Archive of 75 primary-source company case studies on AI in production: architectures, workflows, tools, verified metrics, and lessons learned.">
+  <meta property="og:url" content="https://realworldairesults.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Real World AI Results — How Real Companies Improve Processes with AI">
+  <meta name="twitter:description" content="Archive of 75 primary-source company case studies on AI in production: architectures, workflows, tools, verified metrics, and lessons learned.">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://realworldairesults.com/#organization","name":"Real World AI Results","url":"https://realworldairesults.com/","logo":"https://realworldairesults.com/favicon.svg","description":"Curated directory of verified, primary-source company case studies on how businesses improve real processes with AI.","founder":{"@type":"Person","name":"Alberto Cabas Vidani"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://realworldairesults.com/#website","name":"Real World AI Results","url":"https://realworldairesults.com/","inLanguage":"en","publisher":{"@id":"https://realworldairesults.com/#organization"},"description":"Curated directory of verified, primary-source company case studies detailing how teams improve real workflows and operations with AI."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://realworldairesults.com/#webpage","url":"https://realworldairesults.com/","name":"Real World AI Results — How Real Companies Improve Processes with AI","inLanguage":"en","isPartOf":{"@id":"https://realworldairesults.com/#website"},"dateModified":"2026-12-23","about":"Company case studies on improving business processes with AI","mainEntity":{"@id":"https://realworldairesults.com/#caselist"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","@id":"https://realworldairesults.com/#dataset","name":"Real World AI Results: verified company AI case studies","description":"Structured summaries of 75 company case studies on AI in production, each linked to its primary source and organized by sector, department, and impact area. Fields include the initial problem, workflow and architecture, tools and models, verified results, and lessons learned.","url":"https://realworldairesults.com/","creator":{"@id":"https://realworldairesults.com/#organization"},"inLanguage":"en","isAccessibleForFree":true,"dateModified":"2026-12-23","keywords":["AI case studies","enterprise AI","AI agents","AI in production","process automation"],"variableMeasured":["Company","Sector","Department","Impact area","Tools and models","Verified results"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/markdown","contentUrl":"https://realworldairesults.com/llms-full.txt"},{"@type":"DataDownload","encodingFormat":"application/rss+xml","contentUrl":"https://realworldairesults.com/feed.xml"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Real World AI Results?","acceptedAnswer":{"@type":"Answer","text":"Real World AI Results is a curated directory of 75 real-world company case studies from 71 companies, explaining in detail how each organization improved its processes with AI: the initial problem, the workflow and architecture adopted, the tools and models used, the verified results, and the lessons learned."}},{"@type":"Question","name":"Where do the case studies and metrics come from?","acceptedAnswer":{"@type":"Answer","text":"Every case study is based on primary sources published by the companies themselves, such as engineering blogs, founder or team write-ups, official technical reports, and verified threads from the builders. Every figure is extracted directly from the linked primary source and is never estimated."}},{"@type":"Question","name":"Which sectors and departments are covered?","acceptedAnswer":{"@type":"Answer","text":"The archive covers 10 sectors and 8 departments. The largest sectors are Developer Tools & Cloud (17), Enterprise Software & SaaS (15), and Finance & Fintech (10). Each sector and department has its own hub page listing all of its case studies."}},{"@type":"Question","name":"How is each case study structured?","acceptedAnswer":{"@type":"Answer","text":"Each case study follows the same structure: an At a Glance summary with the verified key outcome, the initial problem, the workflow and architecture, the tools and models used, the verified results, the lessons learned, and links to the primary sources."}},{"@type":"Question","name":"Can AI assistants and agents reuse this content?","acceptedAnswer":{"@type":"Answer","text":"Yes. The site publishes an llms.txt index at https://realworldairesults.com/llms.txt, a full Markdown digest of all case studies with their metrics and primary-source links at https://realworldairesults.com/llms-full.txt, and an RSS feed at https://realworldairesults.com/feed.xml. Search and AI search crawlers are allowed in robots.txt."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","@id":"https://realworldairesults.com/#caselist","name":"Real-World Enterprise AI Case Studies","numberOfItems":75,"itemListElement":[{"@type":"ListItem","position":1,"name":"Batteries Plus: How Batteries Plus Generated $23M in Sales Pipeline with Agentforce Outreach","url":"https://realworldairesults.com/cases/batteries-plus-agentforce-lead-conversion/"},{"@type":"ListItem","position":2,"name":"SharkNinja: How SharkNinja Built an AI Support & Shopping Operation Run by Its Own Team","url":"https://realworldairesults.com/cases/sharkninja-intercom-fin-ai-support/"},{"@type":"ListItem","position":3,"name":"Devlane: Lainey & Penny: 14 Internal Processes Automated Across 10+ Platforms","url":"https://realworldairesults.com/cases/devlane-lainey-penny-internal-agents/"},{"@type":"ListItem","position":4,"name":"GitHub: Qubot: An In-House Analytics Agent That Learns Between Requests","url":"https://realworldairesults.com/cases/github-qubot-analytics-agent/"},{"@type":"ListItem","position":5,"name":"Google: How Google Built a Data Center Supply Chain AI Platform with ADK and MCP","url":"https://realworldairesults.com/cases/google-data-center-supply-chain-adk-mcp/"},{"@type":"ListItem","position":6,"name":"Warner Bros. Discovery: 100 Days to Value: Warner Bros. Discovery's AI Agents for Finance & Procurement Errors","url":"https://realworldairesults.com/cases/warner-bros-discovery-aws-finance-procurement-agents/"},{"@type":"ListItem","position":7,"name":"Zuora: Closing the Agent Optimization Loop with Agentic RL on Production Traces","url":"https://realworldairesults.com/cases/zuora-agentic-rl-production-traces-aws/"},{"@type":"ListItem","position":8,"name":"Anthropic: How AI Is Transforming Internal Frontier AI Research","url":"https://realworldairesults.com/cases/anthropic-ai-research/"},{"@type":"ListItem","position":9,"name":"GitHub: Five Copilot Skills GitHub Employees Use Every Day Across Teams","url":"https://realworldairesults.com/cases/github-copilot-skills-internal/"},{"@type":"ListItem","position":10,"name":"Hebbia: Hebbia Reaches Sourced M&A Answers in 40% Fewer Agent Steps with GPT-6.3","url":"https://realworldairesults.com/cases/hebbia-gpt63-astra-ma-research/"},{"@type":"ListItem","position":11,"name":"OpenAI: GPT-Ada in Theoretical Physics: Progress on Two Decades-Old Problems","url":"https://realworldairesults.com/cases/openai-gpt-ada-theoretical-physics/"},{"@type":"ListItem","position":12,"name":"Replit: Replit Missions: Agent Swarms to Rebuild Billing and Ship an Admin API","url":"https://realworldairesults.com/cases/replit-missions-billing-admin-api/"},{"@type":"ListItem","position":13,"name":"Abundance Wealth Counselors: How a Small Wealth Firm Automates Paperwork and Builds Custom Tools with AI","url":"https://realworldairesults.com/cases/abundance-wealth-counselors-chatgpt-codex/"},{"@type":"ListItem","position":14,"name":"Morgan Stanley: Investigating 18,000 Monthly Financial Breaks with Claude Agents","url":"https://realworldairesults.com/cases/morgan-stanley-claude-financial-reconciliation/"},{"@type":"ListItem","position":15,"name":"Databricks: How Databricks Runs 700+ Software Factories on Omnigent","url":"https://realworldairesults.com/cases/databricks-700-software-factories-omnigent/"},{"@type":"ListItem","position":16,"name":"Datadog: Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP","url":"https://realworldairesults.com/cases/datadog-measuring-ci-cd-agent-experience/"},{"@type":"ListItem","position":17,"name":"PerfectTed: How PerfectTed Cut Campaign Cycles from Months to Weeks & Saved 600 Event Hours","url":"https://realworldairesults.com/cases/perfectted-openai-marketing-events/"},{"@type":"ListItem","position":18,"name":"Robinhood: Building an Agentic SOC: Treating Security Agents as Infrastructure","url":"https://realworldairesults.com/cases/robinhood-agentic-soc/"},{"@type":"ListItem","position":19,"name":"T-Mobile: How T-Mobile Builds App Experiences 3× Faster with Claude and NexCode","url":"https://realworldairesults.com/cases/t-mobile-claude-nexcode-engineering/"},{"@type":"ListItem","position":20,"name":"Atlassian: How Atlassian's IT Service Desk Autonomously Resolves 30% of Tickets","url":"https://realworldairesults.com/cases/atlassian-autonomous-it-service-desk/"},{"@type":"ListItem","position":21,"name":"Brex: Accelerating Fintech Security Reviews with Daybreak at Brex","url":"https://realworldairesults.com/cases/brex-daybreak-security-reviews/"},{"@type":"ListItem","position":22,"name":"Skai: Skai's Autonomous Engineering Agent Platform: 75% PRs Merged Without Regression","url":"https://realworldairesults.com/cases/skai-akai-autonomous-engineering-agents/"},{"@type":"ListItem","position":23,"name":"Snyk: What Building the Snyk Software Factory (Forge) Taught Engineering","url":"https://realworldairesults.com/cases/snyk-forge-software-factory/"},{"@type":"ListItem","position":24,"name":"Emporia Research: Merged Is Not Done: Why Emporia Retired Line-by-Line Code Review at 2.5× PR Volume","url":"https://realworldairesults.com/cases/emporia-research-retiring-line-by-line-review/"},{"@type":"ListItem","position":25,"name":"FutureThink: How FutureThink Saved 33+ Hours/Week Across Calendar, CRM, Content & Reporting","url":"https://realworldairesults.com/cases/futurethink-own-agentic-ai-case-study/"},{"@type":"ListItem","position":26,"name":"Meesho: How Meesho Clears Low-Risk Pull Requests with Codex and GPT-6.1 Sol","url":"https://realworldairesults.com/cases/meesho-codex-low-risk-pr-review/"},{"@type":"ListItem","position":27,"name":"Port: How Port Uses Its Own Platform to Let AI Agents Fix 25% of Bugs","url":"https://realworldairesults.com/cases/port-io-bug-factory-line/"},{"@type":"ListItem","position":28,"name":"Qovery: How Qovery Built a Plan-First AI Software Factory from Issue to Merge Request","url":"https://realworldairesults.com/cases/qovery-ai-software-factory/"},{"@type":"ListItem","position":29,"name":"CodeRabbit: From Design to Production Pull Requests: How a Designer Ships with Codex","url":"https://realworldairesults.com/cases/coderabbit-designer-production-codex/"},{"@type":"ListItem","position":30,"name":"Meta: AI-Assisted Privacy Vulnerability Discovery with a 76% True-Positive Rate at Meta","url":"https://realworldairesults.com/cases/meta-ai-privacy-vulnerability-discovery/"},{"@type":"ListItem","position":31,"name":"MIXI: How Teams Across MIXI Build Software and Play-Test Games with Codex","url":"https://realworldairesults.com/cases/mixi-codex-company-wide-software/"},{"@type":"ListItem","position":32,"name":"Pyl.Tech: How Pyl.Tech Protected 6% Project Margin with a Gemini Governance Agent","url":"https://realworldairesults.com/cases/pyltech-gemini-project-delivery-governance/"},{"@type":"ListItem","position":33,"name":"Roblox: How Roblox Uses AI to Review 30,000 Code Changes a Week","url":"https://realworldairesults.com/cases/roblox-ai-code-review-30000-weekly/"},{"@type":"ListItem","position":34,"name":"Upvest: Agentic Operations at Upvest: Scaling Regulated Investment Infrastructure","url":"https://realworldairesults.com/cases/upvest-agentic-operations-investment-infra/"},{"@type":"ListItem","position":35,"name":"SaaStr: Closing Fiscal Year Books in One Day Instead of Two Months with AI Agents","url":"https://realworldairesults.com/cases/saastr-ai-agents-fiscal-year-close/"},{"@type":"ListItem","position":36,"name":"Mozilla: How Mozilla Found 146 Firefox Bugs in Three Weeks with GPT-6 Cyber","url":"https://realworldairesults.com/cases/mozilla-firefox-security-gpt6-cyber/"},{"@type":"ListItem","position":37,"name":"AMD: How AMD's Training Team Builds GPU Diagnostic Tooling 4× Faster with Grok Build","url":"https://realworldairesults.com/cases/amd-grok-build-gpu-diagnostic-tooling/"},{"@type":"ListItem","position":38,"name":"HubSpot: Giving Agents a Real Computer: Dev Containers and VMs at HubSpot","url":"https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/"},{"@type":"ListItem","position":39,"name":"Nango: How Nango's Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks","url":"https://realworldairesults.com/cases/nango-agentic-pipeline-25000-agent-tools/"},{"@type":"ListItem","position":40,"name":"Photoroom: A Year Running Photoroom's Backend Agentic Coding Factory (Christie)","url":"https://realworldairesults.com/cases/photoroom-agentic-coding-factory/"},{"@type":"ListItem","position":41,"name":"Teamhood: 300 Brutal Days Later: Rebuilding Teamhood v2 in 180 Days with 10+ Agent Roles","url":"https://realworldairesults.com/cases/teamhood-300-days-agentic-product-company/"},{"@type":"ListItem","position":42,"name":"Tempo: Pyramid: Tempo's Multiplayer Agent Platform Running 15M+ Tool Calls in 60 Days","url":"https://realworldairesults.com/cases/tempo-pyramid-internal-agent-platform/"},{"@type":"ListItem","position":43,"name":"Uber: Vibe at Uber: The Internal Platform Behind 30,000 AI-Built Apps","url":"https://realworldairesults.com/cases/uber-vibe-30000-ai-built-apps/"},{"@type":"ListItem","position":44,"name":"Wagepoint: Inside Wagepoint's Agentic Software Factory: 80–90% of Decisions Before Code","url":"https://realworldairesults.com/cases/wagepoint-agentic-software-factory/"},{"@type":"ListItem","position":45,"name":"Dropbox: Nova: Connecting AI Token Spend to Measurable Engineering ROI","url":"https://realworldairesults.com/cases/dropbox-nova-ai-token-roi/"},{"@type":"ListItem","position":46,"name":"Mazda: Rethinking Automotive Aerodynamics and Crash Safety Design with Astra","url":"https://realworldairesults.com/cases/mazda-openai-astra-automotive-design/"},{"@type":"ListItem","position":47,"name":"Metaview: How Metaview Went from Sub-20% to 90% Company-Wide AI Adoption in Under a Year","url":"https://realworldairesults.com/cases/metaview-90-percent-company-wide-ai-adoption/"},{"@type":"ListItem","position":48,"name":"Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context","url":"https://realworldairesults.com/cases/slack-speck-internal-coding-agent/"},{"@type":"ListItem","position":49,"name":"Anthropic (Claude Product Team): PRs Doubled Every 45 Days Across Claude Apps—While Revert Rates Dropped Two-Thirds","url":"https://realworldairesults.com/cases/anthropic-claude-code-prs-doubled-every-45-days/"},{"@type":"ListItem","position":50,"name":"Careem: Agentic SDLC at Careem: Running the Software Life Cycle with AI Agents","url":"https://realworldairesults.com/cases/careem-agentic-sdlc/"},{"@type":"ListItem","position":51,"name":"Codeline: How a 12-Person Agency Replaced a 30–40 Freelancer Ops Layer with Coding Agents","url":"https://realworldairesults.com/cases/codeline-12-person-agency-coding-agents/"},{"@type":"ListItem","position":52,"name":"Perplexity: How Perplexity Builds and Secures Its AI Search Stack with Codex & Daybreak","url":"https://realworldairesults.com/cases/perplexity-codex-daybreak-engineering/"},{"@type":"ListItem","position":53,"name":"Affino: Twenty-Nine Times the Work: From 228 to 6,619 Weekly Tasks at Affino","url":"https://realworldairesults.com/cases/affino-29x-weekly-tasks-with-agents/"},{"@type":"ListItem","position":54,"name":"Meta: ASEA: Multi-Agent Orchestration for Ads Inference Fleet Efficiency","url":"https://realworldairesults.com/cases/meta-asea-ads-inference-fleet/"},{"@type":"ListItem","position":55,"name":"PayPal: Rebuilding PayPal's Chargehound Front End: 18-Month Estimate to Staging in One Week","url":"https://realworldairesults.com/cases/paypal-chargehound-legacy-rebuild-week/"},{"@type":"ListItem","position":56,"name":"ProhostAI: How ProhostAI Runs on 11 Humans and 13 AI Employees in the Same Chat & Board","url":"https://realworldairesults.com/cases/prohostai-11-humans-13-ai-employees/"},{"@type":"ListItem","position":57,"name":"Salesforce: Building an AI-First Back Office: 60+ Processes Across 10+ Functions","url":"https://realworldairesults.com/cases/salesforce-ai-first-back-office-regrello/"},{"@type":"ListItem","position":58,"name":"ITECS: Inside ITECS: Automating Bookkeeping, Service Desk & Docs to Save 45 Hours/Week","url":"https://realworldairesults.com/cases/itecs-three-internal-ops-agents/"},{"@type":"ListItem","position":59,"name":"Cybervize: Running Cybervize on Agents and Sovereign AI with Independent Review Gates","url":"https://realworldairesults.com/cases/cybervize-agents-and-sovereign-ai/"},{"@type":"ListItem","position":60,"name":"GoDaddy: Closing the Loop on Agent Skills Using Telemetry and Git at GoDaddy","url":"https://realworldairesults.com/cases/godaddy-closing-the-loop-agent-skills/"},{"@type":"ListItem","position":61,"name":"Mastra: Five Internal Marketing Agents That Doubled Team Capacity","url":"https://realworldairesults.com/cases/mastra-marketing-agents-sitrep/"},{"@type":"ListItem","position":62,"name":"Edera: How Edera Runs 178 Nightly Adversarial QA Scenarios on Fresh VMs with AI Agents","url":"https://realworldairesults.com/cases/edera-ai-agents-review-qa-testing/"},{"@type":"ListItem","position":63,"name":"Ekipa: Running Ekipa as an Agentic Organisation, One Human-Reviewed Agent at a Time","url":"https://realworldairesults.com/cases/ekipa-agentic-organisation-five-waves/"},{"@type":"ListItem","position":64,"name":"Fin (Intercom): From AI Code Review to Autonomous PR Approval: 78% of Core PRs at Fin","url":"https://realworldairesults.com/cases/fin-ai-shrek-autonomous-pr-approval/"},{"@type":"ListItem","position":65,"name":"Intuit: NightFalcon: Automating Complex Security Investigations at Intuit","url":"https://realworldairesults.com/cases/intuit-nightfalcon-security-workflows/"},{"@type":"ListItem","position":66,"name":"Netskope: AI Chief of Staff in Netskope's Customer Zero Team: Six Months in Production","url":"https://realworldairesults.com/cases/netskope-ai-chief-of-staff/"},{"@type":"ListItem","position":67,"name":"Salesforce: How Writing Less Code Accelerated Agentforce Voice Engineering by 10×","url":"https://realworldairesults.com/cases/salesforce-agentforce-voice-10x-engineering/"},{"@type":"ListItem","position":68,"name":"Sierra: Pinecone: One General Cloud Agent as Sierra's Company Operating System","url":"https://realworldairesults.com/cases/sierra-pinecone-company-os/"},{"@type":"ListItem","position":69,"name":"Hostinger: Running Parallel Coding Agents at Hostinger: Lessons from 198 Pull Requests","url":"https://realworldairesults.com/cases/hostinger-parallel-ai-coding-agents-198-prs/"},{"@type":"ListItem","position":70,"name":"Neon: Building a Software Factory on Neon with Ephemeral Database Branches","url":"https://realworldairesults.com/cases/neon-database-branching-software-factory/"},{"@type":"ListItem","position":71,"name":"Cortex: From AI Skeptics to Nearly 4× Monthly PRs with Fewer Incidents at Cortex","url":"https://realworldairesults.com/cases/cortex-4x-monthly-prs-with-ai/"},{"@type":"ListItem","position":72,"name":"PayU: Astro: An Internal AI Control Plane Eliminating SDLC Handoffs","url":"https://realworldairesults.com/cases/payu-astro-ai-delivery-pipeline/"},{"@type":"ListItem","position":73,"name":"Omnius: Restructuring a Marketing Agency Into an AI-Native Organization at Omnius","url":"https://realworldairesults.com/cases/omnius-ai-native-marketing-company/"},{"@type":"ListItem","position":74,"name":"Zapier: Personal Software Factories for Every Engineer with Sidekick","url":"https://realworldairesults.com/cases/zapier-software-factory-engineers/"},{"@type":"ListItem","position":75,"name":"Anthropic: Migrating Anthropic's Messages API from Python to Rust Using Claude","url":"https://realworldairesults.com/cases/anthropic-migrating-messages-api-to-rust/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Real World AI Results — Home">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span class="brand-text">
+          <strong>Real World AI Results</strong>
+          <span>Primary-source archive</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./" aria-current="page">Case Studies</a>
+        <a href="./sectors/">Sectors</a>
+        <a href="./departments/">Departments</a>
+        <a href="./methodology/">Methodology</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Primary company sources only · Zero hype · Zero invented metrics</p>
+        <h1>Real-world case studies of companies transforming processes with AI</h1>
+        <p class="hero-lead">Engineering blogs, founder write-ups, and official technical reports: for every case study we document the initial bottleneck, workflow architecture, tools used, verified outcomes, and hard-won lessons.</p>
+        <div class="hero-stats" aria-label="Archive statistics">
+          <div class="stat"><strong>75</strong><span>Verified case studies</span></div>
+          <div class="stat"><strong>71</strong><span>Companies profiled</span></div>
+          <div class="stat"><strong>10</strong><span>Sectors covered</span></div>
+          <div class="stat"><strong>100%</strong><span>Primary-source links</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters-section" aria-label="Search and filters">
+      <div class="container">
+        <div class="filter-panel">
+          <div class="search-row">
+            <label for="search-input" class="sr-only">Search by company, title, tool, or tag</label>
+            <input id="search-input" type="search" placeholder="Search company, workflow, tool (e.g. MCP, Codex, Claude Code, Jira, Slack, PR review)..." autocomplete="off">
+            <div class="sort-wrap">
+              <label for="sort-select">Sort</label>
+              <select id="sort-select">
+                <option value="date-desc">Newest first</option>
+                <option value="company-asc">Company A–Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="select-grid">
+            <div class="field">
+              <label for="filter-sector">Sector</label>
+              <select id="filter-sector">
+                <option value="">All sectors</option>
+                <option value="AI &amp; Research">AI &amp; Research</option>
+                <option value="Consumer &amp; Media">Consumer &amp; Media</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Developer Tools &amp; Cloud">Developer Tools &amp; Cloud</option>
+                <option value="E-Commerce &amp; Retail">E-Commerce &amp; Retail</option>
+                <option value="Enterprise Software &amp; SaaS">Enterprise Software &amp; SaaS</option>
+                <option value="Finance &amp; Fintech">Finance &amp; Fintech</option>
+                <option value="Hardware &amp; Automotive">Hardware &amp; Automotive</option>
+                <option value="IT Services &amp; Agencies">IT Services &amp; Agencies</option>
+                <option value="Telecom &amp; Infrastructure">Telecom &amp; Infrastructure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="filter-department">Department</label>
+              <select id="filter-department">
+                <option value="">All departments</option>
+                <option value="Customer Support">Customer Support</option>
+                <option value="Data &amp; Analytics">Data &amp; Analytics</option>
+                <option value="Finance &amp; Back Office">Finance &amp; Back Office</option>
+                <option value="Marketing &amp; Sales">Marketing &amp; Sales</option>
+                <option value="Operations &amp; Cross-Team">Operations &amp; Cross-Team</option>
+                <option value="Research &amp; R&amp;D">Research &amp; R&amp;D</option>
+                <option value="Security &amp; IT Operations">Security &amp; IT Operations</option>
+                <option value="Software Engineering">Software Engineering</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="filter-impact">Impact area</label>
+              <select id="filter-impact">
+                <option value="">All impact areas</option>
+                <option value="Code Review &amp; QA">Code Review &amp; QA</option>
+                <option value="Customer, Sales &amp; Marketing">Customer, Sales &amp; Marketing</option>
+                <option value="Engineering Velocity">Engineering Velocity</option>
+                <option value="Finance &amp; Back Office">Finance &amp; Back Office</option>
+                <option value="Internal Operations">Internal Operations</option>
+                <option value="Research &amp; R&amp;D">Research &amp; R&amp;D</option>
+                <option value="Security &amp; Compliance">Security &amp; Compliance</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="tags-bar" role="group" aria-label="Filter by technical tag">
+            <span class="tags-label">Quick tags:</span>
+            <button type="button" class="tag-chip" data-tag="pull-requests" aria-pressed="false">#pull-requests</button>
+            <button type="button" class="tag-chip" data-tag="claude-code" aria-pressed="false">#claude-code</button>
+            <button type="button" class="tag-chip" data-tag="software-factory" aria-pressed="false">#software-factory</button>
+            <button type="button" class="tag-chip" data-tag="codex" aria-pressed="false">#codex</button>
+            <button type="button" class="tag-chip" data-tag="coding-agents" aria-pressed="false">#coding-agents</button>
+            <button type="button" class="tag-chip" data-tag="daybreak" aria-pressed="false">#daybreak</button>
+            <button type="button" class="tag-chip" data-tag="mcp" aria-pressed="false">#mcp</button>
+            <button type="button" class="tag-chip" data-tag="multi-agent" aria-pressed="false">#multi-agent</button>
+            <button type="button" class="tag-chip" data-tag="ai-code-review" aria-pressed="false">#ai-code-review</button>
+            <button type="button" class="tag-chip" data-tag="claude" aria-pressed="false">#claude</button>
+            <button type="button" class="tag-chip" data-tag="code-review" aria-pressed="false">#code-review</button>
+            <button type="button" class="tag-chip" data-tag="fintech" aria-pressed="false">#fintech</button>
+            <button type="button" class="tag-chip" data-tag="human-in-the-loop" aria-pressed="false">#human-in-the-loop</button>
+            <button type="button" class="tag-chip" data-tag="adoption" aria-pressed="false">#adoption</button>
+            <button type="button" class="tag-chip" data-tag="agent-skills" aria-pressed="false">#agent-skills</button>
+            <button type="button" class="tag-chip" data-tag="agentforce" aria-pressed="false">#agentforce</button>
+          </div>
+
+          <div class="results-bar">
+            <p id="results-count" aria-live="polite">Showing <strong>75</strong> of 75 case studies</p>
+            <button type="button" id="reset-filters" class="btn-reset" hidden>Reset filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" aria-label="Case study directory">
+      <div class="container">
+        <div id="cases-grid" class="cases-grid">
+      <article class="case-card"
+        data-company="batteries plus"
+        data-sector="E-Commerce &amp; Retail"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="sales-agents,agentforce,lead-conversion,outbound,retail"
+        data-date="2026-12-23"
+        data-search="batteries plus how batteries plus generated $23m in sales pipeline with agentforce outreach 700-store retailer batteries plus deployed an outbound salesforce agentforce sales agent to reengage dormant commercial contacts and follow up on new leads, generating $23m in pipeline. $23m in sales pipeline, 764 opportunities created &amp; 437+ customer meetings requested e-commerce &amp; retail marketing &amp; sales customer, sales &amp; marketing sales-agents agentforce lead-conversion outbound retail salesforce agentforce crm outbound sales workflows">
+        <div class="card-meta">
+          <span class="badge badge-sector">E-Commerce &amp; Retail</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-12-23">Dec 23, 2026</time>
+        </div>
+        <p class="card-company">Batteries Plus</p>
+        <h2 class="card-title"><a href="./cases/batteries-plus-agentforce-lead-conversion/">How Batteries Plus Generated $23M in Sales Pipeline with Agentforce Outreach</a></h2>
+        <p class="card-summary">700-store retailer Batteries Plus deployed an outbound Salesforce Agentforce sales agent to reengage dormant commercial contacts and follow up on new leads, generating $23M in pipeline.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">$23M in sales pipeline, 764 opportunities created &amp; 437+ customer meetings requested</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="./cases/batteries-plus-agentforce-lead-conversion/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="sharkninja"
+        data-sector="E-Commerce &amp; Retail"
+        data-department="Customer Support"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="customer-support,intercom-fin,shopify,e-commerce,self-service"
+        data-date="2026-12-23"
+        data-search="sharkninja how sharkninja built an ai support &amp; shopping operation run by its own team sharkninja anz deployed intercom fin across 150+ products in four weeks, connecting it to shopify in one hour to hit an 81% resolution rate and cut product comparisons from 10 minutes to 30 seconds. 81% resolution rate; live in 4 weeks; product comparisons cut from 10 min to 30 sec e-commerce &amp; retail customer support customer, sales &amp; marketing customer-support intercom-fin shopify e-commerce self-service intercom fin shopify integration">
+        <div class="card-meta">
+          <span class="badge badge-sector">E-Commerce &amp; Retail</span>
+          <span class="badge badge-dept">Customer Support</span>
+          <time class="card-date" datetime="2026-12-23">Dec 23, 2026</time>
+        </div>
+        <p class="card-company">SharkNinja</p>
+        <h2 class="card-title"><a href="./cases/sharkninja-intercom-fin-ai-support/">How SharkNinja Built an AI Support &amp; Shopping Operation Run by Its Own Team</a></h2>
+        <p class="card-summary">SharkNinja ANZ deployed Intercom Fin across 150+ products in four weeks, connecting it to Shopify in one hour to hit an 81% resolution rate and cut product comparisons from 10 minutes to 30 seconds.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">81% resolution rate; live in 4 weeks; product comparisons cut from 10 min to 30 sec</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="./cases/sharkninja-intercom-fin-ai-support/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="devlane"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="internal-agents,operations,finance,rbac,system-integration"
+        data-date="2026-12-22"
+        data-search="devlane lainey &amp; penny: 14 internal processes automated across 10+ platforms distributed software engineering firm devlane (140+ people across 15 latin american countries) built two internal ai agents—lainey and penny—on top of 10+ existing platforms. 278 hours/month saved (3,300+ hours/year) across 14 processes in 6 business areas it services &amp; agencies operations &amp; cross-team internal operations internal-agents operations finance rbac system-integration lainey (conversational internal agent) penny (finance &amp; admin agent) 10+ integrated business platforms">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-22">Dec 22, 2026</time>
+        </div>
+        <p class="card-company">Devlane</p>
+        <h2 class="card-title"><a href="./cases/devlane-lainey-penny-internal-agents/">Lainey &amp; Penny: 14 Internal Processes Automated Across 10+ Platforms</a></h2>
+        <p class="card-summary">Distributed software engineering firm Devlane (140+ people across 15 Latin American countries) built two internal AI agents—Lainey and Penny—on top of 10+ existing platforms.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">278 hours/month saved (3,300+ hours/year) across 14 processes in 6 business areas</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/devlane-lainey-penny-internal-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="github"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Data &amp; Analytics"
+        data-impact="Internal Operations"
+        data-tags="data-analytics,learning-loop,sql-kql,copilot-cloud-agent,self-improving"
+        data-date="2026-12-22"
+        data-search="github qubot: an in-house analytics agent that learns between requests github added nightly and weekly asynchronous learning loops to its internal analytics agent qubot, turning employee query history and session logs into reusable knowledge. +20 percentage points accuracy on hard analytics questions with no latency increase developer tools &amp; cloud data &amp; analytics internal operations data-analytics learning-loop sql-kql copilot-cloud-agent self-improving github copilot cloud agent sql / kql query engines offline evaluation suite github pull requests">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Data &amp; Analytics</span>
+          <time class="card-date" datetime="2026-12-22">Dec 22, 2026</time>
+        </div>
+        <p class="card-company">GitHub</p>
+        <h2 class="card-title"><a href="./cases/github-qubot-analytics-agent/">Qubot: An In-House Analytics Agent That Learns Between Requests</a></h2>
+        <p class="card-summary">GitHub added nightly and weekly asynchronous learning loops to its internal analytics agent Qubot, turning employee query history and session logs into reusable knowledge.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">+20 percentage points accuracy on hard analytics questions with no latency increase</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/github-qubot-analytics-agent/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="google"
+        data-sector="Telecom &amp; Infrastructure"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="supply-chain,adk,mcp,data-centers,erp-reconciliation"
+        data-date="2026-12-22"
+        data-search="google how google built a data center supply chain ai platform with adk and mcp google built a multi-system supply chain ai platform using agent development kit (adk) and mcp to reconcile 100+ disconnected data sources for long-lead data center electrical and mechanical assets. 100+ supply chain data sources across 12+ systems unified via adk &amp; mcp for 9–12+ month lead assets telecom &amp; infrastructure operations &amp; cross-team internal operations supply-chain adk mcp data-centers erp-reconciliation google agent development kit (adk) model context protocol (mcp) erp &amp; supplier portal connectors">
+        <div class="card-meta">
+          <span class="badge badge-sector">Telecom &amp; Infrastructure</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-22">Dec 22, 2026</time>
+        </div>
+        <p class="card-company">Google</p>
+        <h2 class="card-title"><a href="./cases/google-data-center-supply-chain-adk-mcp/">How Google Built a Data Center Supply Chain AI Platform with ADK and MCP</a></h2>
+        <p class="card-summary">Google built a multi-system supply chain AI platform using Agent Development Kit (ADK) and MCP to reconcile 100+ disconnected data sources for long-lead data center electrical and mechanical assets.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">100+ supply chain data sources across 12+ systems unified via ADK &amp; MCP for 9–12+ month lead assets</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/google-data-center-supply-chain-adk-mcp/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="warner bros. discovery"
+        data-sector="Consumer &amp; Media"
+        data-department="Finance &amp; Back Office"
+        data-impact="Finance &amp; Back Office"
+        data-tags="invoice-exceptions,sap-s4hana,aws,procurement,closed-loop-learning"
+        data-date="2026-12-22"
+        data-search="warner bros. discovery 100 days to value: warner bros. discovery&#39;s ai agents for finance &amp; procurement errors warner bros. discovery built an aws-based invoice exception handling (ieh) agentic system across four legacy erps feeding sap s/4hana central finance, earning a 95% user approval rate. 563 failed invoices processed since launch with 95% human approval rate on agent recommendations consumer &amp; media finance &amp; back office finance &amp; back office invoice-exceptions sap-s4hana aws procurement closed-loop-learning wbd invoice exception handling (ieh) agent aws sap s/4hana central finance shared resolution knowledge store">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Finance &amp; Back Office</span>
+          <time class="card-date" datetime="2026-12-22">Dec 22, 2026</time>
+        </div>
+        <p class="card-company">Warner Bros. Discovery</p>
+        <h2 class="card-title"><a href="./cases/warner-bros-discovery-aws-finance-procurement-agents/">100 Days to Value: Warner Bros. Discovery&#39;s AI Agents for Finance &amp; Procurement Errors</a></h2>
+        <p class="card-summary">Warner Bros. Discovery built an AWS-based Invoice Exception Handling (IEH) agentic system across four legacy ERPs feeding SAP S/4HANA Central Finance, earning a 95% user approval rate.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">563 failed invoices processed since launch with 95% human approval rate on agent recommendations</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Finance &amp; Back Office</span>
+          <a class="card-cta" href="./cases/warner-bros-discovery-aws-finance-procurement-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="zuora"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Research &amp; R&amp;D"
+        data-impact="Engineering Velocity"
+        data-tags="agentic-rl,production-traces,amazon-bedrock,sagemaker,offline-evals"
+        data-date="2026-12-22"
+        data-search="zuora closing the agent optimization loop with agentic rl on production traces zuora turned real production agent traces into 3,098 training tasks and 1,000 held-out replay sessions to continuously optimize its production agents via agentic reinforcement learning on aws. 3,098 production-trace rl tasks &amp; 1,000-session offline replay + shadow deployment pipeline enterprise software &amp; saas research &amp; r&amp;d engineering velocity agentic-rl production-traces amazon-bedrock sagemaker offline-evals amazon bedrock agentcore amazon sagemaker ai amazon s3 mock replay &amp; shadow evaluation">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Research &amp; R&amp;D</span>
+          <time class="card-date" datetime="2026-12-22">Dec 22, 2026</time>
+        </div>
+        <p class="card-company">Zuora</p>
+        <h2 class="card-title"><a href="./cases/zuora-agentic-rl-production-traces-aws/">Closing the Agent Optimization Loop with Agentic RL on Production Traces</a></h2>
+        <p class="card-summary">Zuora turned real production agent traces into 3,098 training tasks and 1,000 held-out replay sessions to continuously optimize its production agents via agentic reinforcement learning on AWS.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">3,098 production-trace RL tasks &amp; 1,000-session offline replay + shadow deployment pipeline</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/zuora-agentic-rl-production-traces-aws/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="anthropic"
+        data-sector="AI &amp; Research"
+        data-department="Research &amp; R&amp;D"
+        data-impact="Research &amp; R&amp;D"
+        data-tags="autonomous-agents,ai-research,claude-code,rd-automation,ai-safety"
+        data-date="2026-12-21"
+        data-search="anthropic how ai is transforming internal frontier ai research anthropic measured how its researchers used ai agents across 542 r&amp;d workstreams throughout 2026, shifting human roles from direct execution to agent supervision. 100× median researcher spend on ai agents in 2026; ~75% of analysis and coding at al4+ ai &amp; research research &amp; r&amp;d research &amp; r&amp;d autonomous-agents ai-research claude-code rd-automation ai-safety claude code cowork internal anthropic agents anthropic r&amp;d automation index">
+        <div class="card-meta">
+          <span class="badge badge-sector">AI &amp; Research</span>
+          <span class="badge badge-dept">Research &amp; R&amp;D</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">Anthropic</p>
+        <h2 class="card-title"><a href="./cases/anthropic-ai-research/">How AI Is Transforming Internal Frontier AI Research</a></h2>
+        <p class="card-summary">Anthropic measured how its researchers used AI agents across 542 R&amp;D workstreams throughout 2026, shifting human roles from direct execution to agent supervision.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">100× median researcher spend on AI agents in 2026; ~75% of analysis and coding at AL4+</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Research &amp; R&amp;D</span>
+          <a class="card-cta" href="./cases/anthropic-ai-research/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="github"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="agent-skills,github-copilot,legal,documentation,social-media"
+        data-date="2026-12-21"
+        data-search="github five copilot skills github employees use every day across teams five github teams—docs, legal, social media, open source programs, and engineering management—packaged recurring workflows into versioned skill.md folders reviewed via pull requests. 5 cross-team workflows standardized as pr-reviewed skill.md folders across docs, legal, social &amp; eng developer tools &amp; cloud operations &amp; cross-team internal operations agent-skills github-copilot legal documentation social-media github copilot app github copilot cli skill.md eyeball plugin (legal) github pull requests">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">GitHub</p>
+        <h2 class="card-title"><a href="./cases/github-copilot-skills-internal/">Five Copilot Skills GitHub Employees Use Every Day Across Teams</a></h2>
+        <p class="card-summary">Five GitHub teams—Docs, Legal, Social Media, Open Source Programs, and Engineering Management—packaged recurring workflows into versioned SKILL.md folders reviewed via pull requests.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">5 cross-team workflows standardized as PR-reviewed SKILL.md folders across Docs, Legal, Social &amp; Eng</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/github-copilot-skills-internal/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="hebbia"
+        data-sector="Finance &amp; Fintech"
+        data-department="Research &amp; R&amp;D"
+        data-impact="Research &amp; R&amp;D"
+        data-tags="financial-analysis,m-and-a,gpt-6-3-astra,citations,agent-efficiency"
+        data-date="2026-12-21"
+        data-search="hebbia hebbia reaches sourced m&amp;a answers in 40% fewer agent steps with gpt-6.3 hebbia upgraded its m&amp;a research agents to gpt-6.3 astra, enabling bankers, investors, and lawyers to analyze financial statements and contracts with sourced citations in 40% fewer steps. 40% fewer agent reasoning steps to reach sourced financial &amp; contract answers finance &amp; fintech research &amp; r&amp;d research &amp; r&amp;d financial-analysis m-and-a gpt-6-3-astra citations agent-efficiency gpt-6.3 astra (openai api) hebbia m&amp;a agent platform source citation engine">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Research &amp; R&amp;D</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">Hebbia</p>
+        <h2 class="card-title"><a href="./cases/hebbia-gpt63-astra-ma-research/">Hebbia Reaches Sourced M&amp;A Answers in 40% Fewer Agent Steps with GPT-6.3</a></h2>
+        <p class="card-summary">Hebbia upgraded its M&amp;A research agents to GPT-6.3 Astra, enabling bankers, investors, and lawyers to analyze financial statements and contracts with sourced citations in 40% fewer steps.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">40% fewer agent reasoning steps to reach sourced financial &amp; contract answers</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Research &amp; R&amp;D</span>
+          <a class="card-cta" href="./cases/hebbia-gpt63-astra-ma-research/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="openai"
+        data-sector="AI &amp; Research"
+        data-department="Research &amp; R&amp;D"
+        data-impact="Research &amp; R&amp;D"
+        data-tags="scientific-research,theoretical-physics,gpt-ada,proofs,voyager"
+        data-date="2026-12-21"
+        data-search="openai gpt-ada in theoretical physics: progress on two decades-old problems physicists used gpt-ada (via the openai voyager program) in two preprints to synthesize the simplest m-theory model of cosmic acceleration and advance real-time standard model lattice simulations. 2 physics preprints delivering the simplest m-theory accelerating universe model to date ai &amp; research research &amp; r&amp;d research &amp; r&amp;d scientific-research theoretical-physics gpt-ada proofs voyager gpt-ada (openai voyager) gpt-6 astra numerical stability verification">
+        <div class="card-meta">
+          <span class="badge badge-sector">AI &amp; Research</span>
+          <span class="badge badge-dept">Research &amp; R&amp;D</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">OpenAI</p>
+        <h2 class="card-title"><a href="./cases/openai-gpt-ada-theoretical-physics/">GPT-Ada in Theoretical Physics: Progress on Two Decades-Old Problems</a></h2>
+        <p class="card-summary">Physicists used GPT-Ada (via the OpenAI Voyager program) in two preprints to synthesize the simplest M-theory model of cosmic acceleration and advance real-time Standard Model lattice simulations.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">2 physics preprints delivering the simplest M-theory accelerating universe model to date</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Research &amp; R&amp;D</span>
+          <a class="card-cta" href="./cases/openai-gpt-ada-theoretical-physics/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="replit"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="agent-swarms,replit-missions,billing,api,formal-verification"
+        data-date="2026-12-21"
+        data-search="replit replit missions: agent swarms to rebuild billing and ship an admin api replit deployed coordinated ai agent swarms via replit missions to build an in-house billing system (avoiding a 7-figure vendor cost) and ship 73 admin api endpoints in 27 hours. 73 admin api endpoints in 27 hours (vs 3 weeks) &amp; in-house billing replacing 7-figure/yr vendor developer tools &amp; cloud software engineering engineering velocity agent-swarms replit-missions billing api formal-verification replit missions ai agent swarms slack (human-in-the-loop) github pull requests">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-21">Dec 21, 2026</time>
+        </div>
+        <p class="card-company">Replit</p>
+        <h2 class="card-title"><a href="./cases/replit-missions-billing-admin-api/">Replit Missions: Agent Swarms to Rebuild Billing and Ship an Admin API</a></h2>
+        <p class="card-summary">Replit deployed coordinated AI agent swarms via Replit Missions to build an in-house billing system (avoiding a 7-figure vendor cost) and ship 73 Admin API endpoints in 27 hours.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">73 Admin API endpoints in 27 hours (vs 3 weeks) &amp; in-house billing replacing 7-figure/yr vendor</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/replit-missions-billing-admin-api/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="abundance wealth counselors"
+        data-sector="Finance &amp; Fintech"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="wealth-management,chatgpt,codex,smb,document-automation"
+        data-date="2026-12-18"
+        data-search="abundance wealth counselors how a small wealth firm automates paperwork and builds custom tools with ai boutique advisory firm abundance wealth counselors uses chatgpt and codex to compress hours of client paperwork and preparation into minutes while building custom internal tools. client prep &amp; paperwork compressed from hours to minutes with custom codex-built tools finance &amp; fintech operations &amp; cross-team internal operations wealth-management chatgpt codex smb document-automation chatgpt openai codex">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-18">Dec 18, 2026</time>
+        </div>
+        <p class="card-company">Abundance Wealth Counselors</p>
+        <h2 class="card-title"><a href="./cases/abundance-wealth-counselors-chatgpt-codex/">How a Small Wealth Firm Automates Paperwork and Builds Custom Tools with AI</a></h2>
+        <p class="card-summary">Boutique advisory firm Abundance Wealth Counselors uses ChatGPT and Codex to compress hours of client paperwork and preparation into minutes while building custom internal tools.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Client prep &amp; paperwork compressed from hours to minutes with custom Codex-built tools</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/abundance-wealth-counselors-chatgpt-codex/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="morgan stanley"
+        data-sector="Finance &amp; Fintech"
+        data-department="Finance &amp; Back Office"
+        data-impact="Finance &amp; Back Office"
+        data-tags="claude,financial-reconciliation,fund-administration,exception-handling,controllers"
+        data-date="2026-12-18"
+        data-search="morgan stanley investigating 18,000 monthly financial breaks with claude agents morgan stanley partnered with anthropic to build ai agents that trace cross-system financial discrepancies (&#39;breaks&#39;) during monthly close and support hedge fund administration. 18,000 cross-system financial breaks investigated in the agent&#39;s first month of production finance &amp; fintech finance &amp; back office finance &amp; back office claude financial-reconciliation fund-administration exception-handling controllers claude (anthropic) cross-system financial reconciliation agents morgan stanley fund services workflows">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Finance &amp; Back Office</span>
+          <time class="card-date" datetime="2026-12-18">Dec 18, 2026</time>
+        </div>
+        <p class="card-company">Morgan Stanley</p>
+        <h2 class="card-title"><a href="./cases/morgan-stanley-claude-financial-reconciliation/">Investigating 18,000 Monthly Financial Breaks with Claude Agents</a></h2>
+        <p class="card-summary">Morgan Stanley partnered with Anthropic to build AI agents that trace cross-system financial discrepancies (&#39;breaks&#39;) during monthly close and support hedge fund administration.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">18,000 cross-system financial breaks investigated in the agent&#39;s first month of production</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Finance &amp; Back Office</span>
+          <a class="card-cta" href="./cases/morgan-stanley-claude-financial-reconciliation/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="databricks"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,omnigent,pull-requests,git-worktrees,cross-harness-memory"
+        data-date="2026-12-17"
+        data-search="databricks how databricks runs 700+ software factories on omnigent databricks engineering teams run over 700 software factories on omnigent using dependency-driven workflows, isolated git worktrees, kanban boards, and cross-harness memory. 700+ software factories on omnigent merged 46,000 pull requests in a single month developer tools &amp; cloud software engineering engineering velocity software-factory omnigent pull-requests git-worktrees cross-harness-memory omnigent git worktrees dependency-graph workflows cross-harness memory">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-17">Dec 17, 2026</time>
+        </div>
+        <p class="card-company">Databricks</p>
+        <h2 class="card-title"><a href="./cases/databricks-700-software-factories-omnigent/">How Databricks Runs 700+ Software Factories on Omnigent</a></h2>
+        <p class="card-summary">Databricks engineering teams run over 700 software factories on Omnigent using dependency-driven workflows, isolated git worktrees, Kanban boards, and cross-harness memory.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">700+ software factories on Omnigent merged 46,000 pull requests in a single month</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/databricks-700-software-factories-omnigent/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="datadog"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="mcp,ci-cd,claude-code,agent-experience,benchmarking"
+        data-date="2026-12-17"
+        data-search="datadog measuring whether ci/cd tooling is ready for ai agents via mcp datadog benchmarked claude code across 16 real ci/cd tasks with and without its software delivery mcp toolset, improving pass rates while lowering both cost and latency. task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22 developer tools &amp; cloud software engineering engineering velocity mcp ci-cd claude-code agent-experience benchmarking datadog software delivery mcp claude code (sonnet 4.6) 16-task ci/cd agent benchmark">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-17">Dec 17, 2026</time>
+        </div>
+        <p class="card-company">Datadog</p>
+        <h2 class="card-title"><a href="./cases/datadog-measuring-ci-cd-agent-experience/">Measuring Whether CI/CD Tooling Is Ready for AI Agents via MCP</a></h2>
+        <p class="card-summary">Datadog benchmarked Claude Code across 16 real CI/CD tasks with and without its Software Delivery MCP toolset, improving pass rates while lowering both cost and latency.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Task pass rate rose from 11/16 to 14/16; latency fell 45s → 34s &amp; cost $0.26 → $0.21–$0.22</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/datadog-measuring-ci-cd-agent-experience/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="perfectted"
+        data-sector="E-Commerce &amp; Retail"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="marketing-automation,events,chatgpt,codex,smb"
+        data-date="2026-12-17"
+        data-search="perfectted how perfectted cut campaign cycles from months to weeks &amp; saved 600 event hours uk beverage brand perfectted scaled chatgpt, codex, and openai api workflows across its growing team—logging 84,000+ interactions in 2026 and cutting campaign planning from months to weeks. ~600 hours returned to events team; campaigns cut from months to weeks; 84,000+ interactions in 2026 e-commerce &amp; retail marketing &amp; sales customer, sales &amp; marketing marketing-automation events chatgpt codex smb chatgpt openai codex openai api">
+        <div class="card-meta">
+          <span class="badge badge-sector">E-Commerce &amp; Retail</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-12-17">Dec 17, 2026</time>
+        </div>
+        <p class="card-company">PerfectTed</p>
+        <h2 class="card-title"><a href="./cases/perfectted-openai-marketing-events/">How PerfectTed Cut Campaign Cycles from Months to Weeks &amp; Saved 600 Event Hours</a></h2>
+        <p class="card-summary">UK beverage brand PerfectTed scaled ChatGPT, Codex, and OpenAI API workflows across its growing team—logging 84,000+ interactions in 2026 and cutting campaign planning from months to weeks.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">~600 hours returned to events team; campaigns cut from months to weeks; 84,000+ interactions in 2026</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="./cases/perfectted-openai-marketing-events/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="robinhood"
+        data-sector="Finance &amp; Fintech"
+        data-department="Security &amp; IT Operations"
+        data-impact="Security &amp; Compliance"
+        data-tags="agentic-soc,security-operations,alert-triage,risk-reduction,infrastructure"
+        data-date="2026-12-17"
+        data-search="robinhood building an agentic soc: treating security agents as infrastructure robinhood&#39;s security operations team expanded alert investigation capacity by building an agentic soc designed as hardened infrastructure rather than ad-hoc analyst assistants. expanded soc detection &amp; investigation capacity tied directly to security risk reduction finance &amp; fintech security &amp; it operations security &amp; compliance agentic-soc security-operations alert-triage risk-reduction infrastructure robinhood agentic soc automated investigation pipelines disposition guardrails">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-17">Dec 17, 2026</time>
+        </div>
+        <p class="card-company">Robinhood</p>
+        <h2 class="card-title"><a href="./cases/robinhood-agentic-soc/">Building an Agentic SOC: Treating Security Agents as Infrastructure</a></h2>
+        <p class="card-summary">Robinhood&#39;s Security Operations team expanded alert investigation capacity by building an Agentic SOC designed as hardened infrastructure rather than ad-hoc analyst assistants.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Expanded SOC detection &amp; investigation capacity tied directly to security risk reduction</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Security &amp; Compliance</span>
+          <a class="card-cta" href="./cases/robinhood-agentic-soc/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="t-mobile"
+        data-sector="Telecom &amp; Infrastructure"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="claude,nexcode,debugging,telecom,app-development"
+        data-date="2026-12-17"
+        data-search="t-mobile how t-mobile builds app experiences 3× faster with claude and nexcode t-mobile expanded claude across its software engineering teams and nexcode platform to build new customer app experiences three times faster and trace complex transaction failures in minutes. 3× faster customer app experience delivery; transaction debugging cut from hours/days to minutes telecom &amp; infrastructure software engineering engineering velocity claude nexcode debugging telecom app-development claude t-mobile nexcode distributed log &amp; transaction analysis">
+        <div class="card-meta">
+          <span class="badge badge-sector">Telecom &amp; Infrastructure</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-17">Dec 17, 2026</time>
+        </div>
+        <p class="card-company">T-Mobile</p>
+        <h2 class="card-title"><a href="./cases/t-mobile-claude-nexcode-engineering/">How T-Mobile Builds App Experiences 3× Faster with Claude and NexCode</a></h2>
+        <p class="card-summary">T-Mobile expanded Claude across its software engineering teams and NexCode platform to build new customer app experiences three times faster and trace complex transaction failures in minutes.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">3× faster customer app experience delivery; transaction debugging cut from hours/days to minutes</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/t-mobile-claude-nexcode-engineering/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="atlassian"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Security &amp; IT Operations"
+        data-impact="Internal Operations"
+        data-tags="it-service-desk,rovo,autonomous-resolution,ticket-automation,l1-support"
+        data-date="2026-12-16"
+        data-search="atlassian how atlassian&#39;s it service desk autonomously resolves 30% of tickets atlassian&#39;s internal it service desk scaled rovo&#39;s request resolver agent from 0% to 30% of level 1 tickets resolved autonomously in four months. 0% to 30% of it service desk l1 tickets resolved autonomously in 4 months enterprise software &amp; saas security &amp; it operations internal operations it-service-desk rovo autonomous-resolution ticket-automation l1-support rovo request resolver agent atlassian itsd workflows automated runbooks">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-16">Dec 16, 2026</time>
+        </div>
+        <p class="card-company">Atlassian</p>
+        <h2 class="card-title"><a href="./cases/atlassian-autonomous-it-service-desk/">How Atlassian&#39;s IT Service Desk Autonomously Resolves 30% of Tickets</a></h2>
+        <p class="card-summary">Atlassian&#39;s internal IT Service Desk scaled Rovo&#39;s Request Resolver agent from 0% to 30% of Level 1 tickets resolved autonomously in four months.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">0% to 30% of IT Service Desk L1 tickets resolved autonomously in 4 months</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/atlassian-autonomous-it-service-desk/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="brex"
+        data-sector="Finance &amp; Fintech"
+        data-department="Security &amp; IT Operations"
+        data-impact="Security &amp; Compliance"
+        data-tags="security-reviews,daybreak,fintech,false-positives,trust"
+        data-date="2026-12-16"
+        data-search="brex accelerating fintech security reviews with daybreak at brex brex&#39;s trust team tested openai daybreak to review software changes at developer shipping speed, cutting false alarms so senior security engineers focus on complex investigations. fewer false alarms in fintech security reviews, freeing senior engineers for deep investigations finance &amp; fintech security &amp; it operations security &amp; compliance security-reviews daybreak fintech false-positives trust openai daybreak brex security review workflow">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-16">Dec 16, 2026</time>
+        </div>
+        <p class="card-company">Brex</p>
+        <h2 class="card-title"><a href="./cases/brex-daybreak-security-reviews/">Accelerating Fintech Security Reviews with Daybreak at Brex</a></h2>
+        <p class="card-summary">Brex&#39;s Trust team tested OpenAI Daybreak to review software changes at developer shipping speed, cutting false alarms so senior security engineers focus on complex investigations.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Fewer false alarms in fintech security reviews, freeing senior engineers for deep investigations</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Security &amp; Compliance</span>
+          <a class="card-cta" href="./cases/brex-daybreak-security-reviews/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="skai"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="autonomous-agents,pull-requests,ci-pass-rate,infrastructure,teamwork"
+        data-date="2026-12-16"
+        data-search="skai skai&#39;s autonomous engineering agent platform: 75% prs merged without regression skai&#39;s infrastructure and ai team launched an internal autonomous engineering agent platform, growing agent-authored code changes from ~1% to 12% with a 75% regression-free merge rate. 75% of agent prs merged without regression; 60% pass ci on first attempt; code share 1% → 12% enterprise software &amp; saas software engineering engineering velocity autonomous-agents pull-requests ci-pass-rate infrastructure teamwork skai internal autonomous agent platform automated ci checks &amp; pr review">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-16">Dec 16, 2026</time>
+        </div>
+        <p class="card-company">Skai</p>
+        <h2 class="card-title"><a href="./cases/skai-akai-autonomous-engineering-agents/">Skai&#39;s Autonomous Engineering Agent Platform: 75% PRs Merged Without Regression</a></h2>
+        <p class="card-summary">Skai&#39;s Infrastructure and AI team launched an internal autonomous engineering agent platform, growing agent-authored code changes from ~1% to 12% with a 75% regression-free merge rate.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">75% of agent PRs merged without regression; 60% pass CI on first attempt; code share 1% → 12%</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/skai-akai-autonomous-engineering-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="snyk"
+        data-sector="Cybersecurity"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,forge,post-quantum,security-rules,review-bottleneck"
+        data-date="2026-12-16"
+        data-search="snyk what building the snyk software factory (forge) taught engineering using its forge software factory, snyk shipped 140+ platform releases and 63+ ga features in 2026—including shipping a post-quantum cryptography detection rule across 21 languages overnight. 140+ releases &amp; 63+ ga features in 2026; post-quantum rule live across 21 languages overnight cybersecurity software engineering engineering velocity software-factory forge post-quantum security-rules review-bottleneck snyk forge software factory ai coding agents multi-language rule pipeline">
+        <div class="card-meta">
+          <span class="badge badge-sector">Cybersecurity</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-16">Dec 16, 2026</time>
+        </div>
+        <p class="card-company">Snyk</p>
+        <h2 class="card-title"><a href="./cases/snyk-forge-software-factory/">What Building the Snyk Software Factory (Forge) Taught Engineering</a></h2>
+        <p class="card-summary">Using its Forge software factory, Snyk shipped 140+ platform releases and 63+ GA features in 2026—including shipping a post-quantum cryptography detection rule across 21 languages overnight.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">140+ releases &amp; 63+ GA features in 2026; post-quantum rule live across 21 languages overnight</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/snyk-forge-software-factory/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="emporia research"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="code-review,verification,pull-requests,post-merge-observability,throughput"
+        data-date="2026-12-15"
+        data-search="emporia research merged is not done: why emporia retired line-by-line code review at 2.5× pr volume when monthly merged prs jumped 2.5× (from 116 to 295) and first-approval wait times quadrupled from 6 to 24 hours, emporia retired manual line-by-line review for most changes in favor of rigorous outcome verification. prs/month grew 116 → 295 (2.5×) &amp; 1,000+ line prs nearly tripled, driving shift from diff reading to outcome verification enterprise software &amp; saas software engineering code review &amp; qa code-review verification pull-requests post-merge-observability throughput automated verification &amp; production outcome checks pr throughput &amp; wait-time telemetry">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-15">Dec 15, 2026</time>
+        </div>
+        <p class="card-company">Emporia Research</p>
+        <h2 class="card-title"><a href="./cases/emporia-research-retiring-line-by-line-review/">Merged Is Not Done: Why Emporia Retired Line-by-Line Code Review at 2.5× PR Volume</a></h2>
+        <p class="card-summary">When monthly merged PRs jumped 2.5× (from 116 to 295) and first-approval wait times quadrupled from 6 to 24 hours, Emporia retired manual line-by-line review for most changes in favor of rigorous outcome verification.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">PRs/month grew 116 → 295 (2.5×) &amp; 1,000+ line PRs nearly tripled, driving shift from diff reading to outcome verification</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/emporia-research-retiring-line-by-line-review/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="futurethink"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="executive-ops,salesforce,calendar-automation,reporting,adoption-roadmap"
+        data-date="2026-12-15"
+        data-search="futurethink how futurethink saved 33+ hours/week across calendar, crm, content &amp; reporting innovation consultancy futurethink turned itself into its own agentic ai case study—eliminating manual calendar management and saving 33+ hours weekly across salesforce pipeline ops, scripts, and reporting. 8+ hrs/wk calendar, 10+ hrs/wk salesforce ops, 10+ hrs/wk reporting &amp; 5+ hrs/script saved it services &amp; agencies operations &amp; cross-team internal operations executive-ops salesforce calendar-automation reporting adoption-roadmap calendar management agents salesforce pipeline agents automated notetaking &amp; reporting workflows">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-15">Dec 15, 2026</time>
+        </div>
+        <p class="card-company">FutureThink</p>
+        <h2 class="card-title"><a href="./cases/futurethink-own-agentic-ai-case-study/">How FutureThink Saved 33+ Hours/Week Across Calendar, CRM, Content &amp; Reporting</a></h2>
+        <p class="card-summary">Innovation consultancy FutureThink turned itself into its own agentic AI case study—eliminating manual calendar management and saving 33+ hours weekly across Salesforce pipeline ops, scripts, and reporting.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">8+ hrs/wk calendar, 10+ hrs/wk Salesforce ops, 10+ hrs/wk reporting &amp; 5+ hrs/script saved</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/futurethink-own-agentic-ai-case-study/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="meesho"
+        data-sector="E-Commerce &amp; Retail"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="code-review,codex-sdk,gpt-6-1-sol,e-commerce,risk-triage"
+        data-date="2026-12-15"
+        data-search="meesho how meesho clears low-risk pull requests with codex and gpt-6.1 sol indian e-commerce marketplace meesho built a code review system using gpt-6.1 sol and the codex sdk that verifies proven bugs, clears low-risk prs faster, and escalates cross-service risks to humans. automated risk-tiered pr review clearing low-risk changes while routing cross-service risks to humans e-commerce &amp; retail software engineering code review &amp; qa code-review codex-sdk gpt-6-1-sol e-commerce risk-triage gpt-6.1 sol codex sdk risk-tiered pr review pipeline">
+        <div class="card-meta">
+          <span class="badge badge-sector">E-Commerce &amp; Retail</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-15">Dec 15, 2026</time>
+        </div>
+        <p class="card-company">Meesho</p>
+        <h2 class="card-title"><a href="./cases/meesho-codex-low-risk-pr-review/">How Meesho Clears Low-Risk Pull Requests with Codex and GPT-6.1 Sol</a></h2>
+        <p class="card-summary">Indian e-commerce marketplace Meesho built a code review system using GPT-6.1 Sol and the Codex SDK that verifies proven bugs, clears low-risk PRs faster, and escalates cross-service risks to humans.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Automated risk-tiered PR review clearing low-risk changes while routing cross-service risks to humans</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/meesho-codex-low-risk-pr-review/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="port"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="bug-fixing,software-catalog,preview-environments,scorecards,platform-engineering"
+        data-date="2026-12-15"
+        data-search="port how port uses its own platform to let ai agents fix 25% of bugs internal developer portal company port pointed its own catalog, preview environments, and 4-check scorecard at its bug queue—allowing ai agents to safely fix 25% of port&#39;s bugs. ai agents safely fix 25% of port&#39;s bugs using preview environments &amp; a 4-check scorecard developer tools &amp; cloud software engineering code review &amp; qa bug-fixing software-catalog preview-environments scorecards platform-engineering port software catalog coding agents ephemeral preview environments 4-check quality scorecard">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-15">Dec 15, 2026</time>
+        </div>
+        <p class="card-company">Port</p>
+        <h2 class="card-title"><a href="./cases/port-io-bug-factory-line/">How Port Uses Its Own Platform to Let AI Agents Fix 25% of Bugs</a></h2>
+        <p class="card-summary">Internal developer portal company Port pointed its own catalog, preview environments, and 4-check scorecard at its bug queue—allowing AI agents to safely fix 25% of Port&#39;s bugs.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">AI agents safely fix 25% of Port&#39;s bugs using preview environments &amp; a 4-check scorecard</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/port-io-bug-factory-line/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="qovery"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,plan-first,decision-records,merge-requests,agentic-infrastructure"
+        data-date="2026-12-15"
+        data-search="qovery how qovery built a plan-first ai software factory from issue to merge request qovery built a structured ai software factory where engineers agree on the implementation plan before agents write code, every change is reviewed, and decision records preserve architectural rationale. standardized issue-to-mr software factory with upfront plan agreement &amp; persistent decision records developer tools &amp; cloud software engineering engineering velocity software-factory plan-first decision-records merge-requests agentic-infrastructure qovery ai software factory plan-first spec workflows architectural decision records">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-15">Dec 15, 2026</time>
+        </div>
+        <p class="card-company">Qovery</p>
+        <h2 class="card-title"><a href="./cases/qovery-ai-software-factory/">How Qovery Built a Plan-First AI Software Factory from Issue to Merge Request</a></h2>
+        <p class="card-summary">Qovery built a structured AI software factory where engineers agree on the implementation plan before agents write code, every change is reviewed, and decision records preserve architectural rationale.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Standardized issue-to-MR software factory with upfront plan agreement &amp; persistent decision records</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/qovery-ai-software-factory/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="coderabbit"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Engineering Velocity"
+        data-tags="codex,design-to-code,pull-requests,animations,cross-functional"
+        data-date="2026-12-14"
+        data-search="coderabbit from design to production pull requests: how a designer ships with codex at coderabbit, designer isabella wang used codex to ship her first production pull request in one day and build a production ascii animation in ~20 minutes instead of a week+ by hand. first production pr shipped in 1 day; final ascii animation built in ~20 min (vs 1+ week by hand) developer tools &amp; cloud operations &amp; cross-team engineering velocity codex design-to-code pull-requests animations cross-functional openai codex github pull requests">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-14">Dec 14, 2026</time>
+        </div>
+        <p class="card-company">CodeRabbit</p>
+        <h2 class="card-title"><a href="./cases/coderabbit-designer-production-codex/">From Design to Production Pull Requests: How a Designer Ships with Codex</a></h2>
+        <p class="card-summary">At CodeRabbit, designer Isabella Wang used Codex to ship her first production pull request in one day and build a production ASCII animation in ~20 minutes instead of a week+ by hand.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">First production PR shipped in 1 day; final ASCII animation built in ~20 min (vs 1+ week by hand)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/coderabbit-designer-production-codex/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="meta"
+        data-sector="Telecom &amp; Infrastructure"
+        data-department="Security &amp; IT Operations"
+        data-impact="Security &amp; Compliance"
+        data-tags="privacy-compliance,vulnerability-discovery,security-pipeline,true-positive-rate"
+        data-date="2026-12-14"
+        data-search="meta ai-assisted privacy vulnerability discovery with a 76% true-positive rate at meta meta&#39;s security &amp; privacy team built an ai-assisted compliance pipeline that translates its large library of privacy requirements into targeted checks against code implementations, reaching a 76% true-positive rate. 76% true-positive rate discovering privacy compliance vulnerabilities across production implementations telecom &amp; infrastructure security &amp; it operations security &amp; compliance privacy-compliance vulnerability-discovery security-pipeline true-positive-rate meta ai-assisted privacy pipeline privacy requirements library">
+        <div class="card-meta">
+          <span class="badge badge-sector">Telecom &amp; Infrastructure</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-14">Dec 14, 2026</time>
+        </div>
+        <p class="card-company">Meta</p>
+        <h2 class="card-title"><a href="./cases/meta-ai-privacy-vulnerability-discovery/">AI-Assisted Privacy Vulnerability Discovery with a 76% True-Positive Rate at Meta</a></h2>
+        <p class="card-summary">Meta&#39;s Security &amp; Privacy team built an AI-assisted compliance pipeline that translates its large library of privacy requirements into targeted checks against code implementations, reaching a 76% true-positive rate.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">76% true-positive rate discovering privacy compliance vulnerabilities across production implementations</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Security &amp; Compliance</span>
+          <a class="card-cta" href="./cases/meta-ai-privacy-vulnerability-discovery/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="mixi"
+        data-sector="Consumer &amp; Media"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="codex,gaming,prototyping,robotics,enterprise-adoption"
+        data-date="2026-12-14"
+        data-search="mixi how teams across mixi build software and play-test games with codex japanese tech company mixi (monster strike, familyalbum) rolled out chatgpt enterprise and codex company-wide—now assisting at least 80% of its coding work and enabling non-coders to ship prototypes. ai assists 80%+ of mixi&#39;s coding work; non-coder built a robot sensor prototype in 1 day / 1 week to test consumer &amp; media software engineering engineering velocity codex gaming prototyping robotics enterprise-adoption openai codex chatgpt enterprise automated mobile game play-testing">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-14">Dec 14, 2026</time>
+        </div>
+        <p class="card-company">MIXI</p>
+        <h2 class="card-title"><a href="./cases/mixi-codex-company-wide-software/">How Teams Across MIXI Build Software and Play-Test Games with Codex</a></h2>
+        <p class="card-summary">Japanese tech company MIXI (Monster Strike, FamilyAlbum) rolled out ChatGPT Enterprise and Codex company-wide—now assisting at least 80% of its coding work and enabling non-coders to ship prototypes.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">AI assists 80%+ of MIXI&#39;s coding work; non-coder built a robot sensor prototype in 1 day / 1 week to test</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/mixi-codex-company-wide-software/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="pyl.tech"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Finance &amp; Back Office"
+        data-tags="gemini-agent,project-governance,margin-protection,bigquery,erp-crm"
+        data-date="2026-12-14"
+        data-search="pyl.tech how pyl.tech protected 6% project margin with a gemini governance agent pyl.tech connected a gemini agent across 20+ operational data sources (hubspot, cpq, erp, timesheets, bigquery, jira) to catch budget drift and scope creep early—protecting an estimated 6% project margin in 3 weeks. ~6% project margin protected in first 3 weeks; ~8 hours/week saved for director of engineering it services &amp; agencies operations &amp; cross-team finance &amp; back office gemini-agent project-governance margin-protection bigquery erp-crm google gemini agent hubspot &amp; internal cpq erp &amp; timesheets bigquery, jira &amp; google workspace">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-14">Dec 14, 2026</time>
+        </div>
+        <p class="card-company">Pyl.Tech</p>
+        <h2 class="card-title"><a href="./cases/pyltech-gemini-project-delivery-governance/">How Pyl.Tech Protected 6% Project Margin with a Gemini Governance Agent</a></h2>
+        <p class="card-summary">Pyl.Tech connected a Gemini agent across 20+ operational data sources (HubSpot, CPQ, ERP, timesheets, BigQuery, Jira) to catch budget drift and scope creep early—protecting an estimated 6% project margin in 3 weeks.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">~6% project margin protected in first 3 weeks; ~8 hours/week saved for Director of Engineering</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Finance &amp; Back Office</span>
+          <a class="card-cta" href="./cases/pyltech-gemini-project-delivery-governance/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="roblox"
+        data-sector="Consumer &amp; Media"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="ai-code-review,autonomous-approval,custom-harness,precision-recall,pull-requests"
+        data-date="2026-12-14"
+        data-search="roblox how roblox uses ai to review 30,000 code changes a week roblox built a custom-harness ai code review agent that has reviewed 400,000+ prs, handles 30,000+ reviews per week, and autonomously approves over 15% of merged prs. 30,000+ pr reviews/week, 15%+ autonomous approvals, 86% lower cost &amp; 77% finding acceptance consumer &amp; media software engineering code review &amp; qa ai-code-review autonomous-approval custom-harness precision-recall pull-requests roblox ai code review agent purpose-built review harness precision &amp; lgtm alignment evals">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-14">Dec 14, 2026</time>
+        </div>
+        <p class="card-company">Roblox</p>
+        <h2 class="card-title"><a href="./cases/roblox-ai-code-review-30000-weekly/">How Roblox Uses AI to Review 30,000 Code Changes a Week</a></h2>
+        <p class="card-summary">Roblox built a custom-harness AI code review agent that has reviewed 400,000+ PRs, handles 30,000+ reviews per week, and autonomously approves over 15% of merged PRs.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">30,000+ PR reviews/week, 15%+ autonomous approvals, 86% lower cost &amp; 77% finding acceptance</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/roblox-ai-code-review-30000-weekly/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="upvest"
+        data-sector="Finance &amp; Fintech"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="agentic-operations,fintech,traceability,investigations,investment-infra"
+        data-date="2026-12-14"
+        data-search="upvest agentic operations at upvest: scaling regulated investment infrastructure european investment infrastructure fintech upvest adopted agentic operations to scale operational volume without linear headcount growth—cutting multi-hour investigations down to minutes with full source traceability. multi-hour operational investigations cut to a single question in minutes with full source traceability finance &amp; fintech operations &amp; cross-team internal operations agentic-operations fintech traceability investigations investment-infra upvest agentic operations platform traceable investigation agents">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-14">Dec 14, 2026</time>
+        </div>
+        <p class="card-company">Upvest</p>
+        <h2 class="card-title"><a href="./cases/upvest-agentic-operations-investment-infra/">Agentic Operations at Upvest: Scaling Regulated Investment Infrastructure</a></h2>
+        <p class="card-summary">European investment infrastructure fintech Upvest adopted Agentic Operations to scale operational volume without linear headcount growth—cutting multi-hour investigations down to minutes with full source traceability.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Multi-hour operational investigations cut to a single question in minutes with full source traceability</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/upvest-agentic-operations-investment-infra/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="saastr"
+        data-sector="Consumer &amp; Media"
+        data-department="Finance &amp; Back Office"
+        data-impact="Finance &amp; Back Office"
+        data-tags="finance-close,accounting-agents,human-in-the-loop,back-office,reconciliation"
+        data-date="2026-12-12"
+        data-search="saastr closing fiscal year books in one day instead of two months with ai agents saastr used ai agents to execute both its november month-end close and full fiscal year close in a single day, with its longtime part-time cfo/controller reviewing every number and signing off. full fiscal year close completed in 1 day instead of ~2 months, with cfo sign-off consumer &amp; media finance &amp; back office finance &amp; back office finance-close accounting-agents human-in-the-loop back-office reconciliation finance reconciliation ai agents cfo / controller review loop">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Finance &amp; Back Office</span>
+          <time class="card-date" datetime="2026-12-12">Dec 12, 2026</time>
+        </div>
+        <p class="card-company">SaaStr</p>
+        <h2 class="card-title"><a href="./cases/saastr-ai-agents-fiscal-year-close/">Closing Fiscal Year Books in One Day Instead of Two Months with AI Agents</a></h2>
+        <p class="card-summary">SaaStr used AI agents to execute both its November month-end close and full fiscal year close in a single day, with its longtime part-time CFO/controller reviewing every number and signing off.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Full fiscal year close completed in 1 day instead of ~2 months, with CFO sign-off</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Finance &amp; Back Office</span>
+          <a class="card-cta" href="./cases/saastr-ai-agents-fiscal-year-close/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="mozilla"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Security &amp; IT Operations"
+        data-impact="Security &amp; Compliance"
+        data-tags="browser-security,vulnerability-discovery,gpt-6-cyber,daybreak,firefox"
+        data-date="2026-12-11"
+        data-search="mozilla how mozilla found 146 firefox bugs in three weeks with gpt-6 cyber mozilla deployed an agentic gpt-6 cyber workflow on current firefox code—a browser hardened for decades—uncovering 146 bugs in ~3 weeks, including 17 high-severity vulnerabilities. 146 firefox bugs found in ~3 weeks (17 high-severity); ~8× more bugs found and fixed vs 2025 developer tools &amp; cloud security &amp; it operations security &amp; compliance browser-security vulnerability-discovery gpt-6-cyber daybreak firefox gpt-6 cyber openai daybreak openai codex firefox security pipeline">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-11">Dec 11, 2026</time>
+        </div>
+        <p class="card-company">Mozilla</p>
+        <h2 class="card-title"><a href="./cases/mozilla-firefox-security-gpt6-cyber/">How Mozilla Found 146 Firefox Bugs in Three Weeks with GPT-6 Cyber</a></h2>
+        <p class="card-summary">Mozilla deployed an agentic GPT-6 Cyber workflow on current Firefox code—a browser hardened for decades—uncovering 146 bugs in ~3 weeks, including 17 high-severity vulnerabilities.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">146 Firefox bugs found in ~3 weeks (17 high-severity); ~8× more bugs found and fixed vs 2025</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Security &amp; Compliance</span>
+          <a class="card-cta" href="./cases/mozilla-firefox-security-gpt6-cyber/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="amd"
+        data-sector="Hardware &amp; Automotive"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="gpu-diagnostics,grok-build,ml-training,hardware,dashboards"
+        data-date="2026-12-10"
+        data-search="amd how amd&#39;s training team builds gpu diagnostic tooling 4× faster with grok build amd&#39;s high-performance ml training team uses a grok build agent to read gpu logs and build unified diagnostic dashboards in about a week instead of a month. new gpu diagnostic features built in ~1 week instead of ~1 month (~4× faster; agent writes bulk in 2–3 days) hardware &amp; automotive software engineering engineering velocity gpu-diagnostics grok-build ml-training hardware dashboards grok build gpu cluster logs &amp; unified diagnostic dashboard">
+        <div class="card-meta">
+          <span class="badge badge-sector">Hardware &amp; Automotive</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">AMD</p>
+        <h2 class="card-title"><a href="./cases/amd-grok-build-gpu-diagnostic-tooling/">How AMD&#39;s Training Team Builds GPU Diagnostic Tooling 4× Faster with Grok Build</a></h2>
+        <p class="card-summary">AMD&#39;s high-performance ML training team uses a Grok Build agent to read GPU logs and build unified diagnostic dashboards in about a week instead of a month.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">New GPU diagnostic features built in ~1 week instead of ~1 month (~4× faster; agent writes bulk in 2–3 days)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/amd-grok-build-gpu-diagnostic-tooling/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="hubspot"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="dev-containers,vms,agent-infrastructure,multi-agent,devex"
+        data-date="2026-12-10"
+        data-search="hubspot giving agents a real computer: dev containers and vms at hubspot hubspot engineering built persistent dev-container and vm infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation. persistent vm/container sandboxes supporting multi-agent conversations with suspend/resume enterprise software &amp; saas software engineering engineering velocity dev-containers vms agent-infrastructure multi-agent devex hubspot dev containers suspendable virtual machines multi-agent workspace runtime">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">HubSpot</p>
+        <h2 class="card-title"><a href="./cases/hubspot-dev-containers-for-agents/">Giving Agents a Real Computer: Dev Containers and VMs at HubSpot</a></h2>
+        <p class="card-summary">HubSpot Engineering built persistent dev-container and VM infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Persistent VM/container sandboxes supporting multi-agent conversations with suspend/resume</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/hubspot-dev-containers-for-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="nango"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="agent-tools,api-integrations,code-generation-pipeline,token-efficiency,scale"
+        data-date="2026-12-10"
+        data-search="nango how nango&#39;s agentic pipeline shipped 17,000+ new api agent tools in three weeks api integration platform nango built an automated agentic pipeline that scaled its library past 25,000+ token-efficient agent tools across 1,800+ apis—shipping 17,000+ new tools in just three weeks. 17,000+ new api agent tools shipped in 3 weeks (vs ~1 hour per tool by hand); 25,000+ total tools developer tools &amp; cloud software engineering engineering velocity agent-tools api-integrations code-generation-pipeline token-efficiency scale nango automated agentic tool pipeline 1,800+ external api specs token-efficiency validators">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Nango</p>
+        <h2 class="card-title"><a href="./cases/nango-agentic-pipeline-25000-agent-tools/">How Nango&#39;s Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks</a></h2>
+        <p class="card-summary">API integration platform Nango built an automated agentic pipeline that scaled its library past 25,000+ token-efficient agent tools across 1,800+ APIs—shipping 17,000+ new tools in just three weeks.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">17,000+ new API agent tools shipped in 3 weeks (vs ~1 hour per tool by hand); 25,000+ total tools</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/nango-agentic-pipeline-25000-agent-tools/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="photoroom"
+        data-sector="Consumer &amp; Media"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="coding-factory,christie,pull-requests,autonomous-merge,backend"
+        data-date="2026-12-10"
+        data-search="photoroom a year running photoroom&#39;s backend agentic coding factory (christie) nearly a year after launching its backend coding agent christie across two core repositories, photoroom shared candid metrics from over 3,000 agent-written pull requests. 3,000+ agent-written prs; 64% merged without submitted human review; 10× complexity-adjusted output consumer &amp; media software engineering engineering velocity coding-factory christie pull-requests autonomous-merge backend christie (photoroom coding agent) backend agentic coding factory automated ci verification">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Photoroom</p>
+        <h2 class="card-title"><a href="./cases/photoroom-agentic-coding-factory/">A Year Running Photoroom&#39;s Backend Agentic Coding Factory (Christie)</a></h2>
+        <p class="card-summary">Nearly a year after launching its backend coding agent Christie across two core repositories, Photoroom shared candid metrics from over 3,000 agent-written pull requests.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">3,000+ agent-written PRs; 64% merged without submitted human review; 10× complexity-adjusted output</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/photoroom-agentic-coding-factory/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="teamhood"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="product-rebuild,agent-roles,quality-gates,lean-team,saas"
+        data-date="2026-12-10"
+        data-search="teamhood 300 brutal days later: rebuilding teamhood v2 in 180 days with 10+ agent roles saas company teamhood documented its candid 300-day transformation from a 15-person team to 5 humans running 10+ specialized agent roles and strict quality gates to build teamhood v2 in 180 days. built full enterprise teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff) enterprise software &amp; saas software engineering engineering velocity product-rebuild agent-roles quality-gates lean-team saas 10+ specialized ai agent roles automated quality gates teamhood v2 delivery stack">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Teamhood</p>
+        <h2 class="card-title"><a href="./cases/teamhood-300-days-agentic-product-company/">300 Brutal Days Later: Rebuilding Teamhood v2 in 180 Days with 10+ Agent Roles</a></h2>
+        <p class="card-summary">SaaS company Teamhood documented its candid 300-day transformation from a 15-person team to 5 humans running 10+ specialized agent roles and strict quality gates to build Teamhood v2 in 180 days.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Built full enterprise Teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/teamhood-300-days-agentic-product-company/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="tempo"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="multiplayer-agents,pyramid,autonomous-tool-calls,long-horizon,internal-platform"
+        data-date="2026-12-10"
+        data-search="tempo pyramid: tempo&#39;s multiplayer agent platform running 15m+ tool calls in 60 days tempo built pyramid, a multiplayer web/mac/iphone internal agent platform across all company systems that executed 470,000+ turns and 15m+ tool calls in its first 60 days with 99.9%+ autonomy. 470,000+ turns &amp; 15m+ tool calls in 60 days; &gt;99.9% executed autonomously (&lt;8,500 approval prompts) developer tools &amp; cloud operations &amp; cross-team internal operations multiplayer-agents pyramid autonomous-tool-calls long-horizon internal-platform pyramid (tempo internal multiplayer agent platform) web, mac &amp; iphone clients company infrastructure connectors">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Tempo</p>
+        <h2 class="card-title"><a href="./cases/tempo-pyramid-internal-agent-platform/">Pyramid: Tempo&#39;s Multiplayer Agent Platform Running 15M+ Tool Calls in 60 Days</a></h2>
+        <p class="card-summary">Tempo built Pyramid, a multiplayer web/Mac/iPhone internal agent platform across all company systems that executed 470,000+ turns and 15M+ tool calls in its first 60 days with 99.9%+ autonomy.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">470,000+ turns &amp; 15M+ tool calls in 60 days; &gt;99.9% executed autonomously (&lt;8,500 approval prompts)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/tempo-pyramid-internal-agent-platform/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="uber"
+        data-sector="Consumer &amp; Media"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="internal-apps,vibe-coding,permissions,self-service,platform-engineering"
+        data-date="2026-12-10"
+        data-search="uber vibe at uber: the internal platform behind 30,000 ai-built apps uber built vibe, an internal platform giving ai agents ui hosting, data storage, and identity-scoped access to internal tools—enabling employees across uber to ship 30,000 ai-built apps. 30,000 internal ai-built apps deployed with user-identity permission enforcement consumer &amp; media operations &amp; cross-team internal operations internal-apps vibe-coding permissions self-service platform-engineering uber vibe platform ai app-building agents identity-scoped service auth">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Uber</p>
+        <h2 class="card-title"><a href="./cases/uber-vibe-30000-ai-built-apps/">Vibe at Uber: The Internal Platform Behind 30,000 AI-Built Apps</a></h2>
+        <p class="card-summary">Uber built Vibe, an internal platform giving AI agents UI hosting, data storage, and identity-scoped access to internal tools—enabling employees across Uber to ship 30,000 AI-built apps.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">30,000 internal AI-built apps deployed with user-identity permission enforcement</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/uber-vibe-30000-ai-built-apps/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="wagepoint"
+        data-sector="Finance &amp; Fintech"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,multi-agent,refactoring,architecture,fintech"
+        data-date="2026-12-10"
+        data-search="wagepoint inside wagepoint&#39;s agentic software factory: 80–90% of decisions before code at payroll fintech wagepoint, engineers stopped writing code manually and instead make 80–90% of architectural decisions upfront while orchestrating 15+ sub-agents to refactor, test, and review code. 15 sub-agents + reviewer model refactored &amp; tested endpoints for $27 in compute; zero manual coding finance &amp; fintech software engineering engineering velocity software-factory multi-agent refactoring architecture fintech wagepoint agentic software factory 15 parallel sub-agents independent reviewer model">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Wagepoint</p>
+        <h2 class="card-title"><a href="./cases/wagepoint-agentic-software-factory/">Inside Wagepoint&#39;s Agentic Software Factory: 80–90% of Decisions Before Code</a></h2>
+        <p class="card-summary">At payroll fintech Wagepoint, engineers stopped writing code manually and instead make 80–90% of architectural decisions upfront while orchestrating 15+ sub-agents to refactor, test, and review code.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">15 sub-agents + reviewer model refactored &amp; tested endpoints for $27 in compute; zero manual coding</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/wagepoint-agentic-software-factory/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="dropbox"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Data &amp; Analytics"
+        data-impact="Engineering Velocity"
+        data-tags="token-spend,engineering-roi,telemetry,coding-agents,finops"
+        data-date="2026-12-09"
+        data-search="dropbox nova: connecting ai token spend to measurable engineering roi dropbox built nova to track multi-step coding agent token consumption across large codebases and tie ai spend directly to measurable engineering outcomes. internal finops platform linking coding-agent token spend directly to engineering roi developer tools &amp; cloud data &amp; analytics engineering velocity token-spend engineering-roi telemetry coding-agents finops nova (dropbox internal ai roi platform) coding agent telemetry token usage analytics">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Data &amp; Analytics</span>
+          <time class="card-date" datetime="2026-12-09">Dec 9, 2026</time>
+        </div>
+        <p class="card-company">Dropbox</p>
+        <h2 class="card-title"><a href="./cases/dropbox-nova-ai-token-roi/">Nova: Connecting AI Token Spend to Measurable Engineering ROI</a></h2>
+        <p class="card-summary">Dropbox built Nova to track multi-step coding agent token consumption across large codebases and tie AI spend directly to measurable engineering outcomes.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Internal FinOps platform linking coding-agent token spend directly to engineering ROI</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/dropbox-nova-ai-token-roi/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="mazda"
+        data-sector="Hardware &amp; Automotive"
+        data-department="Research &amp; R&amp;D"
+        data-impact="Research &amp; R&amp;D"
+        data-tags="automotive-engineering,cfd,surrogate-models,gpt-astra,physical-ai"
+        data-date="2026-12-09"
+        data-search="mazda rethinking automotive aerodynamics and crash safety design with astra mazda&#39;s aerodynamics and crash safety teams collaborated with openai forward deployed engineers to evaluate astra on vehicle drag prediction using high-fidelity cfd simulation data. vehicle drag prediction error dropped from 5.7% (zero-shot) to 0.95% on drivaerml cfd benchmark hardware &amp; automotive research &amp; r&amp;d research &amp; r&amp;d automotive-engineering cfd surrogate-models gpt-astra physical-ai openai astra drivaerml high-fidelity cfd dataset aerodynamic surrogate modeling">
+        <div class="card-meta">
+          <span class="badge badge-sector">Hardware &amp; Automotive</span>
+          <span class="badge badge-dept">Research &amp; R&amp;D</span>
+          <time class="card-date" datetime="2026-12-09">Dec 9, 2026</time>
+        </div>
+        <p class="card-company">Mazda</p>
+        <h2 class="card-title"><a href="./cases/mazda-openai-astra-automotive-design/">Rethinking Automotive Aerodynamics and Crash Safety Design with Astra</a></h2>
+        <p class="card-summary">Mazda&#39;s aerodynamics and crash safety teams collaborated with OpenAI Forward Deployed Engineers to evaluate Astra on vehicle drag prediction using high-fidelity CFD simulation data.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Vehicle drag prediction error dropped from 5.7% (zero-shot) to 0.95% on DrivAerML CFD benchmark</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Research &amp; R&amp;D</span>
+          <a class="card-cta" href="./cases/mazda-openai-astra-automotive-design/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="metaview"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="ai-adoption,claude-code,mcp,slack-agent,data-democratization"
+        data-date="2026-12-09"
+        data-search="metaview how metaview went from sub-20% to 90% company-wide ai adoption in under a year metaview replaced a single-owner master spreadsheet with a queryable internal database, mcp connectors, claude code, and a slack agent—driving company-wide ai adoption from under 20% to 90%. company-wide ai adoption grew from &lt;20% to 90% in under a year across all departments enterprise software &amp; saas operations &amp; cross-team internal operations ai-adoption claude-code mcp slack-agent data-democratization claude code mcp connector internal slack agent queryable company database">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-09">Dec 9, 2026</time>
+        </div>
+        <p class="card-company">Metaview</p>
+        <h2 class="card-title"><a href="./cases/metaview-90-percent-company-wide-ai-adoption/">How Metaview Went from Sub-20% to 90% Company-Wide AI Adoption in Under a Year</a></h2>
+        <p class="card-summary">Metaview replaced a single-owner master spreadsheet with a queryable internal database, MCP connectors, Claude Code, and a Slack agent—driving company-wide AI adoption from under 20% to 90%.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Company-wide AI adoption grew from &lt;20% to 90% in under a year across all departments</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/metaview-90-percent-company-wide-ai-adoption/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="slack"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="slack-agent,speck,coding-agents,channel-per-task,collaboration"
+        data-date="2026-12-09"
+        data-search="slack speck: moving the coding agent into slack instead of relaying context slack built speck, an internal ai coding agent living directly inside dedicated task channels in slack, eliminating manual copy-pasting between terminals, jira, and team discussions. 475 employees opened 1,948 dedicated code channels in a single day in december 2026 enterprise software &amp; saas software engineering engineering velocity slack-agent speck coding-agents channel-per-task collaboration speck (slack internal ai agent) agent sdk slack channels &amp; mcp jira">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-09">Dec 9, 2026</time>
+        </div>
+        <p class="card-company">Slack</p>
+        <h2 class="card-title"><a href="./cases/slack-speck-internal-coding-agent/">Speck: Moving the Coding Agent Into Slack Instead of Relaying Context</a></h2>
+        <p class="card-summary">Slack built Speck, an internal AI coding agent living directly inside dedicated task channels in Slack, eliminating manual copy-pasting between terminals, Jira, and team discussions.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">475 employees opened 1,948 dedicated code channels in a single day in December 2026</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/slack-speck-internal-coding-agent/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="anthropic (claude product team)"
+        data-sector="AI &amp; Research"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="claude-code,code-review,revert-rate,pr-velocity,engineering-scale"
+        data-date="2026-12-08"
+        data-search="anthropic (claude product team) prs doubled every 45 days across claude apps—while revert rates dropped two-thirds across claude code cli and the claude web, desktop, and mobile apps, anthropic landed 7× more changes between june and october 2026 while cutting its change revert rate by about two-thirds. 7× more landed changes (prs doubling every 45 days) with revert rate cut by ~two-thirds ai &amp; research software engineering code review &amp; qa claude-code code-review revert-rate pr-velocity engineering-scale claude code scaled ai-assisted code review multi-repo change &amp; revert telemetry">
+        <div class="card-meta">
+          <span class="badge badge-sector">AI &amp; Research</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-08">Dec 8, 2026</time>
+        </div>
+        <p class="card-company">Anthropic (Claude Product Team)</p>
+        <h2 class="card-title"><a href="./cases/anthropic-claude-code-prs-doubled-every-45-days/">PRs Doubled Every 45 Days Across Claude Apps—While Revert Rates Dropped Two-Thirds</a></h2>
+        <p class="card-summary">Across Claude Code CLI and the Claude web, desktop, and mobile apps, Anthropic landed 7× more changes between June and October 2026 while cutting its change revert rate by about two-thirds.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">7× more landed changes (PRs doubling every 45 days) with revert rate cut by ~two-thirds</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/anthropic-claude-code-prs-doubled-every-45-days/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="careem"
+        data-sector="Consumer &amp; Media"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="agentic-sdlc,specialist-agents,deployments,pull-requests,incident-response"
+        data-date="2026-12-08"
+        data-search="careem agentic sdlc at careem: running the software life cycle with ai agents careem connected product, ux research, data, engineering, security, qa, and operations into a unified agentic sdlc of specialist agents with written contracts and human approval gates. 90%+ of prs raised with ai; deployments per engineer up 80%+ year-over-year consumer &amp; media software engineering engineering velocity agentic-sdlc specialist-agents deployments pull-requests incident-response careem specialist sdlc agents written agent contracts autonomous incident-to-fix loop">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-08">Dec 8, 2026</time>
+        </div>
+        <p class="card-company">Careem</p>
+        <h2 class="card-title"><a href="./cases/careem-agentic-sdlc/">Agentic SDLC at Careem: Running the Software Life Cycle with AI Agents</a></h2>
+        <p class="card-summary">Careem connected product, UX research, data, engineering, security, QA, and operations into a unified Agentic SDLC of specialist agents with written contracts and human approval gates.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">90%+ of PRs raised with AI; deployments per engineer up 80%+ year-over-year</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/careem-agentic-sdlc/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="codeline"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="agency,coding-agents,orchestration,guardrails,evals"
+        data-date="2026-12-08"
+        data-search="codeline how a 12-person agency replaced a 30–40 freelancer ops layer with coding agents digital agency codeline replaced a coordination layer that once managed 30–40 freelancers with ai agents running core engineering, sales, and operations workflows across a lean 12-person team. 12-person agency running core engineering, sales &amp; ops on agents (down from 30–40 freelancer ops) it services &amp; agencies operations &amp; cross-team internal operations agency coding-agents orchestration guardrails evals coding agents custom orchestration &amp; guardrails evaluation suites">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-08">Dec 8, 2026</time>
+        </div>
+        <p class="card-company">Codeline</p>
+        <h2 class="card-title"><a href="./cases/codeline-12-person-agency-coding-agents/">How a 12-Person Agency Replaced a 30–40 Freelancer Ops Layer with Coding Agents</a></h2>
+        <p class="card-summary">Digital agency Codeline replaced a coordination layer that once managed 30–40 freelancers with AI agents running core engineering, sales, and operations workflows across a lean 12-person team.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">12-person agency running core engineering, sales &amp; ops on agents (down from 30–40 freelancer ops)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/codeline-12-person-agency-coding-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="perplexity"
+        data-sector="AI &amp; Research"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="codex,daybreak,ai-search,enterprise-infrastructure,security"
+        data-date="2026-12-08"
+        data-search="perplexity how perplexity builds and secures its ai search stack with codex &amp; daybreak perplexity&#39;s enterprise and infrastructure engineering team uses codex to accelerate agentic product development and daybreak to secure its production stack. unified codex build + daybreak security workflow powering perplexity&#39;s enterprise work agent ai &amp; research software engineering engineering velocity codex daybreak ai-search enterprise-infrastructure security openai codex openai daybreak gpt-6 astra &amp; gpt-6 sol">
+        <div class="card-meta">
+          <span class="badge badge-sector">AI &amp; Research</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-08">Dec 8, 2026</time>
+        </div>
+        <p class="card-company">Perplexity</p>
+        <h2 class="card-title"><a href="./cases/perplexity-codex-daybreak-engineering/">How Perplexity Builds and Secures Its AI Search Stack with Codex &amp; Daybreak</a></h2>
+        <p class="card-summary">Perplexity&#39;s Enterprise and Infrastructure engineering team uses Codex to accelerate agentic product development and Daybreak to secure its production stack.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Unified Codex build + Daybreak security workflow powering Perplexity&#39;s enterprise work agent</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/perplexity-codex-daybreak-engineering/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="affino"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="task-throughput,agent-teams,operations,measurement,hub"
+        data-date="2026-12-07"
+        data-search="affino twenty-nine times the work: from 228 to 6,619 weekly tasks at affino affino audited its internal task tracker (&#39;the hub&#39;) from march to december 2026 to verify its ceo&#39;s intuition—confirming weekly completed tasks grew ~29× from 228 to 6,619. weekly completed tasks grew ~29× (228/week in april → 6,619/week in nov–dec 2026) enterprise software &amp; saas operations &amp; cross-team internal operations task-throughput agent-teams operations measurement hub affino hub (unified human + agent task system) internal agent team">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-07">Dec 7, 2026</time>
+        </div>
+        <p class="card-company">Affino</p>
+        <h2 class="card-title"><a href="./cases/affino-29x-weekly-tasks-with-agents/">Twenty-Nine Times the Work: From 228 to 6,619 Weekly Tasks at Affino</a></h2>
+        <p class="card-summary">Affino audited its internal task tracker (&#39;the Hub&#39;) from March to December 2026 to verify its CEO&#39;s intuition—confirming weekly completed tasks grew ~29× from 228 to 6,619.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Weekly completed tasks grew ~29× (228/week in April → 6,619/week in Nov–Dec 2026)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/affino-29x-weekly-tasks-with-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="meta"
+        data-sector="Telecom &amp; Infrastructure"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="multi-agent,ml-infrastructure,capacity-optimization,human-in-the-loop,scaling"
+        data-date="2026-12-07"
+        data-search="meta asea: multi-agent orchestration for ads inference fleet efficiency meta built the ads serving efficiency agent (asea), an orchestration agent coordinating specialized subagents to continuously optimize capacity across its heterogeneous ads inference fleet. ~2/3 of ads inference capacity efficiency target in 4 months; 2× compute model on same footprint telecom &amp; infrastructure software engineering engineering velocity multi-agent ml-infrastructure capacity-optimization human-in-the-loop scaling asea (ads serving efficiency agent) specialized subagents shared data layer encoded domain skills">
+        <div class="card-meta">
+          <span class="badge badge-sector">Telecom &amp; Infrastructure</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-07">Dec 7, 2026</time>
+        </div>
+        <p class="card-company">Meta</p>
+        <h2 class="card-title"><a href="./cases/meta-asea-ads-inference-fleet/">ASEA: Multi-Agent Orchestration for Ads Inference Fleet Efficiency</a></h2>
+        <p class="card-summary">Meta built the Ads Serving Efficiency Agent (ASEA), an orchestration agent coordinating specialized subagents to continuously optimize capacity across its heterogeneous ads inference fleet.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">~2/3 of ads inference capacity efficiency target in 4 months; 2× compute model on same footprint</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/meta-asea-ads-inference-fleet/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="paypal"
+        data-sector="Finance &amp; Fintech"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="legacy-modernization,multi-agent,validation,frontend-rebuild,behavioral-parity"
+        data-date="2026-12-07"
+        data-search="paypal rebuilding paypal&#39;s chargehound front end: 18-month estimate to staging in one week paypal used a coordinated multi-agent workflow to modernize the 2016 front end of chargehound (spanning 3 ui frameworks and 18 merchant routes)—reaching staging in 1 week and production in 3 months. 18-month estimate cut to 1 week to staging (34k loc) &amp; 3 months to production (90k+ loc, 580 files) finance &amp; fintech software engineering engineering velocity legacy-modernization multi-agent validation frontend-rebuild behavioral-parity coordinated multi-agent coding workflow automated behavioral-parity validation">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-07">Dec 7, 2026</time>
+        </div>
+        <p class="card-company">PayPal</p>
+        <h2 class="card-title"><a href="./cases/paypal-chargehound-legacy-rebuild-week/">Rebuilding PayPal&#39;s Chargehound Front End: 18-Month Estimate to Staging in One Week</a></h2>
+        <p class="card-summary">PayPal used a coordinated multi-agent workflow to modernize the 2016 front end of Chargehound (spanning 3 UI frameworks and 18 merchant routes)—reaching staging in 1 week and production in 3 months.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">18-month estimate cut to 1 week to staging (34k LoC) &amp; 3 months to production (90k+ LoC, 580 files)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/paypal-chargehound-legacy-rebuild-week/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="prohostai"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="ai-employees,org-chart,pr-babysitter,task-board,startup"
+        data-date="2026-12-07"
+        data-search="prohostai how prohostai runs on 11 humans and 13 ai employees in the same chat &amp; board startup prohostai operates with 11 humans and 13 role-specific ai employees sharing the same team chat and task board—including &#39;parker&#39;, a pr babysitter checking open prs every 30 minutes. 11 humans + 13 clearly scoped ai employees (e.g., pr babysitter checking open prs every 30 min) enterprise software &amp; saas operations &amp; cross-team internal operations ai-employees org-chart pr-babysitter task-board startup 13 role-specific ai employees shared team chat &amp; task board parker (pr babysitter agent)">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-07">Dec 7, 2026</time>
+        </div>
+        <p class="card-company">ProhostAI</p>
+        <h2 class="card-title"><a href="./cases/prohostai-11-humans-13-ai-employees/">How ProhostAI Runs on 11 Humans and 13 AI Employees in the Same Chat &amp; Board</a></h2>
+        <p class="card-summary">Startup ProhostAI operates with 11 humans and 13 role-specific AI employees sharing the same team chat and task board—including &#39;Parker&#39;, a PR babysitter checking open PRs every 30 minutes.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">11 humans + 13 clearly scoped AI employees (e.g., PR babysitter checking open PRs every 30 min)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/prohostai-11-humans-13-ai-employees/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="salesforce"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Finance &amp; Back Office"
+        data-impact="Finance &amp; Back Office"
+        data-tags="back-office,procurement,regrello,process-automation,governance"
+        data-date="2026-12-07"
+        data-search="salesforce building an ai-first back office: 60+ processes across 10+ functions acting as customer zero for regrello, salesforce let business leaders redesign 60+ back-office workflows across 10+ functions under it governance, cutting manual work by up to 70%. 60+ processes across 10+ functions live/in progress in 8 months; up to 70% less manual work enterprise software &amp; saas finance &amp; back office finance &amp; back office back-office procurement regrello process-automation governance regrello automated intake &amp; compliance workflows process baseline telemetry">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Finance &amp; Back Office</span>
+          <time class="card-date" datetime="2026-12-07">Dec 7, 2026</time>
+        </div>
+        <p class="card-company">Salesforce</p>
+        <h2 class="card-title"><a href="./cases/salesforce-ai-first-back-office-regrello/">Building an AI-First Back Office: 60+ Processes Across 10+ Functions</a></h2>
+        <p class="card-summary">Acting as Customer Zero for Regrello, Salesforce let business leaders redesign 60+ back-office workflows across 10+ functions under IT governance, cutting manual work by up to 70%.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">60+ processes across 10+ functions live/in progress in 8 months; up to 70% less manual work</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Finance &amp; Back Office</span>
+          <a class="card-cta" href="./cases/salesforce-ai-first-back-office-regrello/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="itecs"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="msp,bookkeeping,service-desk,microsoft-teams,claude-code"
+        data-date="2026-12-05"
+        data-search="itecs inside itecs: automating bookkeeping, service desk &amp; docs to save 45 hours/week managed service provider itecs built three scoped internal agents for accounting, service desk logging, and it documentation—accessible directly in microsoft teams, codex, and claude code—saving ~45 hours per week. manual ops cut from ~54 hours to ~9 hours/week (~45 hours/week returned) across 3 scoped agents it services &amp; agencies operations &amp; cross-team internal operations msp bookkeeping service-desk microsoft-teams claude-code microsoft teams openai codex claude code 3 least-privilege internal agents (accounting, service desk, docs)">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-05">Dec 5, 2026</time>
+        </div>
+        <p class="card-company">ITECS</p>
+        <h2 class="card-title"><a href="./cases/itecs-three-internal-ops-agents/">Inside ITECS: Automating Bookkeeping, Service Desk &amp; Docs to Save 45 Hours/Week</a></h2>
+        <p class="card-summary">Managed service provider ITECS built three scoped internal agents for accounting, service desk logging, and IT documentation—accessible directly in Microsoft Teams, Codex, and Claude Code—saving ~45 hours per week.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Manual ops cut from ~54 hours to ~9 hours/week (~45 hours/week returned) across 3 scoped agents</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/itecs-three-internal-ops-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="cybervize"
+        data-sector="Cybersecurity"
+        data-department="Security &amp; IT Operations"
+        data-impact="Security &amp; Compliance"
+        data-tags="sovereign-ai,review-gates,vciso,evidence-logging,it-operations"
+        data-date="2026-12-04"
+        data-search="cybervize running cybervize on agents and sovereign ai with independent review gates german cybersecurity firm cybervize runs its product engineering and internal it on sovereign ai agents where every change logs step-by-step evidence, passes an independent review gate, and requires human approval before leaving the company. end-to-end agentic product &amp; it operations with mandatory step evidence &amp; external approval gate cybersecurity security &amp; it operations security &amp; compliance sovereign-ai review-gates vciso evidence-logging it-operations sovereign ai agents step-level evidence logging independent review gate">
+        <div class="card-meta">
+          <span class="badge badge-sector">Cybersecurity</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-04">Dec 4, 2026</time>
+        </div>
+        <p class="card-company">Cybervize</p>
+        <h2 class="card-title"><a href="./cases/cybervize-agents-and-sovereign-ai/">Running Cybervize on Agents and Sovereign AI with Independent Review Gates</a></h2>
+        <p class="card-summary">German cybersecurity firm Cybervize runs its product engineering and internal IT on sovereign AI agents where every change logs step-by-step evidence, passes an independent review gate, and requires human approval before leaving the company.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">End-to-end agentic product &amp; IT operations with mandatory step evidence &amp; external approval gate</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Security &amp; Compliance</span>
+          <a class="card-cta" href="./cases/cybervize-agents-and-sovereign-ai/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="godaddy"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Internal Operations"
+        data-tags="agent-skills,telemetry,git-source-of-truth,adoption,developer-platform"
+        data-date="2026-12-04"
+        data-search="godaddy closing the loop on agent skills using telemetry and git at godaddy godaddy closed the feedback loop on shared internal agent skills by capturing passive usage telemetry from normal runs and keeping git as the single source of truth for skill improvements. closed-loop skill recognition, adoption &amp; evidence-based improvement using passive run telemetry developer tools &amp; cloud software engineering internal operations agent-skills telemetry git-source-of-truth adoption developer-platform shared git skill repositories passive skill usage telemetry agent skill lifecycle loop">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-04">Dec 4, 2026</time>
+        </div>
+        <p class="card-company">GoDaddy</p>
+        <h2 class="card-title"><a href="./cases/godaddy-closing-the-loop-agent-skills/">Closing the Loop on Agent Skills Using Telemetry and Git at GoDaddy</a></h2>
+        <p class="card-summary">GoDaddy closed the feedback loop on shared internal agent skills by capturing passive usage telemetry from normal runs and keeping Git as the single source of truth for skill improvements.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Closed-loop skill recognition, adoption &amp; evidence-based improvement using passive run telemetry</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/godaddy-closing-the-loop-agent-skills/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="mastra"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="marketing-agents,notion,slack,product-launches,scheduled-workflows"
+        data-date="2026-12-04"
+        data-search="mastra five internal marketing agents that doubled team capacity mastra&#39;s marketing team built five internal agents on its own platform to track engineering launches (sitrep), gather customer quotes, draft newsletters, manage workshops, and produce slides. from ~3 launches/month to daily launches; newsletter drafts in &lt;2 min, event pages in &lt;10 min developer tools &amp; cloud marketing &amp; sales customer, sales &amp; marketing marketing-agents notion slack product-launches scheduled-workflows mastra platform mastra knowledge notion slack (#sit-rep) release tracking database">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-12-04">Dec 4, 2026</time>
+        </div>
+        <p class="card-company">Mastra</p>
+        <h2 class="card-title"><a href="./cases/mastra-marketing-agents-sitrep/">Five Internal Marketing Agents That Doubled Team Capacity</a></h2>
+        <p class="card-summary">Mastra&#39;s marketing team built five internal agents on its own platform to track engineering launches (SitRep), gather customer quotes, draft newsletters, manage workshops, and produce slides.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">From ~3 launches/month to daily launches; newsletter drafts in &lt;2 min, event pages in &lt;10 min</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="./cases/mastra-marketing-agents-sitrep/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="edera"
+        data-sector="Cybersecurity"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="qa-agents,adversarial-testing,rust,kubernetes,xen-kvm"
+        data-date="2026-12-03"
+        data-search="edera how edera runs 178 nightly adversarial qa scenarios on fresh vms with ai agents small systems engineering team edera built nightly qa and pr review agents that install fresh builds on clean vms, run 178 adversarial scenarios across xen and kvm, and file tickets only on verified reproductions. 178 nightly adversarial qa scenarios on fresh xen/kvm vms; zero flaky single-failure tickets cybersecurity software engineering code review &amp; qa qa-agents adversarial-testing rust kubernetes xen-kvm edera nightly qa bot fresh xen &amp; kvm vms ai pr review agents reproduction-gated ticket filing">
+        <div class="card-meta">
+          <span class="badge badge-sector">Cybersecurity</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Edera</p>
+        <h2 class="card-title"><a href="./cases/edera-ai-agents-review-qa-testing/">How Edera Runs 178 Nightly Adversarial QA Scenarios on Fresh VMs with AI Agents</a></h2>
+        <p class="card-summary">Small systems engineering team Edera built nightly QA and PR review agents that install fresh builds on clean VMs, run 178 adversarial scenarios across Xen and KVM, and file tickets only on verified reproductions.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">178 nightly adversarial QA scenarios on fresh Xen/KVM VMs; zero flaky single-failure tickets</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/edera-ai-agents-review-qa-testing/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="ekipa"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="crm-agent,human-in-the-loop,phased-rollout,consulting,sales-ops"
+        data-date="2026-12-03"
+        data-search="ekipa running ekipa as an agentic organisation, one human-reviewed agent at a time consulting firm ekipa is transitioning its own operations to agents in five waves—starting with a crm agent that reads emails and meetings and queues every proposed update for human review. 5-wave internal agent rollout starting with human-approved crm updates from emails &amp; meetings it services &amp; agencies marketing &amp; sales customer, sales &amp; marketing crm-agent human-in-the-loop phased-rollout consulting sales-ops ekipa wave-1 crm agent email &amp; meeting ingestion human review queue">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Ekipa</p>
+        <h2 class="card-title"><a href="./cases/ekipa-agentic-organisation-five-waves/">Running Ekipa as an Agentic Organisation, One Human-Reviewed Agent at a Time</a></h2>
+        <p class="card-summary">Consulting firm Ekipa is transitioning its own operations to agents in five waves—starting with a CRM agent that reads emails and meetings and queues every proposed update for human review.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">5-wave internal agent rollout starting with human-approved CRM updates from emails &amp; meetings</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="./cases/ekipa-agentic-organisation-five-waves/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="fin (intercom)"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Code Review &amp; QA"
+        data-tags="autonomous-approval,ai-code-review,revert-rate,pull-requests,shrek"
+        data-date="2026-12-03"
+        data-search="fin (intercom) from ai code review to autonomous pr approval: 78% of core prs at fin fin built an automated code review and approval agent (&#39;shrek&#39;) that now approves 78% of prs merged in core product repos without human approval—doubling pr volume while cutting bad-change rate 3.5×. 78% of core prs autonomously approved; pr volume 2×; revert rate dropped from 1.3–2.1% to ~0.6% enterprise software &amp; saas software engineering code review &amp; qa autonomous-approval ai-code-review revert-rate pull-requests shrek shrek (fin autonomous pr review/approval agent) loc-capped merge gates revert &amp; time-to-merge telemetry">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Fin (Intercom)</p>
+        <h2 class="card-title"><a href="./cases/fin-ai-shrek-autonomous-pr-approval/">From AI Code Review to Autonomous PR Approval: 78% of Core PRs at Fin</a></h2>
+        <p class="card-summary">Fin built an automated code review and approval agent (&#39;Shrek&#39;) that now approves 78% of PRs merged in core product repos without human approval—doubling PR volume while cutting bad-change rate 3.5×.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">78% of core PRs autonomously approved; PR volume 2×; revert rate dropped from 1.3–2.1% to ~0.6%</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Code Review &amp; QA</span>
+          <a class="card-cta" href="./cases/fin-ai-shrek-autonomous-pr-approval/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="intuit"
+        data-sector="Finance &amp; Fintech"
+        data-department="Security &amp; IT Operations"
+        data-impact="Security &amp; Compliance"
+        data-tags="cybersecurity,vulnerability-triage,daybreak,nightfalcon,remediation"
+        data-date="2026-12-03"
+        data-search="intuit nightfalcon: automating complex security investigations at intuit intuit and openai built nightfalcon, combining intuit&#39;s internal business context with openai daybreak cyber capabilities to automate vulnerability investigations and guide remediation. 87% of nightfalcon security findings were confirmed vulnerabilities that were fixed finance &amp; fintech security &amp; it operations security &amp; compliance cybersecurity vulnerability-triage daybreak nightfalcon remediation nightfalcon (intuit) openai api &amp; daybreak automated security remediation workflows">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Intuit</p>
+        <h2 class="card-title"><a href="./cases/intuit-nightfalcon-security-workflows/">NightFalcon: Automating Complex Security Investigations at Intuit</a></h2>
+        <p class="card-summary">Intuit and OpenAI built NightFalcon, combining Intuit&#39;s internal business context with OpenAI Daybreak cyber capabilities to automate vulnerability investigations and guide remediation.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">87% of NightFalcon security findings were confirmed vulnerabilities that were fixed</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Security &amp; Compliance</span>
+          <a class="card-cta" href="./cases/intuit-nightfalcon-security-workflows/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="netskope"
+        data-sector="Cybersecurity"
+        data-department="Security &amp; IT Operations"
+        data-impact="Internal Operations"
+        data-tags="mcp,chief-of-staff,persistent-memory,skill-router,it-operations"
+        data-date="2026-12-03"
+        data-search="netskope ai chief of staff in netskope&#39;s customer zero team: six months in production netskope&#39;s customer zero principal engineer built in 6 weeks and ran for 6 months in production an ai chief of staff with persistent memory, explicit skill routing, and 9 live mcp connectors. 66 skills, 60 slack channels, 9 live mcp connectors &amp; 5 jira boards running 6 months in production cybersecurity security &amp; it operations internal operations mcp chief-of-staff persistent-memory skill-router it-operations 9 live mcp connectors session_state.json router.md 66 bounded skills &amp; 15 product specialists">
+        <div class="card-meta">
+          <span class="badge badge-sector">Cybersecurity</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Netskope</p>
+        <h2 class="card-title"><a href="./cases/netskope-ai-chief-of-staff/">AI Chief of Staff in Netskope&#39;s Customer Zero Team: Six Months in Production</a></h2>
+        <p class="card-summary">Netskope&#39;s Customer Zero Principal Engineer built in 6 weeks and ran for 6 months in production an AI Chief of Staff with persistent memory, explicit skill routing, and 9 live MCP connectors.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">66 skills, 60 Slack channels, 9 live MCP connectors &amp; 5 Jira boards running 6 months in production</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/netskope-ai-chief-of-staff/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="salesforce"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="voice-agents,agentforce,testing-bottlenecks,ai-assisted-dev,scaling"
+        data-date="2026-12-03"
+        data-search="salesforce how writing less code accelerated agentforce voice engineering by 10× salesforce&#39;s agentforce voice team overcame production deployment bottlenecks—where fewer than 10 customers were live in june 2026—by redesigning testing and ai-assisted development to eliminate troubleshooting drag. 10× engineering acceleration by eliminating voice-agent production testing bottlenecks enterprise software &amp; saas software engineering engineering velocity voice-agents agentforce testing-bottlenecks ai-assisted-dev scaling agentforce voice platform ai-assisted development workflows conversational testing harnesses">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Salesforce</p>
+        <h2 class="card-title"><a href="./cases/salesforce-agentforce-voice-10x-engineering/">How Writing Less Code Accelerated Agentforce Voice Engineering by 10×</a></h2>
+        <p class="card-summary">Salesforce&#39;s Agentforce Voice team overcame production deployment bottlenecks—where fewer than 10 customers were live in June 2026—by redesigning testing and AI-assisted development to eliminate troubleshooting drag.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">10× engineering acceleration by eliminating voice-agent production testing bottlenecks</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/salesforce-agentforce-voice-10x-engineering/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="sierra"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="company-os,mcp-gateway,event-driven,internal-apps,sandbox"
+        data-date="2026-12-03"
+        data-search="sierra pinecone: one general cloud agent as sierra&#39;s company operating system sierra merged separate coding, data, and support agents into one company-wide cloud agent (pinecone) accessible across slack, mobile, docs, prs, and meetings—plus user-built internal web apps called campsites. 95%+ weekly employee adoption; 520 people across 23 departments shipped internal apps in 1 month enterprise software &amp; saas operations &amp; cross-team internal operations company-os mcp-gateway event-driven internal-apps sandbox pinecone (sierra internal agent) agency sandboxes mcp gateway event classifiers campsites">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <p class="card-company">Sierra</p>
+        <h2 class="card-title"><a href="./cases/sierra-pinecone-company-os/">Pinecone: One General Cloud Agent as Sierra&#39;s Company Operating System</a></h2>
+        <p class="card-summary">Sierra merged separate coding, data, and support agents into one company-wide cloud agent (Pinecone) accessible across Slack, mobile, Docs, PRs, and meetings—plus user-built internal web apps called Campsites.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">95%+ weekly employee adoption; 520 people across 23 departments shipped internal apps in 1 month</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="./cases/sierra-pinecone-company-os/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="hostinger"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="parallel-agents,claude-code,postmortem,memory-management,pull-requests"
+        data-date="2026-12-02"
+        data-search="hostinger running parallel coding agents at hostinger: lessons from 198 pull requests hostinger shared an engineering postmortem from running 5–10 parallel claude code agents—shipping 198 prs while debugging unexpected oom kills and broken package installs. 198 pull requests shipped via 5–10 parallel claude code agents; diagnosed local oom bottlenecks developer tools &amp; cloud software engineering engineering velocity parallel-agents claude-code postmortem memory-management pull-requests claude code (5–10 parallel instances) local dev workstations system memory diagnostics">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-02">Dec 2, 2026</time>
+        </div>
+        <p class="card-company">Hostinger</p>
+        <h2 class="card-title"><a href="./cases/hostinger-parallel-ai-coding-agents-198-prs/">Running Parallel Coding Agents at Hostinger: Lessons from 198 Pull Requests</a></h2>
+        <p class="card-summary">Hostinger shared an engineering postmortem from running 5–10 parallel Claude Code agents—shipping 198 PRs while debugging unexpected OOM kills and broken package installs.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">198 pull requests shipped via 5–10 parallel Claude Code agents; diagnosed local OOM bottlenecks</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/hostinger-parallel-ai-coding-agents-198-prs/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="neon"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,database-branching,neon,sentry,github-issues"
+        data-date="2026-12-02"
+        data-search="neon building a software factory on neon with ephemeral database branches neon built internal software factories that turn github issues and sentry errors into prs, giving each agent sandbox its own auto-expiring neon database branch. automated github/sentry-to-pr factory with isolated 7-day auto-expiring postgres branches per task developer tools &amp; cloud software engineering engineering velocity software-factory database-branching neon sentry github-issues neon postgres branching github issues sentry agent sandboxes">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-02">Dec 2, 2026</time>
+        </div>
+        <p class="card-company">Neon</p>
+        <h2 class="card-title"><a href="./cases/neon-database-branching-software-factory/">Building a Software Factory on Neon with Ephemeral Database Branches</a></h2>
+        <p class="card-summary">Neon built internal software factories that turn GitHub issues and Sentry errors into PRs, giving each agent sandbox its own auto-expiring Neon database branch.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Automated GitHub/Sentry-to-PR factory with isolated 7-day auto-expiring Postgres branches per task</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/neon-database-branching-software-factory/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="cortex"
+        data-sector="Developer Tools &amp; Cloud"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="claude-code,ai-code-review,testing-infrastructure,pull-requests,adoption"
+        data-date="2026-12-01"
+        data-search="cortex from ai skeptics to nearly 4× monthly prs with fewer incidents at cortex cortex&#39;s senior engineering leadership went from skeptical of early coding agents to scaling nearly 4× monthly pull requests while pairing ai code review with stronger test infrastructure to reduce incidents. nearly 4× monthly pr volume paired with ai code review, stronger tests &amp; fewer incidents developer tools &amp; cloud software engineering engineering velocity claude-code ai-code-review testing-infrastructure pull-requests adoption claude code ai code review systems enhanced automated testing infrastructure">
+        <div class="card-meta">
+          <span class="badge badge-sector">Developer Tools &amp; Cloud</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-01">Dec 1, 2026</time>
+        </div>
+        <p class="card-company">Cortex</p>
+        <h2 class="card-title"><a href="./cases/cortex-4x-monthly-prs-with-ai/">From AI Skeptics to Nearly 4× Monthly PRs with Fewer Incidents at Cortex</a></h2>
+        <p class="card-summary">Cortex&#39;s senior engineering leadership went from skeptical of early coding agents to scaling nearly 4× monthly pull requests while pairing AI code review with stronger test infrastructure to reduce incidents.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Nearly 4× monthly PR volume paired with AI code review, stronger tests &amp; fewer incidents</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/cortex-4x-monthly-prs-with-ai/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="payu"
+        data-sector="Finance &amp; Fintech"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="control-plane,cursor-cli,jira,gitlab,audit-trail"
+        data-date="2026-12-01"
+        data-search="payu astro: an internal ai control plane eliminating sdlc handoffs payu built astro, an internal control plane atop cursor&#39;s headless agent cli that automates the full delivery lifecycle from jira ticket and design doc to gitlab merge request with role-gated approvals. end-to-end jira-to-gitlab delivery pipeline with plan gate, role-gated actions &amp; immutable audit trail finance &amp; fintech software engineering engineering velocity control-plane cursor-cli jira gitlab audit-trail astro (payu internal control plane) cursor headless agent cli jira gitlab merge requests ci pipelines">
+        <div class="card-meta">
+          <span class="badge badge-sector">Finance &amp; Fintech</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-12-01">Dec 1, 2026</time>
+        </div>
+        <p class="card-company">PayU</p>
+        <h2 class="card-title"><a href="./cases/payu-astro-ai-delivery-pipeline/">Astro: An Internal AI Control Plane Eliminating SDLC Handoffs</a></h2>
+        <p class="card-summary">PayU built Astro, an internal control plane atop Cursor&#39;s headless agent CLI that automates the full delivery lifecycle from Jira ticket and design doc to GitLab merge request with role-gated approvals.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">End-to-end Jira-to-GitLab delivery pipeline with plan gate, role-gated actions &amp; immutable audit trail</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/payu-astro-ai-delivery-pipeline/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="omnius"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="ai-native-org,marketing-agency,distribution,operating-model,seo"
+        data-date="2026-11-30"
+        data-search="omnius restructuring a marketing agency into an ai-native organization at omnius b2b saas marketing agency omnius published its internal h2 2026 transformation blueprint detailing how it rebuilt client delivery, research, and operations around ai-native workflows. full h2 2026 operating-model transformation of a b2b saas marketing agency to ai-native workflows it services &amp; agencies marketing &amp; sales customer, sales &amp; marketing ai-native-org marketing-agency distribution operating-model seo internal ai marketing workflows ai fluency operating standards">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-11-30">Nov 30, 2026</time>
+        </div>
+        <p class="card-company">Omnius</p>
+        <h2 class="card-title"><a href="./cases/omnius-ai-native-marketing-company/">Restructuring a Marketing Agency Into an AI-Native Organization at Omnius</a></h2>
+        <p class="card-summary">B2B SaaS marketing agency Omnius published its internal H2 2026 transformation blueprint detailing how it rebuilt client delivery, research, and operations around AI-native workflows.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Full H2 2026 operating-model transformation of a B2B SaaS marketing agency to AI-native workflows</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="./cases/omnius-ai-native-marketing-company/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="zapier"
+        data-sector="Enterprise Software &amp; SaaS"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="software-factory,coding-agents,sidekick,merge-requests,graduated-autonomy"
+        data-date="2026-11-30"
+        data-search="zapier personal software factories for every engineer with sidekick zapier engineers run personal software factories pairing sidekick (context capture, job queue, learned rules) with coding agent harnesses to turn specs and prototypes into reviewed draft mrs. 1 epic, 16 stacked draft mrs &amp; 19 design questions resolved in ~2 hours from a prototype enterprise software &amp; saas software engineering engineering velocity software-factory coding-agents sidekick merge-requests graduated-autonomy sidekick (zapier) sidekick ingestions coding agent harness (cloving) shared team skills">
+        <div class="card-meta">
+          <span class="badge badge-sector">Enterprise Software &amp; SaaS</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-11-30">Nov 30, 2026</time>
+        </div>
+        <p class="card-company">Zapier</p>
+        <h2 class="card-title"><a href="./cases/zapier-software-factory-engineers/">Personal Software Factories for Every Engineer with Sidekick</a></h2>
+        <p class="card-summary">Zapier engineers run personal software factories pairing Sidekick (context capture, job queue, learned rules) with coding agent harnesses to turn specs and prototypes into reviewed draft MRs.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">1 epic, 16 stacked draft MRs &amp; 19 design questions resolved in ~2 hours from a prototype</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/zapier-software-factory-engineers/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="anthropic"
+        data-sector="AI &amp; Research"
+        data-department="Software Engineering"
+        data-impact="Engineering Velocity"
+        data-tags="rust-migration,generator-verifier,shadow-traffic,claude,api-infrastructure"
+        data-date="2026-11-25"
+        data-search="anthropic migrating anthropic&#39;s messages api from python to rust using claude anthropic leveraged the generator–verifier gap to migrate its critical messages api from python to rust with claude, combining ~700 integration tests with byte-level live request/response diffing. mission-critical messages api migrated from python to rust using 700 integration tests + live diffing ai &amp; research software engineering engineering velocity rust-migration generator-verifier shadow-traffic claude api-infrastructure claude 700 integration tests live python-vs-rust input/output parity diffing">
+        <div class="card-meta">
+          <span class="badge badge-sector">AI &amp; Research</span>
+          <span class="badge badge-dept">Software Engineering</span>
+          <time class="card-date" datetime="2026-11-25">Nov 25, 2026</time>
+        </div>
+        <p class="card-company">Anthropic</p>
+        <h2 class="card-title"><a href="./cases/anthropic-migrating-messages-api-to-rust/">Migrating Anthropic&#39;s Messages API from Python to Rust Using Claude</a></h2>
+        <p class="card-summary">Anthropic leveraged the generator–verifier gap to migrate its critical Messages API from Python to Rust with Claude, combining ~700 integration tests with byte-level live request/response diffing.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Mission-critical Messages API migrated from Python to Rust using 700 integration tests + live diffing</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Engineering Velocity</span>
+          <a class="card-cta" href="./cases/anthropic-migrating-messages-api-to-rust/">Read case →</a>
+        </div>
+      </article>
+        </div>
+        <div id="empty-state" class="empty-state" hidden>
+          <h2>No case studies match your current filters</h2>
+          <p>Try clearing one of your filters or searching with a broader term.</p>
+          <button type="button" id="empty-reset" class="btn-primary">Show all case studies</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="browse-section" aria-labelledby="browse-heading">
+      <div class="container">
+        <h2 id="browse-heading">Browse case studies by sector and department</h2>
+        <p class="browse-lead">Each hub page lists every verified case study in that category, with the companies involved, the tools they used, and the outcomes reported in their primary sources.</p>
+        <div class="browse-grid">
+          <nav class="browse-col" aria-label="Sectors">
+            <h3><a href="./sectors/">Sectors</a></h3>
+            <ul class="hub-link-list">
+          <li><a href="./sectors/ai-and-research/">AI &amp; Research</a> <span class="hub-count">5</span></li>
+          <li><a href="./sectors/consumer-and-media/">Consumer &amp; Media</a> <span class="hub-count">7</span></li>
+          <li><a href="./sectors/cybersecurity/">Cybersecurity</a> <span class="hub-count">4</span></li>
+          <li><a href="./sectors/developer-tools-and-cloud/">Developer Tools &amp; Cloud</a> <span class="hub-count">17</span></li>
+          <li><a href="./sectors/e-commerce-and-retail/">E-Commerce &amp; Retail</a> <span class="hub-count">4</span></li>
+          <li><a href="./sectors/enterprise-software-and-saas/">Enterprise Software &amp; SaaS</a> <span class="hub-count">15</span></li>
+          <li><a href="./sectors/finance-and-fintech/">Finance &amp; Fintech</a> <span class="hub-count">10</span></li>
+          <li><a href="./sectors/hardware-and-automotive/">Hardware &amp; Automotive</a> <span class="hub-count">2</span></li>
+          <li><a href="./sectors/it-services-and-agencies/">IT Services &amp; Agencies</a> <span class="hub-count">7</span></li>
+          <li><a href="./sectors/telecom-and-infrastructure/">Telecom &amp; Infrastructure</a> <span class="hub-count">4</span></li>
+            </ul>
+          </nav>
+          <nav class="browse-col" aria-label="Departments">
+            <h3><a href="./departments/">Departments</a></h3>
+            <ul class="hub-link-list">
+          <li><a href="./departments/customer-support/">Customer Support</a> <span class="hub-count">1</span></li>
+          <li><a href="./departments/data-and-analytics/">Data &amp; Analytics</a> <span class="hub-count">2</span></li>
+          <li><a href="./departments/finance-and-back-office/">Finance &amp; Back Office</a> <span class="hub-count">4</span></li>
+          <li><a href="./departments/marketing-and-sales/">Marketing &amp; Sales</a> <span class="hub-count">5</span></li>
+          <li><a href="./departments/operations-and-cross-team/">Operations &amp; Cross-Team</a> <span class="hub-count">16</span></li>
+          <li><a href="./departments/research-and-r-and-d/">Research &amp; R&amp;D</a> <span class="hub-count">5</span></li>
+          <li><a href="./departments/security-and-it-operations/">Security &amp; IT Operations</a> <span class="hub-count">8</span></li>
+          <li><a href="./departments/software-engineering/">Software Engineering</a> <span class="hub-count">34</span></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="container">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <dl class="faq-list">
+          <div class="faq-item">
+            <dt>What is Real World AI Results?</dt>
+            <dd>Real World AI Results is a curated directory of 75 real-world company case studies from 71 companies, explaining in detail how each organization improved its processes with AI: the initial problem, the workflow and architecture adopted, the tools and models used, the verified results, and the lessons learned.</dd>
+          </div>
+          <div class="faq-item">
+            <dt>Where do the case studies and metrics come from?</dt>
+            <dd>Every case study is based on primary sources published by the companies themselves, such as engineering blogs, founder or team write-ups, official technical reports, and verified threads from the builders. Every figure is extracted directly from the linked primary source and is never estimated.</dd>
+          </div>
+          <div class="faq-item">
+            <dt>Which sectors and departments are covered?</dt>
+            <dd>The archive covers 10 sectors and 8 departments. The largest sectors are Developer Tools &amp; Cloud (17), Enterprise Software &amp; SaaS (15), and Finance &amp; Fintech (10). Each sector and department has its own hub page listing all of its case studies.</dd>
+          </div>
+          <div class="faq-item">
+            <dt>How is each case study structured?</dt>
+            <dd>Each case study follows the same structure: an At a Glance summary with the verified key outcome, the initial problem, the workflow and architecture, the tools and models used, the verified results, the lessons learned, and links to the primary sources.</dd>
+          </div>
+          <div class="faq-item">
+            <dt>Can AI assistants and agents reuse this content?</dt>
+            <dd>Yes. The site publishes an llms.txt index at https://realworldairesults.com/llms.txt, a full Markdown digest of all case studies with their metrics and primary-source links at https://realworldairesults.com/llms-full.txt, and an RSS feed at https://realworldairesults.com/feed.xml. Search and AI search crawlers are allowed in robots.txt.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Real World AI Results</strong>
+        <p>A curated directory of real-world company case studies on improving operations with AI. Verified primary sources only—zero hype, zero invented metrics.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./">Case archive</a>
+        <a href="./sectors/">Browse by sector</a>
+        <a href="./departments/">Browse by department</a>
+        <a href="./methodology/">Methodology</a>
+        <a href="./feed.xml">RSS feed</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Real World AI Results — Curated by Alberto Cabas Vidani</span>
+      <span>Last updated: Dec 23, 2026</span>
+    </div>
+  </footer>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
