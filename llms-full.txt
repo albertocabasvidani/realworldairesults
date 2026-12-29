@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 75 verified, primary-source company case studies from 71 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 87 verified, primary-source company case studies from 83 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -9,34 +9,454 @@ Key facts:
 - Every case study is based on primary sources published by the companies themselves (engineering blogs, founder or team write-ups, official technical reports, verified builder threads).
 - Every metric is extracted directly from the linked primary source; nothing is estimated or invented.
 - Each case study page opens with an "At a Glance" summary and ends with a citation block linking to the primary source.
-- Language: English. Latest primary source date: 2026-12-23.
+- Language: English. Latest primary source date: 2026-12-29.
 - Full Markdown digest of all case studies: https://realworldairesults.com/llms-full.txt
 
 ## Sectors
 
 - [AI & Research AI Case Studies](https://realworldairesults.com/sectors/ai-and-research/): 5 case studies
-- [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 7 case studies
+- [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 10 case studies
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 4 case studies
-- [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 17 case studies
-- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 4 case studies
+- [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 18 case studies
+- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 5 case studies
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 15 case studies
-- [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 10 case studies
+- [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 12 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
-- [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 7 case studies
+- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies
+- [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 8 case studies
+- [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study
+- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 1 case study
 - [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies
 
 ## Departments
 
 - [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 2 case studies
-- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 4 case studies
-- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 5 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 16 case studies
+- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 5 case studies
+- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 8 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 21 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 5 case studies
-- [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
-- [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 34 case studies
+- [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 10 case studies
+- [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 35 case studies
 
 ## Case studies (full summaries)
+
+### McDonald's: McDonald's Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices
+
+- Page: https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/
+- Company: McDonald's
+- Sector: Consumer & Media (https://realworldairesults.com/sectors/consumer-and-media/)
+- Department: Security & IT Operations (https://realworldairesults.com/departments/security-and-it-operations/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-29
+- Tags: endpoint-management, natural-language-queries, it-operations, tanium-atlas, human-verification
+
+**Summary:** McDonald's endpoint management team used Tanium Atlas to query nearly one million devices in natural language, finding within two months of adoption the memory exhaustion behind performance problems in the US market that previously took about a week to isolate.
+
+**Verified key outcome:** Root cause of US performance degradation found with one query, versus about a week of isolation before
+
+**Initial problem:** McDonald's operates in 106 countries, only 15 of them corporate markets, so IT must persuade independent franchisees and licensees to follow its policies. Store hardware such as POS terminals and kitchen display systems runs on a five-year lifecycle, while OS updates, store apps and security tools keep growing, exhausting resources on older devices and disrupting store operations in some markets. Before Atlas, the team connected to suspect devices one by one, which was not sustainable at nearly one million devices.
+
+**Workflow & architecture:** With Atlas, one natural-language query can interrogate the whole fleet and reveal trends within minutes. The team runs a five-step loop on Atlas answers: Ask, Pull, Challenge, Correct and Re-run, combining fleet-wide evidence with human judgment. When Atlas attributed a file count to a module still being rolled out and returned 330,000 devices, Billingsby, knowing more than 800,000 devices were in scope, had it re-investigate; checking devices showed a local system integrator had deleted the file needed for deployment.
+
+**Tools & models used:**
+
+- Tanium Atlas
+- Tanium Direct Connect
+
+**Verified results:**
+
+- In the US market, isolating the cause of performance degradation used to take about a week; asking Atlas whether the cause was CPU, memory or network immediately identified memory as the main cause.
+- The cause was 4 GB RAM devices introduced five years earlier, which effectively had about 3.5 GB usable; Atlas analysis revealed a four-stage cascade from RAM exhaustion to memory compression, page-file swapping, and finally freezes and app crashes.
+- About 310,000 4 GB devices averaged 2,278 MB of page-file use, about 1.8× the 1,265 MB of 8 GB devices; management decided to remove certain applications from low-resource devices, and stores immediately reported the problem was solved.
+- Atlas was also used to orchestrate load tests of alternatives, automating test runs in the QA lab and hourly emailed reports of per-process resource consumption.
+
+**Lessons learned:**
+
+- Do not take AI answers at face value: challenging a wrong answer exposed an unexpected operational mistake in the field.
+- Natural-language fleet queries replace device-by-device investigation that does not scale to nearly a million endpoints.
+
+**Primary sources:**
+
+- [ZDNET Japan — ビッグマックは同じでも運営は別--マクドナルドが「Tanium Atlas」で乗り越えた100万台運用の壁 (Japanese)](https://japan.zdnet.com/article/35256948/)
+
+### Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users
+
+- Page: https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/
+- Company: Shinsegae International (Shinsegae V)
+- Sector: E-Commerce & Retail (https://realworldairesults.com/sectors/e-commerce-and-retail/)
+- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2026-12-29
+- Tags: shopping-agent, conversational-commerce, recommendations, e-commerce, conversion-rate
+
+**Summary:** Shinsegae International's online platform Shinsegae V launched an in-house conversational AI shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search.
+
+**Verified key outcome:** Purchase conversion 2× that of regular search users and 4× that of all site visitors
+
+**Initial problem:** Online shoppers need help finding products that match their intent, taste and situation, comparing items and digesting reviews.
+
+**Workflow & architecture:** The "AI Shopping Partner" is a conversational shopping agent developed in-house by Shinsegae V and introduced the previous month. When a customer asks about a product, it analyzes purchase history, items of interest, taste, and the intent and context of the question to recommend matching products, and offers product comparison and review summaries. Shinsegae V plans to expand internal system integration next year to add coupon-applied prices, membership-tier benefits and size-level stock.
+
+**Tools & models used:**
+
+- Shinsegae V AI Shopping Partner (in-house conversational agent)
+
+**Verified results:**
+
+- In the first month after launch, customers asked about 3,000 questions, averaging about 100 per day.
+- 60% of all conversations lasted at least one minute, and 55.8% involved two or more exchanges.
+- The purchase conversion rate when using the AI Shopping Partner was twice as high as when using regular search, and four times the conversion rate of all Shinsegae V visitors, including traffic from event pages.
+- The most common questions concerned highly discounted products and perfumes/diffusers, followed by clothing, sizes and gifts.
+
+**Lessons learned:**
+
+- Customers asked specific questions combining related products, gift recipients and budgets, such as asking for gifts for a grandmother under 200,000 won.
+- Sustained, multi-turn conversations (over half with two or more exchanges) suggest shoppers use the agent as an ongoing dialogue rather than a one-shot query.
+
+**Primary sources:**
+
+- [Yonhap News Agency — 신세계V "AI 쇼핑파트너 이용고객 구매전환율, 일반 검색의 2배" (Korean)](https://www.yna.co.kr/view/AKR20261229063200030)
+
+### Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One
+
+- Page: https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/
+- Company: Netflix
+- Sector: Consumer & Media (https://realworldairesults.com/sectors/consumer-and-media/)
+- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-28
+- Tags: ml-platform, media-pipelines, workflow-orchestration, caching, content-promotion
+
+**Summary:** Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster.
+
+**Verified key outcome:** Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes
+
+**Initial problem:** Every title needs artwork, clips, synopses, tags and maturity ratings around launch. On the previous platform, built for search features rather than launch deadlines, a typical 45–60 minute episode took a median of nine hours to process and one in twenty took more than a day, often too late for fast-turnaround launches. Every test also meant a production deployment.
+
+**Workflow & architecture:** Measuring first showed the median run spent 3 hours 35 minutes computing out of 9 hours 10 minutes. The new platform, CPD Suite, has a FastAPI gateway, Maestro workflow orchestration and Python pipelines in Metaflow, with inference on Netflix's shared GPU platform. It caches completed flow runs keyed by flow, asset version and code version so GPU steps are skipped on hits, reuses shared building blocks such as shot detection and CLIP embeddings, coalesces bursty season requests, guarantees a terminal event for every request, and gives every pull request its own isolated copy of the platform. Preprocessing was fused into the model actor to avoid out-of-memory errors.
+
+**Tools & models used:**
+
+- CPD Suite
+- FastAPI
+- Netflix Conductor
+- Maestro
+- Metaflow
+- Ray
+- Titus
+- CLIP
+- TransNetV2
+
+**Verified results:**
+
+- With the same models, typical turnaround got 9× faster and the slowest runs got 19× faster.
+- The p95 fell from nearly 25 hours to 1 hour 18 minutes.
+- Compute got about 4× faster, but end to end got about 9× faster; of the roughly 8 hours saved on a typical run, about 5 hours 25 minutes was waiting time.
+- A follow-up rewrite of the artwork pipeline brought median turnaround to about 20 minutes and shipped in two days, versus weeks and eight repositories for a comparable change before.
+- Pre-building Python environments into container images cut environment start-up from a median of 23–27 seconds per step to a flat 3–4 seconds.
+
+**Lessons learned:**
+
+- Separate wall clock from compute time before optimizing anything; the gap is usually where the problem is.
+- Do the cache lookup cheaply so a hit means expensive GPU pods are never scheduled, and put the code version in the cache key.
+- Fuse preprocessing into the model actor; a separate preprocess stage can become an unbounded queue of frames.
+- Coalesce bursty requests, guarantee a terminal event, and give every pull request its own isolated environment.
+
+**Primary sources:**
+
+- [Netflix Technology Blog — From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog](https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4)
+
+### WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents
+
+- Page: https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/
+- Company: WEX
+- Sector: Finance & Fintech (https://realworldairesults.com/sectors/finance-and-fintech/)
+- Department: Security & IT Operations (https://realworldairesults.com/departments/security-and-it-operations/)
+- Impact area: Security & Compliance
+- Primary source date: 2026-12-28
+- Tags: mcp, amazon-bedrock-agentcore, identity, okta, agents-in-production
+
+**Summary:** WEX, with AWS Professional Services, built a shared MCP gateway on Amazon Bedrock AgentCore with Okta as the identity anchor, so people and AI agents reach Jira, GitHub, Google Workspace, Splunk and internal systems with traceable, per-user permissions.
+
+**Verified key outcome:** ~14.2 million MCP requests in 90 days with no AgentCore gateway system errors; new services live in a couple of hours
+
+**Initial problem:** As WEX's internal assistants moved from answering questions to taking action, teams built their own connections to Jira, GitHub, Google Workspace and internal services with inconsistent authentication and personal access tokens on laptops. Callers ranged from developers in IDEs to people and agents, and teams run agents on their own platforms, so governance had to live at a shared control point. For a regulated fintech, a shared service account was not acceptable.
+
+**Workflow & architecture:** The WEX MCP Gateway uses AgentCore gateway and AgentCore identity. People sign in to Okta with OIDC and PKCE; agents use their own Okta identity or token exchange to act for a user. CloudFront with AWS WAF routes each service hostname to its own gateway; the gateway validates the JWT, runs interceptors and evaluates Cedar policies, then AgentCore identity returns a credential scoped to the caller. There is one gateway per service domain, inbound identity is separated from downstream credentials, and gateways, targets, interceptors and policies are Terraform modules. Onboarding a new service is mostly configuration and was packaged as a skill for coding agents.
+
+**Tools & models used:**
+
+- Amazon Bedrock AgentCore gateway
+- Amazon Bedrock AgentCore identity
+- Okta
+- Amazon CloudFront
+- AWS WAF
+- Cedar policies
+- Terraform
+- Amazon CloudWatch
+- Grafana Cloud
+
+**Verified results:**
+
+- Nearly 6,500 team members, plus agents built by teams across WEX, use the gateway.
+- In the 90 days ending December 1, 2026, production gateways handled about 14.2 million MCP requests, including about 994,000 tool calls, about 691,000 of them in the last 30 days.
+- AgentCore gateway recorded no system errors in that period; client-side errors were about 2.6% of requests.
+- More than 20 production gateways cover Atlassian, GitHub, Google Workspace, Splunk, Grafana, Workday, Snowflake, LaunchDarkly and internal services.
+- A new service goes live in production in a couple of hours once the system owner signs off on access and scopes, instead of a custom integration per team.
+
+**Lessons learned:**
+
+- Keep inbound identity and downstream credentials separate, so agent identities can be added without changing downstream credentials.
+- Split gateways by service domain early: independent failures, policies and tool lists outweighed the cost of more gateways.
+- Roll out policy in log-only mode first to see what enforcement would block.
+- Make consent a one-time step ahead of time, because first-run OAuth prompts inside a chat or IDE are easy to miss.
+
+**Primary sources:**
+
+- [AWS Machine Learning Blog — How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/)
+
+### Hancom UDM: Hancom UDM Brings Employee-Built AI Tools to Every Stage of Ad Production, Cutting Draft Time by Up to 85%
+
+- Page: https://realworldairesults.com/cases/hancom-udm-ai-advertising-production/
+- Company: Hancom UDM
+- Sector: IT Services & Agencies (https://realworldairesults.com/sectors/it-services-and-agencies/)
+- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2026-12-27
+- Tags: advertising-production, generative-ai, employee-built-tools, marketing-agency, design-automation
+
+**Summary:** Hancom UDM, an integrated marketing company under the Hancom Group, introduced AI into every stage of advertising production, reducing the time from writing storyboards to generating ad drafts by up to 85%.
+
+**Verified key outcome:** Time from storyboard to ad drafts reduced by up to 85%
+
+**Initial problem:** Advertising production involves recurring field problems, such as product prices or promotional copy changing just before a campaign launches, which previously required going through a designer.
+
+**Workflow & architecture:** Hancom UDM expanded AI use, which previously covered about half of its operations, to all business areas. AI plans content according to the purpose and direction of the ad and produces drafts in line with brand-specific design guidelines; for projects with clear brand guidelines, most of the production process has already been automated. The tools were developed by advertising practitioners who proposed the ideas, customized for each task: "Ppoxa-sak" lets planners edit prices or copy directly while preserving the existing Photoshop (PSD) design; "Angle Studio" creates 2D composition diagrams and 3D models from a single image; "Refboard" gathers references for real-time collaboration; and "UDM Flow" manages personnel, schedules, progress, approvals and reservations.
+
+**Tools & models used:**
+
+- Ppoxa-sak
+- Angle Studio
+- Refboard
+- UDM Flow
+- Adobe Photoshop (PSD files)
+
+**Verified results:**
+
+- Time required from writing storyboards to generating ad drafts reduced by up to 85%.
+- AI use expanded from about half of total operations to all business areas.
+- For projects with clear brand guidelines, most of the production process has already been automated.
+
+**Lessons learned:**
+
+- Tools proposed and built by the practitioners themselves targeted problems that repeatedly arise in the field.
+- Hancom UDM plans to turn its internal automation experience into a "Content Production Automation Consulting" business for companies that continuously produce marketing content.
+
+**Primary sources:**
+
+- [MoneyToday — Hancom UDM adopts AI across advertising production, cuts design draft time by up to 85%](https://www.mt.co.kr/en/tech/2026/12/27/2026122709210195853)
+
+### SickKids (Hospital for Sick Children): SickKids Uses Locally Developed AI to Anticipate ER Bottlenecks and Cut Stays by Up to 120 Minutes
+
+- Page: https://realworldairesults.com/cases/sickkids-ai-emergency-department-capacity/
+- Company: SickKids (Hospital for Sick Children)
+- Sector: Healthcare (https://realworldairesults.com/sectors/healthcare/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-27
+- Tags: healthcare, emergency-department, demand-forecasting, patient-flow, heroai
+
+**Summary:** Toronto's Hospital for Sick Children uses a locally developed AI model to predict, hours ahead, when its emergency department will run out of capacity, so staff can be added before a bottleneck forms.
+
+**Verified key outcome:** Average emergency department stay reduced by up to 120 minutes per patient
+
+**Initial problem:** Long waits in the emergency department, or delays in getting an ultrasound or other diagnostic test, can put patients at greater risk, and emergency wait times have risen across Canada.
+
+**Workflow & architecture:** At 10 a.m., the AI automatically notifies staff whether the emergency department is likely to run out of capacity by around 2 p.m. The model weighs the number of patients in the waiting room and available beds, factoring in patient histories, weather and major local events that could bring a sudden influx of patients, to predict whether more staff are needed before a bottleneck occurs. It can also review patients' electronic health records to flag if they may need a psychiatrist as part of their care. A hospital governance committee oversees AI deployment with ethics and patient privacy in mind.
+
+**Tools & models used:**
+
+- Locally developed AI capacity-prediction model
+- HeroAI
+- Electronic health records
+
+**Verified results:**
+
+- According to Dr. Devin Singh, these strategies have already helped reduce the average emergency department stay by "up to 120 minutes per patient."
+- The 10 a.m. alert tells staff whether capacity will run short by around 2 p.m., allowing staffing to be adjusted before a bottleneck occurs.
+- The hospital will soon launch a trial to predict at intake which patients might need an ultrasound, to speed up those tests as well.
+
+**Lessons learned:**
+
+- Predicting capacity shortfalls hours ahead lets the hospital add staff before the bottleneck forms, rather than reacting to queues.
+- Seeing patients sooner allows hospitals to make better use of staff, adding capacity to the emergency department.
+- Responsible data use, governance and guardrails remain a priority when deploying AI in health care.
+
+**Primary sources:**
+
+- [CBC News — Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy](https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581)
+
+### Colopl: Colopl Runs 40 AI Agents on Its Internal "William" Platform, Saving About 25 Hours per Employee per Month
+
+- Page: https://realworldairesults.com/cases/colopl-william-company-wide-ai-agents/
+- Company: Colopl
+- Sector: Consumer & Media (https://realworldairesults.com/sectors/consumer-and-media/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-25
+- Tags: internal-ai-platform, knowledge-sharing, ai-agents, gaming, human-in-the-loop
+
+**Summary:** Game company Colopl uses 40 AI agents through its shared internal AI platform "William", which connects agents to company knowledge and to who knows what, to break down knowledge silos across the company.
+
+**Verified key outcome:** About 25 hours per month saved per employee on average (company-wide, ~600 employees)
+
+**Initial problem:** Personal agents such as Claude Code and Codex had spread internally, but leaving skill and prompt sharing to individuals made it hard to accumulate know-how as organizational knowledge. Knowledge was siloed: things only long-tenured staff knew, access limits that differ by role, and records that were missing or unreachable.
+
+**Workflow & architecture:** Colopl's internal platform "William" ingests internal information plus information about who is knowledgeable in which field, so it can also tell employees whom to consult. Employees can build their own tools without heavy central control: when an employee posts a self-made tool or skill to Slack, an agent reviews it automatically, checking minimum conditions such as whether information is sent outside. Popular internal tools include easy sharing of HTML deliverables and "Slack banana", which extracts text in Slack and visualizes it clearly.
+
+**Tools & models used:**
+
+- William (internal AI platform)
+- Claude Code
+- Codex
+- Slack
+
+**Verified results:**
+
+- A measurement about six months earlier confirmed an average reduction of about 25 hours of work per month company-wide, across about 600 employees.
+- CIO Kenta Sugai estimated the benefit greatly exceeds the cost of the AI, perhaps several to several dozen times.
+- Sugai cited titles produced almost 100% with AI, "Shinma Kari no Tsukuyomi" and "Active Cinema RPG 369 (Miroku)", as things the company could not have created before; some recently started projects now progress in a few months rather than years.
+
+**Lessons learned:**
+
+- Colopl does not hand AI the judgment of whether something is good enough to show customers; people remain the creativelead and AI supports work and seeds ideas.
+- Moving siloed knowledge into agents means the company is not caught off guard when employees leave or change roles.
+- Even if a tool becomes obsolete when models change, the processes reorganized while building it and the criteria for what people decide remain; Sugai has told members for four years to build even if it may be wasted.
+
+**Primary sources:**
+
+- [TECH+ (Mynavi) — 40のAIエージェントが働く職場で、人は何を握るのか。コロプラが進めた全社活用の実像 (Japanese)](https://news.mynavi.jp/techplus/article/20261225-5596590/)
+
+### ELSOUL LABO: ELSOUL LABO Grew an AI Agent Team to 200, Then Dismantled It: 2× Changes Merged per Day and 58% Fewer Tokens
+
+- Page: https://realworldairesults.com/cases/elsoul-labo-200-agent-team-dismantled/
+- Company: ELSOUL LABO
+- Sector: Developer Tools & Cloud (https://realworldairesults.com/sectors/developer-tools-and-cloud/)
+- Department: Software Engineering (https://realworldairesults.com/departments/software-engineering/)
+- Impact area: Engineering Velocity
+- Primary source date: 2026-12-24
+- Tags: multi-agent, coding-agents, agent-architecture, token-efficiency, software-development
+
+**Summary:** ELSOUL LABO's development team built a three-layer, company-style organization of more than 200 AI agent roles, then dismantled it as models improved; one agent now carries most work end to end, doubling daily merged changes and cutting tokens per change by 58%.
+
+**Verified key outcome:** Changes merged per day doubled from 69 to 144; 58% fewer tokens per change
+
+**Initial problem:** As the agent setup grew, its instruction file got longer and the same work took more tokens and time; agents started work nobody asked for or stopped to wait for confirmation. The team believed dividing roles more finely would raise quality, growing from 50 agents at the end of June to 237 in October.
+
+**Workflow & architecture:** The team built three layers modeled on a human company: one setting direction, one assigning work and one writing code. Work records showed that in the days of about 200 agents, work was handed off 13 times on average before a single change was finished. As models became able to handle full-stack work, the team switched to letting one agent carry connected work from design through implementation to tests, keeping only a handful of roles such as review, and shortened instruction files. The team of 192 agents in late November fell to 88 by the end of the month and to 12 in under four weeks.
+
+**Tools & models used:**
+
+- AI coding agents
+- Subagents
+- Instruction files (CLAUDE.md, AGENTS.md)
+- Hooks and permission settings
+
+**Verified results:**
+
+- Changes merged per day doubled from 69 to 144, comparing four weeks with about 200 agents and one week with 16 to 12 agents; changes of every size increased, including changes of more than 2,000 lines.
+- Average tokens used per change fell by 58%, and average subagent calls per change fell from 13 to 5.
+- Median time from first commit to merge fell from 1.57 hours to 0.97 hours.
+
+**Lessons learned:**
+
+- Dividing work helped weaker models, but as models got stronger the handoff "telephone game" cost more than the division gained.
+- Divide only independent parallel work, wide searches, long output and independent review; let one agent carry connected work to the end.
+- Keep only agreements that reading the code will not reveal, and ask agents to find what can be deleted rather than adding a rule after every failure.
+- The results reflect three changes together: the shape of the team, the instruction files and newer models.
+
+**Primary sources:**
+
+- [ELSOUL LABO (SLV) — Why We Grew an AI Agent Team to 200 and Dismantled It](https://slv.dev/en/news/2026/12/24/labo-no-ai-agent-team-20261224/)
+
+### Hanwha Life: Hanwha Life: Employee-Built AI Agents Cut Training Material Production from 2 Hours to 13 Minutes
+
+- Page: https://realworldairesults.com/cases/hanwha-life-employee-built-copilot-agents/
+- Company: Hanwha Life
+- Sector: Finance & Fintech (https://realworldairesults.com/sectors/finance-and-fintech/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-24
+- Tags: microsoft-365-copilot, employee-built-agents, insurance, citizen-development, training-materials
+
+**Summary:** After rolling out Microsoft 365 Copilot company-wide in May 2026, Hanwha Life employees built 3,415 AI agents; the Loan Marketing Division cut campaign training material production for insurance planners from 120 to 13 minutes.
+
+**Verified key outcome:** Training material production cut from 120 to 13 minutes (~89%); 3,415 employee-built agents
+
+**Initial problem:** Hanwha Life wanted employees to change how they work with generative AI rather than just adopt the technology, and to turn efficiency gains into better service for customers.
+
+**Workflow & architecture:** Hanwha Life introduced a generative AI work environment based on Microsoft 365 Copilot across the company in May 2026. Employees build their own work-support AI agents. On December 23 it held a "Copilot Connect Day" with Microsoft Korea to share AI work-innovation cases found by employees, with booths for actuarial, insurance service, compliance and risk management cases and awards for top employees and departments.
+
+**Tools & models used:**
+
+- Microsoft 365 Copilot
+- Employee-built AI agents
+
+**Verified results:**
+
+- The Loan Marketing Division cut production time for campaign training materials for insurance planners from 120 minutes to 13 minutes, about 89%.
+- As of December 21, cumulative company-wide usage was 85.1%; employees had built 3,415 AI agents, and 62.8% of employees had built at least one.
+- The Compliance team created a "Responsible Executive Weekly Report" linking major financial-sector sanctions and policy changes to each executive's internal-control responsibilities, strengthening preventive internal control.
+- An AI tool built by an actuarial team employee calculates and verifies actuarial information used to compute insurance liabilities and drafts financial information; it processes 45,000 data items a year and reduced about 480 hours of work.
+
+**Lessons learned:**
+
+- CEO Lee Kyung-keun said the core of AI innovation is not the technology itself but changing the way people work with it.
+- Letting employees closest to the work build their own agents produced department-level wins across marketing, compliance and actuarial work.
+
+**Primary sources:**
+
+- [BreakNews — 한화생명 "직원이 만든 AI 에이전트 쓰니 교육자료 제작 2시간→13분" (Korean)](https://www.breaknews.com/1263640)
+
+### NGK Corporation: NGK Cuts Kiln Loading Planning from About 3 Hours to 10 Minutes with AI-Based Optimization
+
+- Page: https://realworldairesults.com/cases/ngk-ai-kiln-loading-optimization/
+- Company: NGK Corporation
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-24
+- Tags: manufacturing, mathematical-optimization, production-planning, kiln-loading, knowledge-transfer
+
+**Summary:** NGK developed a system that uses mathematical optimization, a technique also used in AI, to automatically plan how ceramic parts are arranged inside firing kilns, cutting loading-plan work from about 3 hours to about 10 minutes per cycle.
+
+**Verified key outcome:** Loading-plan work cut from about 3 hours to about 10 minutes per cycle (~95%)
+
+**Initial problem:** Firing determines ceramic product quality and depends on conditions such as temperature distribution and material. The production planning department selected the parts for each firing and passed them to the shop floor, where experienced workers drew the kiln loading diagram. Depending on the combination selected, loading conditions sometimes could not be met, requiring parts to be swapped or rearranged, which took extra work.
+
+**Workflow & architecture:** Since October 2026, at the Chita site's insulator-related production process, the system automatically generates kiln loading plans. It encodes rules built from experienced workers' know-how, such as grouping molded parts of the same size or shape and placing parts that need dedicated jigs or specific firing methods in the optimal kiln areas. Because the loading diagram can now be checked at the selection stage, production plans can consider the combination of parts and their kiln placement together.
+
+**Tools & models used:**
+
+- Mathematical optimization (数理最適化)
+- AI-based kiln loading optimization system
+
+**Verified results:**
+
+- Loading diagram creation time fell from about 1 hour to about 10 minutes.
+- About 2 hours of coordination between departments is no longer needed, bringing total loading-plan work from about 3 hours to about 10 minutes per cycle.
+- Less experienced staff can now create loading diagrams efficiently, supporting the transfer of manufacturing know-how and standardization of the work.
+
+**Lessons learned:**
+
+- Encoding experts' placement rules in an optimization system lets planning check feasibility before handing work to the shop floor, removing downstream rework and coordination.
+- Capturing senior know-how in the system lets less experienced staff do the work and keeps that knowledge in the company.
+- NGK already uses mathematical optimization at other sites, such as scheduling firing kilns at NGK Ceramic Device's Tajimi plant to reduce peak power use.
+
+**Primary sources:**
+
+- [NGK — AIを活用した焼成炉内の製品配置最適化システムを開発 (press release, Japanese)](https://www.ngk.co.jp/news/2026/20261224_1.html)
 
 ### Batteries Plus: How Batteries Plus Generated $23M in Sales Pipeline with Agentforce Outreach
 
@@ -112,6 +532,54 @@ Key facts:
 **Primary sources:**
 
 - [Intercom Community — How SharkNinja built an AI support operation its own team can run](https://community.intercom.com/customer-success-stories-104/how-sharkninja-built-an-ai-support-operation-its-own-team-can-run-16197)
+
+### Almirall: Almirall's ProcureGenie Agent in Teams Cuts Monthly Procurement Tickets by About 46%
+
+- Page: https://realworldairesults.com/cases/almirall-procuregenie-copilot-studio/
+- Company: Almirall
+- Sector: Healthcare (https://realworldairesults.com/sectors/healthcare/)
+- Department: Finance & Back Office (https://realworldairesults.com/departments/finance-and-back-office/)
+- Impact area: Finance & Back Office
+- Primary source date: 2026-12-22
+- Tags: copilot-studio, procurement, microsoft-teams, power-automate, internal-support-agent
+
+**Summary:** Spanish pharmaceutical company Almirall built ProcureGenie, a Copilot Studio agent in Microsoft Teams that answers procurement and SAP Ariba questions from approved SharePoint content, books specialists and opens Jira requests, cutting monthly procurement tickets by about 46%.
+
+**Verified key outcome:** Monthly procurement tickets down ~46%; time spent on direct ticket handling down ~60%
+
+**Initial problem:** Employees struggled to find procurement guidance, creating a significant support burden for procurement specialists. Questions landed in individual inboxes and chats, specialists answered the same questions repeatedly, and reactive support took time from analytics and improvement. A chatbot proposed four years earlier was hard to justify because of budget, vendor support, developer effort and complexity.
+
+**Workflow & architecture:** ProcureGenie is a multilingual, 24/7 procurement assistant in Microsoft Copilot Studio, accessed in Teams with existing Microsoft 365 and Entra ID identities. It answers only from a dedicated SharePoint folder curated by the Global Procurement Center of Excellence, is limited by system instructions to procurement and SAP Ariba topics, and must not invent steps, thresholds, contacts or codes. It links to Power BI dashboards governed by row-level security and DAMA access requests. Three Power Automate flows check availability and book meetings with specialists, and gather details to create a Jira incident or service request, mirrored to the ARES service-management platform. It was introduced through a two-month pilot with 10 users, followed by launch communications and two to three months of hypercare.
+
+**Tools & models used:**
+
+- Microsoft Copilot Studio
+- Microsoft Teams
+- SharePoint
+- Power Automate
+- Microsoft Entra ID
+- Power BI
+- Jira
+- ARES
+- SAP Ariba
+
+**Verified results:**
+
+- Since launch, Jira has recorded about 46% fewer incidents per month.
+- Average handling time per incident fell by roughly 28%, and the time the team spends on direct ticket handling fell by about 60%.
+- Felipe Viana de Oliveira reported an earlier signal: a 40% reduction in direct interactions with the team in the previous month.
+- A specialist who previously spent significant time managing incidents is moving toward a maker role, having built a Power Automate flow that reminds suppliers to complete SAP Ariba registration.
+
+**Lessons learned:**
+
+- "People closest to processes shape the most useful solutions," says Oliveira; low-code tools let business experts turn their knowledge into agents.
+- Incomplete answers are treated as signals to strengthen the underlying knowledge, creating a feedback loop between questions, source quality and agent performance.
+- A small pilot and hypercare built trust by showing employees the agent was a faster first line of help backed by governed content and a visible human safety net.
+- Employee-built agents and strategic AI initiatives must complete a self-service AI risk assessment required by Almirall's Responsible AI function.
+
+**Primary sources:**
+
+- [Microsoft Customer Stories — Almirall scales agentic procurement support with Microsoft Copilot Studio](https://www.microsoft.com/en/customers/story/27871-almirall-microsoft-copilot-studio)
 
 ### Devlane: Lainey & Penny: 14 Internal Processes Automated Across 10+ Platforms
 
@@ -231,6 +699,48 @@ Key facts:
 **Primary sources:**
 
 - [Google Developers Blog — How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
+
+### Kawasaki Kisen Kaisha ("K" LINE): K Line Hits Its "Three 100s" Generative AI Targets Four Months Early with 100+ Employee-Built AI Crew
+
+- Page: https://realworldairesults.com/cases/kline-ai-crew-three-100s-generative-ai/
+- Company: Kawasaki Kisen Kaisha ("K" LINE)
+- Sector: Logistics & Transportation (https://realworldairesults.com/sectors/logistics-and-transportation/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-22
+- Tags: generative-ai-adoption, employee-built-agents, shipping, ai-crew, change-management
+
+**Summary:** Japanese shipowner "K" LINE reached all three of its company-wide generative AI targets—100% weekly usage, 100+ employee-conceived AI agents and 100 hours of AI collaboration per employee per year—by November 2026, four months ahead of the March 2027 deadline.
+
+**Verified key outcome:** 100+ employee-conceived "AI crew" in operation; demurrage support crew saves about 100 working hours a year
+
+**Initial problem:** "K" LINE wanted generative AI to move from a specialized tool used by a subset of employees to a partner everyone relies on daily, and to delegate routine work to AI. When it began measuring daily use in April 2026, the daily usage rate was in the 60% range, and early initiatives did not take hold at first.
+
+**Workflow & architecture:** In February 2026 "K" LINE declared the company-wide target "100 Changes the Future of Work", tracking three goals of 100: weekly usage (share of head office employees entering at least one prompt into a company generative AI tool), "AI crew" agents, and annual collaboration hours per employee (counted as three minutes per prompt). To raise usage it ran monthly training, paired high- and low-usage employees (about 50 pairs), and monitored usage daily; after these struggled, employees taught one another in person at promotional events and shared best practices on an internal portal. AI crew are conceived by frontline employees, who find issues themselves and work with the Digital Division to build agents that collect and summarize information, create materials and take on routine tasks.
+
+**Tools & models used:**
+
+- Company-adopted generative AI tools
+- "AI crew" AI agents built with the Digital Division
+- Internal portal for usage best practices
+
+**Verified results:**
+
+- All three targets, due by the end of March 2027, were achieved by November 2026.
+- Weekly usage reached 100% in the week of September 28; on December 9 the daily usage rate rose to a record 96%, nearly every employee at work excluding those on leave or business travel.
+- More than 100 AI crew were operating by the end of November.
+- The demurrage charge calculation support crew cross-checks navigational records and contractual terms and has helped create the equivalent of about 100 working hours annually, while making the rationale for decisions clearer and less dependent on individual experience.
+
+**Lessons learned:**
+
+- Training and pairings alone did not raise usage at first; peer-to-peer, in-person teaching and shared examples on an internal portal built momentum.
+- Letting frontline employees who know their operations best propose agents ties AI to real operational problems.
+- The goal is not to cut personnel but to allocate time freed by AI to work only people can do, such as customer proposals and decisions; by the end of FY2031 "K" LINE aims to reduce and reallocate 20% of time spent on routine, standardized tasks versus 2026.
+
+**Primary sources:**
+
+- ["K" LINE — Achieves its Company-Wide "Three 100s" Targets in Generative AI Use (press release PDF)](https://kline.com/news-pdfs/261222%20K%20LINE%20Achieves%20its%20Company-Wide%20Three%20100s%20Targets%20in%20Generative%20AI%20Use.pdf)
+- [World Ports Organization — K Line hits generative AI targets four months early with 100 AI agents](https://www.worldports.org/k-line-hits-generative-ai-targets-four-months-early-with-100-ai-agents/)
 
 ### Warner Bros. Discovery: 100 Days to Value: Warner Bros. Discovery's AI Agents for Finance & Procurement Errors
 

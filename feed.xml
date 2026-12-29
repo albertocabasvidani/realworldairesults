@@ -6,7 +6,107 @@
     <atom:link href="https://realworldairesults.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified, primary-source company case studies on how real businesses improve their processes with AI.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>McDonald&apos;s: McDonald&apos;s Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices</title>
+      <link>https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Consumer &amp; Media</category>
+      <category>Security &amp; IT Operations</category>
+      <description>McDonald&apos;s endpoint management team used Tanium Atlas to query nearly one million devices in natural language, finding within two months of adoption the memory exhaustion behind performance problems in the US market that previously took about a week to isolate. Verified key outcome: Root cause of US performance degradation found with one query, versus about a week of isolation before. Primary source: https://japan.zdnet.com/article/35256948/</description>
+    </item>
+    <item>
+      <title>Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users</title>
+      <link>https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Shinsegae International&apos;s online platform Shinsegae V launched an in-house conversational AI shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search. Verified key outcome: Purchase conversion 2× that of regular search users and 4× that of all site visitors. Primary source: https://www.yna.co.kr/view/AKR20261229063200030</description>
+    </item>
+    <item>
+      <title>Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One</title>
+      <link>https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Consumer &amp; Media</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster. Verified key outcome: Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes. Primary source: https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4</description>
+    </item>
+    <item>
+      <title>WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents</title>
+      <link>https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Finance &amp; Fintech</category>
+      <category>Security &amp; IT Operations</category>
+      <description>WEX, with AWS Professional Services, built a shared MCP gateway on Amazon Bedrock AgentCore with Okta as the identity anchor, so people and AI agents reach Jira, GitHub, Google Workspace, Splunk and internal systems with traceable, per-user permissions. Verified key outcome: ~14.2 million MCP requests in 90 days with no AgentCore gateway system errors; new services live in a couple of hours. Primary source: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</description>
+    </item>
+    <item>
+      <title>Hancom UDM: Hancom UDM Brings Employee-Built AI Tools to Every Stage of Ad Production, Cutting Draft Time by Up to 85%</title>
+      <link>https://realworldairesults.com/cases/hancom-udm-ai-advertising-production/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hancom-udm-ai-advertising-production/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>IT Services &amp; Agencies</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Hancom UDM, an integrated marketing company under the Hancom Group, introduced AI into every stage of advertising production, reducing the time from writing storyboards to generating ad drafts by up to 85%. Verified key outcome: Time from storyboard to ad drafts reduced by up to 85%. Primary source: https://www.mt.co.kr/en/tech/2026/12/27/2026122709210195853</description>
+    </item>
+    <item>
+      <title>SickKids (Hospital for Sick Children): SickKids Uses Locally Developed AI to Anticipate ER Bottlenecks and Cut Stays by Up to 120 Minutes</title>
+      <link>https://realworldairesults.com/cases/sickkids-ai-emergency-department-capacity/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/sickkids-ai-emergency-department-capacity/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Healthcare</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Toronto&apos;s Hospital for Sick Children uses a locally developed AI model to predict, hours ahead, when its emergency department will run out of capacity, so staff can be added before a bottleneck forms. Verified key outcome: Average emergency department stay reduced by up to 120 minutes per patient. Primary source: https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581</description>
+    </item>
+    <item>
+      <title>Colopl: Colopl Runs 40 AI Agents on Its Internal &quot;William&quot; Platform, Saving About 25 Hours per Employee per Month</title>
+      <link>https://realworldairesults.com/cases/colopl-william-company-wide-ai-agents/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/colopl-william-company-wide-ai-agents/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Consumer &amp; Media</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Game company Colopl uses 40 AI agents through its shared internal AI platform &quot;William&quot;, which connects agents to company knowledge and to who knows what, to break down knowledge silos across the company. Verified key outcome: About 25 hours per month saved per employee on average (company-wide, ~600 employees). Primary source: https://news.mynavi.jp/techplus/article/20261225-5596590/</description>
+    </item>
+    <item>
+      <title>ELSOUL LABO: ELSOUL LABO Grew an AI Agent Team to 200, Then Dismantled It: 2× Changes Merged per Day and 58% Fewer Tokens</title>
+      <link>https://realworldairesults.com/cases/elsoul-labo-200-agent-team-dismantled/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/elsoul-labo-200-agent-team-dismantled/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Developer Tools &amp; Cloud</category>
+      <category>Software Engineering</category>
+      <description>ELSOUL LABO&apos;s development team built a three-layer, company-style organization of more than 200 AI agent roles, then dismantled it as models improved; one agent now carries most work end to end, doubling daily merged changes and cutting tokens per change by 58%. Verified key outcome: Changes merged per day doubled from 69 to 144; 58% fewer tokens per change. Primary source: https://slv.dev/en/news/2026/12/24/labo-no-ai-agent-team-20261224/</description>
+    </item>
+    <item>
+      <title>Hanwha Life: Hanwha Life: Employee-Built AI Agents Cut Training Material Production from 2 Hours to 13 Minutes</title>
+      <link>https://realworldairesults.com/cases/hanwha-life-employee-built-copilot-agents/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hanwha-life-employee-built-copilot-agents/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Finance &amp; Fintech</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>After rolling out Microsoft 365 Copilot company-wide in May 2026, Hanwha Life employees built 3,415 AI agents; the Loan Marketing Division cut campaign training material production for insurance planners from 120 to 13 minutes. Verified key outcome: Training material production cut from 120 to 13 minutes (~89%); 3,415 employee-built agents. Primary source: https://www.breaknews.com/1263640</description>
+    </item>
+    <item>
+      <title>NGK Corporation: NGK Cuts Kiln Loading Planning from About 3 Hours to 10 Minutes with AI-Based Optimization</title>
+      <link>https://realworldairesults.com/cases/ngk-ai-kiln-loading-optimization/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/ngk-ai-kiln-loading-optimization/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>NGK developed a system that uses mathematical optimization, a technique also used in AI, to automatically plan how ceramic parts are arranged inside firing kilns, cutting loading-plan work from about 3 hours to about 10 minutes per cycle. Verified key outcome: Loading-plan work cut from about 3 hours to about 10 minutes per cycle (~95%). Primary source: https://www.ngk.co.jp/news/2026/20261224_1.html</description>
+    </item>
     <item>
       <title>Batteries Plus: How Batteries Plus Generated $23M in Sales Pipeline with Agentforce Outreach</title>
       <link>https://realworldairesults.com/cases/batteries-plus-agentforce-lead-conversion/</link>
@@ -26,6 +126,16 @@
       <category>E-Commerce &amp; Retail</category>
       <category>Customer Support</category>
       <description>SharkNinja ANZ deployed Intercom Fin across 150+ products in four weeks, connecting it to Shopify in one hour to hit an 81% resolution rate and cut product comparisons from 10 minutes to 30 seconds. Verified key outcome: 81% resolution rate; live in 4 weeks; product comparisons cut from 10 min to 30 sec. Primary source: https://community.intercom.com/customer-success-stories-104/how-sharkninja-built-an-ai-support-operation-its-own-team-can-run-16197</description>
+    </item>
+    <item>
+      <title>Almirall: Almirall&apos;s ProcureGenie Agent in Teams Cuts Monthly Procurement Tickets by About 46%</title>
+      <link>https://realworldairesults.com/cases/almirall-procuregenie-copilot-studio/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/almirall-procuregenie-copilot-studio/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Healthcare</category>
+      <category>Finance &amp; Back Office</category>
+      <description>Spanish pharmaceutical company Almirall built ProcureGenie, a Copilot Studio agent in Microsoft Teams that answers procurement and SAP Ariba questions from approved SharePoint content, books specialists and opens Jira requests, cutting monthly procurement tickets by about 46%. Verified key outcome: Monthly procurement tickets down ~46%; time spent on direct ticket handling down ~60%. Primary source: https://www.microsoft.com/en/customers/story/27871-almirall-microsoft-copilot-studio</description>
     </item>
     <item>
       <title>Devlane: Lainey &amp; Penny: 14 Internal Processes Automated Across 10+ Platforms</title>
@@ -56,6 +166,16 @@
       <category>Telecom &amp; Infrastructure</category>
       <category>Operations &amp; Cross-Team</category>
       <description>Google built a multi-system supply chain AI platform using Agent Development Kit (ADK) and MCP to reconcile 100+ disconnected data sources for long-lead data center electrical and mechanical assets. Verified key outcome: 100+ supply chain data sources across 12+ systems unified via ADK &amp; MCP for 9–12+ month lead assets. Primary source: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</description>
+    </item>
+    <item>
+      <title>Kawasaki Kisen Kaisha (&quot;K&quot; LINE): K Line Hits Its &quot;Three 100s&quot; Generative AI Targets Four Months Early with 100+ Employee-Built AI Crew</title>
+      <link>https://realworldairesults.com/cases/kline-ai-crew-three-100s-generative-ai/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/kline-ai-crew-three-100s-generative-ai/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Logistics &amp; Transportation</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Japanese shipowner &quot;K&quot; LINE reached all three of its company-wide generative AI targets—100% weekly usage, 100+ employee-conceived AI agents and 100 hours of AI collaboration per employee per year—by November 2026, four months ahead of the March 2027 deadline. Verified key outcome: 100+ employee-conceived &quot;AI crew&quot; in operation; demurrage support crew saves about 100 working hours a year. Primary source: https://kline.com/news-pdfs/261222%20K%20LINE%20Achieves%20its%20Company-Wide%20Three%20100s%20Targets%20in%20Generative%20AI%20Use.pdf , https://www.worldports.org/k-line-hits-generative-ai-targets-four-months-early-with-100-ai-agents/</description>
     </item>
     <item>
       <title>Warner Bros. Discovery: 100 Days to Value: Warner Bros. Discovery&apos;s AI Agents for Finance &amp; Procurement Errors</title>

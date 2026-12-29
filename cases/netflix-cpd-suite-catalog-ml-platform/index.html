@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One — Real World AI Results</title>
+  <meta name="description" content="Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster. Verified impact: Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Real World AI Results — Latest case studies" href="../../feed.xml">
+  <link rel="describedby" href="../../llms.txt">
+  <meta property="article:published_time" content="2026-12-28">
+  <meta property="article:modified_time" content="2026-12-28">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Real World AI Results">
+  <meta property="og:title" content="Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One — Real World AI Results">
+  <meta property="og:description" content="Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster. Verified impact: Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes.">
+  <meta property="og:url" content="https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One — Real World AI Results">
+  <meta name="twitter:description" content="Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster. Verified impact: Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes.">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/#article","headline":"Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One","name":"Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One","description":"Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster.","abstract":"Netflix (Consumer & Media, Marketing & Sales): Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes","url":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/","datePublished":"2026-12-28","dateModified":"2026-12-28","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/"},"about":[{"@type":"Organization","name":"Netflix"},{"@type":"Thing","name":"Consumer & Media","url":"https://realworldairesults.com/sectors/consumer-and-media/"},{"@type":"Thing","name":"Marketing & Sales","url":"https://realworldairesults.com/departments/marketing-and-sales/"}],"articleSection":"Consumer & Media","keywords":"Consumer & Media, Marketing & Sales, Internal Operations, ml-platform, media-pipelines, workflow-orchestration, caching, content-promotion","citation":[{"@type":"CreativeWork","name":"Netflix Technology Blog — From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog","url":"https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4"}],"isBasedOn":["https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Consumer & Media","item":"https://realworldairesults.com/sectors/consumer-and-media/"},{"@type":"ListItem","position":4,"name":"Netflix","item":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../" aria-label="Real World AI Results — Home">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span class="brand-text">
+          <strong>Real World AI Results</strong>
+          <span>Primary-source archive</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../../">Case Studies</a>
+        <a href="../../sectors/">Sectors</a>
+        <a href="../../departments/">Departments</a>
+        <a href="../../methodology/">Methodology</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="article-main">
+    <div class="container article-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../sectors/">Sectors</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../sectors/consumer-and-media/">Consumer &amp; Media</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Netflix</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="article-badges">
+          <a class="badge badge-sector" href="../../sectors/consumer-and-media/">Consumer &amp; Media</a>
+          <a class="badge badge-dept" href="../../departments/marketing-and-sales/">Marketing &amp; Sales</a>
+          <span class="badge badge-impact">Internal Operations</span>
+        </div>
+        <p class="article-company">Netflix</p>
+        <h1>Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One</h1>
+        <p class="article-lead">Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster.</p>
+
+        <div class="article-meta-row">
+          <div class="article-meta">
+            <span>Source date: <time datetime="2026-12-28">Dec 28, 2026</time></span>
+            <span aria-hidden="true">·</span>
+            <span>5 min read</span>
+          </div>
+          <button type="button" class="btn-copy" id="copy-link-btn" data-url="https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/">Copy link</button>
+          <span id="copy-feedback" class="sr-only" aria-live="polite"></span>
+        </div>
+      </header>
+
+      <section class="highlight-box" aria-label="Verified key outcome">
+        <span class="highlight-kicker">Verified key outcome from primary source</span>
+        <p class="highlight-text">Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes</p>
+      </section>
+
+      <section class="glance-box" aria-labelledby="glance-heading">
+        <h2 id="glance-heading">At a Glance: Key Takeaways</h2>
+        <p class="glance-answer"><strong>Netflix</strong> — Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster. <strong>Verified key outcome:</strong> Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes.</p>
+        <dl class="glance-facts">
+          <div><dt>Company</dt><dd>Netflix</dd></div>
+          <div><dt>Sector</dt><dd><a href="../../sectors/consumer-and-media/">Consumer &amp; Media</a></dd></div>
+          <div><dt>Department</dt><dd><a href="../../departments/marketing-and-sales/">Marketing &amp; Sales</a></dd></div>
+          <div><dt>Impact area</dt><dd>Internal Operations</dd></div>
+          <div><dt>Tools &amp; models</dt><dd>CPD Suite, FastAPI, Netflix Conductor, Maestro, Metaflow, Ray, Titus, CLIP, TransNetV2</dd></div>
+          <div><dt>Primary source date</dt><dd><time datetime="2026-12-28">Dec 28, 2026</time></dd></div>
+        </dl>
+        <h3>Verified results reported by the primary source</h3>
+        <ul class="bullet-list glance-results">
+          <li>With the same models, typical turnaround got 9× faster and the slowest runs got 19× faster.</li>
+          <li>The p95 fell from nearly 25 hours to 1 hour 18 minutes.</li>
+          <li>Compute got about 4× faster, but end to end got about 9× faster; of the roughly 8 hours saved on a typical run, about 5 hours 25 minutes was waiting time.</li>
+          <li>A follow-up rewrite of the artwork pipeline brought median turnaround to about 20 minutes and shipped in two days, versus weeks and eight repositories for a comparable change before.</li>
+          <li>Pre-building Python environments into container images cut environment start-up from a median of 23–27 seconds per step to a flat 3–4 seconds.</li>
+        </ul>
+      </section>
+
+      <nav class="toc" aria-labelledby="toc-heading">
+        <h2 id="toc-heading" class="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#initial-problem">Initial problem</a></li>
+          <li><a href="#workflow-architecture">Workflow &amp; architecture</a></li>
+          <li><a href="#tools-models">Tools &amp; models used</a></li>
+          <li><a href="#verified-results">Verified results</a></li>
+          <li><a href="#lessons-learned">Lessons learned</a></li>
+          <li><a href="#primary-sources">Primary sources &amp; citation</a></li>
+        </ol>
+      </nav>
+
+      <div class="article-body">
+        <section class="detail-section" id="initial-problem">
+          <h2>Initial Problem</h2>
+          <p>Every title needs artwork, clips, synopses, tags and maturity ratings around launch. On the previous platform, built for search features rather than launch deadlines, a typical 45–60 minute episode took a median of nine hours to process and one in twenty took more than a day, often too late for fast-turnaround launches. Every test also meant a production deployment.</p>
+        </section>
+
+        <section class="detail-section" id="workflow-architecture">
+          <h2>Workflow &amp; Architecture</h2>
+          <p>Measuring first showed the median run spent 3 hours 35 minutes computing out of 9 hours 10 minutes. The new platform, CPD Suite, has a FastAPI gateway, Maestro workflow orchestration and Python pipelines in Metaflow, with inference on Netflix&#39;s shared GPU platform. It caches completed flow runs keyed by flow, asset version and code version so GPU steps are skipped on hits, reuses shared building blocks such as shot detection and CLIP embeddings, coalesces bursty season requests, guarantees a terminal event for every request, and gives every pull request its own isolated copy of the platform. Preprocessing was fused into the model actor to avoid out-of-memory errors.</p>
+        </section>
+
+        <section class="detail-section" id="tools-models">
+          <h2>Tools &amp; Models Used</h2>
+          <ul class="tools-list">
+            <li>CPD Suite</li>
+            <li>FastAPI</li>
+            <li>Netflix Conductor</li>
+            <li>Maestro</li>
+            <li>Metaflow</li>
+            <li>Ray</li>
+            <li>Titus</li>
+            <li>CLIP</li>
+            <li>TransNetV2</li>
+          </ul>
+        </section>
+
+        <section class="detail-section" id="verified-results">
+          <h2>Verified Results</h2>
+          <ul class="bullet-list">
+            <li>With the same models, typical turnaround got 9× faster and the slowest runs got 19× faster.</li>
+            <li>The p95 fell from nearly 25 hours to 1 hour 18 minutes.</li>
+            <li>Compute got about 4× faster, but end to end got about 9× faster; of the roughly 8 hours saved on a typical run, about 5 hours 25 minutes was waiting time.</li>
+            <li>A follow-up rewrite of the artwork pipeline brought median turnaround to about 20 minutes and shipped in two days, versus weeks and eight repositories for a comparable change before.</li>
+            <li>Pre-building Python environments into container images cut environment start-up from a median of 23–27 seconds per step to a flat 3–4 seconds.</li>
+          </ul>
+        </section>
+
+        <section class="detail-section" id="lessons-learned">
+          <h2>Lessons Learned</h2>
+          <ul class="bullet-list">
+            <li>Separate wall clock from compute time before optimizing anything; the gap is usually where the problem is.</li>
+            <li>Do the cache lookup cheaply so a hit means expensive GPU pods are never scheduled, and put the code version in the cache key.</li>
+            <li>Fuse preprocessing into the model actor; a separate preprocess stage can become an unbounded queue of frames.</li>
+            <li>Coalesce bursty requests, guarantee a terminal event, and give every pull request its own isolated environment.</li>
+          </ul>
+        </section>
+
+        <section class="detail-section sources-section" id="primary-sources">
+          <h2>Primary Sources &amp; Citation</h2>
+          <p class="citation-note">This case study summarizes Netflix's own published account, dated <time datetime="2026-12-28">Dec 28, 2026</time>. Every figure above is taken from this primary source; nothing is estimated. Check the original for full context:</p>
+          <ul class="sources-list">
+            <li><a href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4" target="_blank" rel="noopener noreferrer">Netflix Technology Blog — From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog ↗</a> <span class="source-url">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4</span></li>
+          </ul>
+          <p class="citation-suggest"><strong>How to cite this summary:</strong> <cite>Real World AI Results. “Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One.” https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/</cite></p>
+        </section>
+
+        <div class="article-tags" aria-label="Tags">
+          <a class="tag-link" href="../../?tag=ml-platform">#ml-platform</a>
+          <a class="tag-link" href="../../?tag=media-pipelines">#media-pipelines</a>
+          <a class="tag-link" href="../../?tag=workflow-orchestration">#workflow-orchestration</a>
+          <a class="tag-link" href="../../?tag=caching">#caching</a>
+          <a class="tag-link" href="../../?tag=content-promotion">#content-promotion</a>
+        </div>
+      </div>
+
+      <section class="related-section" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related Case Studies</h2>
+        <p class="related-hubs">More in this sector: <a href="../../sectors/consumer-and-media/">Consumer &amp; Media AI case studies</a> (10 case studies) · More in this department: <a href="../../departments/marketing-and-sales/">Marketing &amp; Sales AI case studies</a> (8 case studies)</p>
+        <div class="cases-grid related-grid">
+      <article class="case-card"
+        data-company="mcdonald&#39;s"
+        data-sector="Consumer &amp; Media"
+        data-department="Security &amp; IT Operations"
+        data-impact="Internal Operations"
+        data-tags="endpoint-management,natural-language-queries,it-operations,tanium-atlas,human-verification"
+        data-date="2026-12-29"
+        data-search="mcdonald&#39;s mcdonald&#39;s uses tanium atlas to diagnose performance problems across nearly one million devices mcdonald&#39;s endpoint management team used tanium atlas to query nearly one million devices in natural language, finding within two months of adoption the memory exhaustion behind performance problems in the us market that previously took about a week to isolate. root cause of us performance degradation found with one query, versus about a week of isolation before consumer &amp; media security &amp; it operations internal operations endpoint-management natural-language-queries it-operations tanium-atlas human-verification tanium atlas tanium direct connect">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Security &amp; IT Operations</span>
+          <time class="card-date" datetime="2026-12-29">Dec 29, 2026</time>
+        </div>
+        <p class="card-company">McDonald&#39;s</p>
+        <h2 class="card-title"><a href="../mcdonalds-tanium-atlas-endpoint-performance/">McDonald&#39;s Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices</a></h2>
+        <p class="card-summary">McDonald&#39;s endpoint management team used Tanium Atlas to query nearly one million devices in natural language, finding within two months of adoption the memory exhaustion behind performance problems in the US market that previously took about a week to isolate.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Root cause of US performance degradation found with one query, versus about a week of isolation before</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="../mcdonalds-tanium-atlas-endpoint-performance/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="colopl"
+        data-sector="Consumer &amp; Media"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="internal-ai-platform,knowledge-sharing,ai-agents,gaming,human-in-the-loop"
+        data-date="2026-12-25"
+        data-search="colopl colopl runs 40 ai agents on its internal &quot;william&quot; platform, saving about 25 hours per employee per month game company colopl uses 40 ai agents through its shared internal ai platform &quot;william&quot;, which connects agents to company knowledge and to who knows what, to break down knowledge silos across the company. about 25 hours per month saved per employee on average (company-wide, ~600 employees) consumer &amp; media operations &amp; cross-team internal operations internal-ai-platform knowledge-sharing ai-agents gaming human-in-the-loop william (internal ai platform) claude code codex slack">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-25">Dec 25, 2026</time>
+        </div>
+        <p class="card-company">Colopl</p>
+        <h2 class="card-title"><a href="../colopl-william-company-wide-ai-agents/">Colopl Runs 40 AI Agents on Its Internal &quot;William&quot; Platform, Saving About 25 Hours per Employee per Month</a></h2>
+        <p class="card-summary">Game company Colopl uses 40 AI agents through its shared internal AI platform &quot;William&quot;, which connects agents to company knowledge and to who knows what, to break down knowledge silos across the company.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">About 25 hours per month saved per employee on average (company-wide, ~600 employees)</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="../colopl-william-company-wide-ai-agents/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="uber"
+        data-sector="Consumer &amp; Media"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="internal-apps,vibe-coding,permissions,self-service,platform-engineering"
+        data-date="2026-12-10"
+        data-search="uber vibe at uber: the internal platform behind 30,000 ai-built apps uber built vibe, an internal platform giving ai agents ui hosting, data storage, and identity-scoped access to internal tools—enabling employees across uber to ship 30,000 ai-built apps. 30,000 internal ai-built apps deployed with user-identity permission enforcement consumer &amp; media operations &amp; cross-team internal operations internal-apps vibe-coding permissions self-service platform-engineering uber vibe platform ai app-building agents identity-scoped service auth">
+        <div class="card-meta">
+          <span class="badge badge-sector">Consumer &amp; Media</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-10">Dec 10, 2026</time>
+        </div>
+        <p class="card-company">Uber</p>
+        <h2 class="card-title"><a href="../uber-vibe-30000-ai-built-apps/">Vibe at Uber: The Internal Platform Behind 30,000 AI-Built Apps</a></h2>
+        <p class="card-summary">Uber built Vibe, an internal platform giving AI agents UI hosting, data storage, and identity-scoped access to internal tools—enabling employees across Uber to ship 30,000 AI-built apps.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">30,000 internal AI-built apps deployed with user-identity permission enforcement</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="../uber-vibe-30000-ai-built-apps/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="shinsegae international (shinsegae v)"
+        data-sector="E-Commerce &amp; Retail"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="shopping-agent,conversational-commerce,recommendations,e-commerce,conversion-rate"
+        data-date="2026-12-29"
+        data-search="shinsegae international (shinsegae v) shinsegae v: shoppers using its in-house ai shopping agent convert at twice the rate of search users shinsegae international&#39;s online platform shinsegae v launched an in-house conversational ai shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search. purchase conversion 2× that of regular search users and 4× that of all site visitors e-commerce &amp; retail marketing &amp; sales customer, sales &amp; marketing shopping-agent conversational-commerce recommendations e-commerce conversion-rate shinsegae v ai shopping partner (in-house conversational agent)">
+        <div class="card-meta">
+          <span class="badge badge-sector">E-Commerce &amp; Retail</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-12-29">Dec 29, 2026</time>
+        </div>
+        <p class="card-company">Shinsegae International (Shinsegae V)</p>
+        <h2 class="card-title"><a href="../shinsegae-v-ai-shopping-partner/">Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users</a></h2>
+        <p class="card-summary">Shinsegae International&#39;s online platform Shinsegae V launched an in-house conversational AI shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Purchase conversion 2× that of regular search users and 4× that of all site visitors</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="../shinsegae-v-ai-shopping-partner/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="hancom udm"
+        data-sector="IT Services &amp; Agencies"
+        data-department="Marketing &amp; Sales"
+        data-impact="Customer, Sales &amp; Marketing"
+        data-tags="advertising-production,generative-ai,employee-built-tools,marketing-agency,design-automation"
+        data-date="2026-12-27"
+        data-search="hancom udm hancom udm brings employee-built ai tools to every stage of ad production, cutting draft time by up to 85% hancom udm, an integrated marketing company under the hancom group, introduced ai into every stage of advertising production, reducing the time from writing storyboards to generating ad drafts by up to 85%. time from storyboard to ad drafts reduced by up to 85% it services &amp; agencies marketing &amp; sales customer, sales &amp; marketing advertising-production generative-ai employee-built-tools marketing-agency design-automation ppoxa-sak angle studio refboard udm flow adobe photoshop (psd files)">
+        <div class="card-meta">
+          <span class="badge badge-sector">IT Services &amp; Agencies</span>
+          <span class="badge badge-dept">Marketing &amp; Sales</span>
+          <time class="card-date" datetime="2026-12-27">Dec 27, 2026</time>
+        </div>
+        <p class="card-company">Hancom UDM</p>
+        <h2 class="card-title"><a href="../hancom-udm-ai-advertising-production/">Hancom UDM Brings Employee-Built AI Tools to Every Stage of Ad Production, Cutting Draft Time by Up to 85%</a></h2>
+        <p class="card-summary">Hancom UDM, an integrated marketing company under the Hancom Group, introduced AI into every stage of advertising production, reducing the time from writing storyboards to generating ad drafts by up to 85%.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Time from storyboard to ad drafts reduced by up to 85%</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Customer, Sales &amp; Marketing</span>
+          <a class="card-cta" href="../hancom-udm-ai-advertising-production/">Read case →</a>
+        </div>
+      </article>
+      <article class="case-card"
+        data-company="sickkids (hospital for sick children)"
+        data-sector="Healthcare"
+        data-department="Operations &amp; Cross-Team"
+        data-impact="Internal Operations"
+        data-tags="healthcare,emergency-department,demand-forecasting,patient-flow,heroai"
+        data-date="2026-12-27"
+        data-search="sickkids (hospital for sick children) sickkids uses locally developed ai to anticipate er bottlenecks and cut stays by up to 120 minutes toronto&#39;s hospital for sick children uses a locally developed ai model to predict, hours ahead, when its emergency department will run out of capacity, so staff can be added before a bottleneck forms. average emergency department stay reduced by up to 120 minutes per patient healthcare operations &amp; cross-team internal operations healthcare emergency-department demand-forecasting patient-flow heroai locally developed ai capacity-prediction model heroai electronic health records">
+        <div class="card-meta">
+          <span class="badge badge-sector">Healthcare</span>
+          <span class="badge badge-dept">Operations &amp; Cross-Team</span>
+          <time class="card-date" datetime="2026-12-27">Dec 27, 2026</time>
+        </div>
+        <p class="card-company">SickKids (Hospital for Sick Children)</p>
+        <h2 class="card-title"><a href="../sickkids-ai-emergency-department-capacity/">SickKids Uses Locally Developed AI to Anticipate ER Bottlenecks and Cut Stays by Up to 120 Minutes</a></h2>
+        <p class="card-summary">Toronto&#39;s Hospital for Sick Children uses a locally developed AI model to predict, hours ahead, when its emergency department will run out of capacity, so staff can be added before a bottleneck forms.</p>
+        <div class="metric-pill">
+          <span class="metric-label">Verified impact</span>
+          <span class="metric-value">Average emergency department stay reduced by up to 120 minutes per patient</span>
+        </div>
+        <div class="card-footer">
+          <span class="badge badge-impact">Internal Operations</span>
+          <a class="card-cta" href="../sickkids-ai-emergency-department-capacity/">Read case →</a>
+        </div>
+      </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Real World AI Results</strong>
+        <p>A curated directory of real-world company case studies on improving operations with AI. Verified primary sources only—zero hype, zero invented metrics.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Case archive</a>
+        <a href="../../sectors/">Browse by sector</a>
+        <a href="../../departments/">Browse by department</a>
+        <a href="../../methodology/">Methodology</a>
+        <a href="../../feed.xml">RSS feed</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Real World AI Results — Curated by Alberto Cabas Vidani</span>
+      <span>Last updated: Dec 29, 2026</span>
+    </div>
+  </footer>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

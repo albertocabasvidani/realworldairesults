@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://realworldairesults.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/sectors/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/departments/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://realworldairesults.com/sectors/consumer-and-media/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -32,12 +32,12 @@
   </url>
   <url>
     <loc>https://realworldairesults.com/sectors/developer-tools-and-cloud/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/sectors/e-commerce-and-retail/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://realworldairesults.com/sectors/finance-and-fintech/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -56,8 +56,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://realworldairesults.com/sectors/healthcare/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://realworldairesults.com/sectors/it-services-and-agencies/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/sectors/logistics-and-transportation/</loc>
     <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/sectors/manufacturing/</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -82,12 +97,12 @@
   </url>
   <url>
     <loc>https://realworldairesults.com/departments/marketing-and-sales/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/departments/operations-and-cross-team/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -97,18 +112,68 @@
   </url>
   <url>
     <loc>https://realworldairesults.com/departments/security-and-it-operations/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/departments/software-engineering/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/methodology/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/hancom-udm-ai-advertising-production/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/sickkids-ai-emergency-department-capacity/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/colopl-william-company-wide-ai-agents/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/elsoul-labo-200-agent-team-dismantled/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/hanwha-life-employee-built-copilot-agents/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/ngk-ai-kiln-loading-optimization/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://realworldairesults.com/cases/batteries-plus-agentforce-lead-conversion/</loc>
@@ -118,6 +183,11 @@
   <url>
     <loc>https://realworldairesults.com/cases/sharkninja-intercom-fin-ai-support/</loc>
     <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/almirall-procuregenie-copilot-studio/</loc>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -132,6 +202,11 @@
   </url>
   <url>
     <loc>https://realworldairesults.com/cases/google-data-center-supply-chain-adk-mcp/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://realworldairesults.com/cases/kline-ai-crew-three-100s-generative-ai/</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
