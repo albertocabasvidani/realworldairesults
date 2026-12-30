@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 73 verified, primary-source company case studies from 70 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 74 verified, primary-source company case studies from 71 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -19,7 +19,7 @@ Key facts:
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies
 - [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 14 case studies
 - [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 4 case studies
-- [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 12 case studies
+- [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 13 case studies
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 10 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
 - [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies
@@ -37,7 +37,7 @@ Key facts:
 - [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 18 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 5 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
-- [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 29 case studies
+- [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
 
 ## Case studies (full summaries)
 
@@ -1807,6 +1807,46 @@ Key facts:
 **Primary sources:**
 
 - [Grok Stories — AMD's training team builds GPU diagnostic tooling in about a week with Grok Build](https://grok.com/stories/amd)
+
+### HubSpot: Giving Agents a Real Computer: Dev Containers and VMs at HubSpot
+
+- Page: https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/
+- Company: HubSpot
+- Sector: Enterprise Software & SaaS (https://realworldairesults.com/sectors/enterprise-software-and-saas/)
+- Department: Software Engineering (https://realworldairesults.com/departments/software-engineering/)
+- Impact area: Engineering Velocity
+- Primary source date: 2026-12-10
+- Tags: dev-containers, vms, agent-infrastructure, multi-agent, devex
+
+**Summary:** HubSpot Engineering built persistent dev-container and VM infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation.
+
+**Verified key outcome:** Sidekick Code merged more than 2,500 pull requests a week (HubSpot, November 2026)
+
+**Initial problem:** Ephemeral chat-bound code execution couldn't give agents a realistic development environment, and keeping idle containers running wasted infrastructure cost.
+
+**Workflow & architecture:** HubSpot provisioned dedicated dev containers that outlive individual conversations, allowing multiple agents to share a workspace and run real toolchains. To suspend and resume idle machines cleanly without losing state, the team evolved the runtime from plain containers to VMs.
+
+**Tools & models used:**
+
+- HubSpot Dev Containers
+- Suspendable Virtual Machines
+- Multi-Agent Workspace Runtime
+
+**Verified results:**
+
+- In a November 19, 2026 post, HubSpot reported that Sidekick Code, its cloud coding agent running on Aviator, was merging more than 2,500 pull requests a week.
+- Agents operate inside full development environments that persist across conversations and support multiple concurrent agents.
+- Migrating to suspendable VMs solved idle compute waste while preserving agent workspace state.
+
+**Lessons learned:**
+
+- Giving agents a real, persistent computer unlocks realistic build-test-debug loops that sandboxed snippets cannot match.
+- Idle machine suspension is a critical infrastructure requirement once every conversation spawns a compute environment.
+
+**Primary sources:**
+
+- [HubSpot Engineering — Giving Agents a Computer: Dev Containers at HubSpot](https://hubspot.engineering/blog/giving-agents-a-real-computer/)
+- [HubSpot Engineering — Aviator: HubSpot's Agent Harness](https://hubspot.engineering/blog/aviator-hubspots-agent-harness/)
 
 ### Nango: How Nango's Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks
 

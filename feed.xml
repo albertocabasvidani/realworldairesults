@@ -458,6 +458,16 @@
       <description>AMD&apos;s high-performance ML training team uses a Grok Build agent to read GPU logs and build unified diagnostic dashboards in about a week instead of a month. Verified key outcome: New GPU diagnostic features built in ~1 week instead of ~1 month (~4× faster; agent writes bulk in 2–3 days). Primary source: https://grok.com/stories/amd</description>
     </item>
     <item>
+      <title>HubSpot: Giving Agents a Real Computer: Dev Containers and VMs at HubSpot</title>
+      <link>https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Enterprise Software &amp; SaaS</category>
+      <category>Software Engineering</category>
+      <description>HubSpot Engineering built persistent dev-container and VM infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation. Verified key outcome: Sidekick Code merged more than 2,500 pull requests a week (HubSpot, November 2026). Primary source: https://hubspot.engineering/blog/giving-agents-a-real-computer/ , https://hubspot.engineering/blog/aviator-hubspots-agent-harness/</description>
+    </item>
+    <item>
       <title>Nango: How Nango&apos;s Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks</title>
       <link>https://realworldairesults.com/cases/nango-agentic-pipeline-25000-agent-tools/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/nango-agentic-pipeline-25000-agent-tools/</guid>

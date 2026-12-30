@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 73 verified, primary-source company case studies from 70 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 74 verified, primary-source company case studies from 71 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -19,7 +19,7 @@ Key facts:
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies from Edera, Netskope, and Snyk
 - [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 14 case studies from CodeRabbit, Cortex, Databricks, Datadog, ELSOUL LABO, GitHub, Hostinger, Mastra, Mozilla, Nango, Neon, Port, Qovery, and Replit
 - [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 4 case studies from Batteries Plus, PerfectTed, SharkNinja, and Shinsegae International (Shinsegae V)
-- [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 12 case studies from Affino, Atlassian, Fin (Intercom), ProhostAI, Salesforce, Sierra, Skai, Slack, Teamhood, Zapier, and Zuora
+- [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 13 case studies from Affino, Atlassian, Fin (Intercom), HubSpot, ProhostAI, Salesforce, Sierra, Skai, Slack, Teamhood, Zapier, and Zuora
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 10 case studies from Abundance Wealth Counselors, Hanwha Life, Hebbia, Intuit, Morgan Stanley, PayPal, Robinhood, Upvest, Wagepoint, and WEX
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies from AMD and Mazda
 - [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies from Almirall and SickKids (Hospital for Sick Children)
@@ -37,7 +37,7 @@ Key facts:
 - [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 18 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 5 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
-- [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 29 case studies
+- [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
 
 ## Case studies
 
@@ -86,6 +86,7 @@ Key facts:
 - [SaaStr: Closing Fiscal Year Books in One Day Instead of Two Months with AI Agents](https://realworldairesults.com/cases/saastr-ai-agents-fiscal-year-close/): Full fiscal year close completed in 1 day instead of ~2 months, with CFO sign-off. Sector: Consumer & Media. Department: Finance & Back Office. Primary source: https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/
 - [Mozilla: How Mozilla Found 146 Firefox Bugs in Three Weeks with GPT-6 Cyber](https://realworldairesults.com/cases/mozilla-firefox-security-gpt6-cyber/): 146 Firefox bugs found in ~3 weeks (17 high-severity); ~8× more bugs found and fixed vs 2025. Sector: Developer Tools & Cloud. Department: Security & IT Operations. Primary source: https://openai.com/business/customer-stories/mozilla-firefox-security/
 - [AMD: How AMD's Training Team Builds GPU Diagnostic Tooling 4× Faster with Grok Build](https://realworldairesults.com/cases/amd-grok-build-gpu-diagnostic-tooling/): New GPU diagnostic features built in ~1 week instead of ~1 month (~4× faster; agent writes bulk in 2–3 days). Sector: Hardware & Automotive. Department: Software Engineering. Primary source: https://grok.com/stories/amd
+- [HubSpot: Giving Agents a Real Computer: Dev Containers and VMs at HubSpot](https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/): Sidekick Code merged more than 2,500 pull requests a week (HubSpot, November 2026). Sector: Enterprise Software & SaaS. Department: Software Engineering. Primary source: https://hubspot.engineering/blog/giving-agents-a-real-computer/
 - [Nango: How Nango's Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks](https://realworldairesults.com/cases/nango-agentic-pipeline-25000-agent-tools/): 17,000+ new API agent tools shipped in 3 weeks (vs ~1 hour per tool by hand); 25,000+ total tools. Sector: Developer Tools & Cloud. Department: Software Engineering. Primary source: https://nango.dev/blog/building-agent-tools-at-scale
 - [Photoroom: A Year Running Photoroom's Backend Agentic Coding Factory (Christie)](https://realworldairesults.com/cases/photoroom-agentic-coding-factory/): 3,000+ agent-written PRs; 64% merged without submitted human review; 10× complexity-adjusted output. Sector: Consumer & Media. Department: Software Engineering. Primary source: https://www.photoroom.com/inside-photoroom/the-good-the-bad-and-the-ugly-of-our-agentic-coding-factory
 - [Teamhood: 300 Brutal Days Later: Rebuilding Teamhood v2 in 180 Days with 10+ Agent Roles](https://realworldairesults.com/cases/teamhood-300-days-agentic-product-company/): Built full enterprise Teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff). Sector: Enterprise Software & SaaS. Department: Software Engineering. Primary source: https://teamhood.com/kanban/300-brutal-days-later-product-company-in-an-ai-era/
