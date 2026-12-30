@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 74 verified, primary-source company case studies from 71 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 80 verified, primary-source company case studies from 77 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -9,37 +9,197 @@ Key facts:
 - Every case study is based on primary sources published by the companies themselves (engineering blogs, founder or team write-ups, official technical reports, verified builder threads).
 - Every metric is extracted directly from the linked primary source; nothing is estimated or invented.
 - Each case study page opens with an "At a Glance" summary and ends with a citation block linking to the primary source.
-- Language: English. Latest primary source date: 2026-12-29.
+- Language: English. Latest primary source date: 2026-12-30.
 - Full Markdown digest of all case studies: https://realworldairesults.com/llms-full.txt
 
 ## Sectors
 
 - [AI & Research AI Case Studies](https://realworldairesults.com/sectors/ai-and-research/): 4 case studies
-- [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 10 case studies
+- [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 11 case studies
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies
 - [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 14 case studies
-- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 4 case studies
+- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 6 case studies
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 13 case studies
-- [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 10 case studies
+- [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 11 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
 - [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies
 - [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 6 case studies
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study
-- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 1 case study
+- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 3 case studies
 - [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies
 
 ## Departments
 
 - [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
-- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 5 case studies
-- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 6 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 18 case studies
-- [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 5 case studies
+- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 8 case studies
+- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 7 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 19 case studies
+- [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
 
 ## Case studies (full summaries)
+
+### Dongwon Group: Dongwon Group's 200 'AI Employees' Save 350,000 Work Hours in a Year
+
+- Page: https://realworldairesults.com/cases/dongwon-group-200-ai-employees/
+- Company: Dongwon Group
+- Sector: Consumer & Media (https://realworldairesults.com/sectors/consumer-and-media/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-30
+- Tags: ai-agents, agents-in-production, food-industry, logistics, employee-built-agents
+
+**Summary:** South Korean conglomerate Dongwon Group deployed about 200 AI agents as 'AI employees' across sales, institutional catering, logistics and livestock in 2026, and says they saved 350,000 work hours this year.
+
+**Verified key outcome:** 350,000 work hours saved in 2026 with about 200 AI agents
+
+**Initial problem:** Dongwon Group wanted AI to go beyond being a tool employees give instructions to, and to bring work innovation across all of its businesses, from sales to catering, logistics and livestock.
+
+**Workflow & architecture:** In 2026 Dongwon 'hired' about 200 AI agents as AI employees, each given its own employee number and ID card like regular staff. Employees who develop AI employees receive incentives of up to 10 million won a year based on performance. AI employees were evaluated on cost and time savings versus the previous way of working and on creative, innovative results. Examples by affiliate: Dongwon Systems' 'Sindain' helps find new business clients; Dongwon Home Food's 'AI Partner' recommends catering menus based on real-time ingredient prices and analyzes nutrition; Dongwon F&B's 'Team AI' shares sales know-how and client information; Dongwon Farms' 'AI Farms' detects animal health anomalies and sends alerts; Dongwon LOEX's 'AI Center' proposes fuel-saving transport routes and applies humanoid robots in logistics centers. Cases are surfaced through the internal 'AI Innopiad' competition, started in 2024.
+
+**Tools & models used:**
+
+- About 200 internally developed AI agents ('AI employees')
+- Internal AI Innopiad competition and incentive scheme
+
+**Verified results:**
+
+- Dongwon Group says its AI employees saved a total of 350,000 work hours in 2026.
+- Hundreds of AI-employee collaboration cases were submitted to the 2026 AI Innopiad; the top 10 were judged on actual business results.
+
+**Lessons learned:**
+
+- Treating agents as staff (employee numbers, ID cards) and paying incentives to the employees who build them helped scale adoption across affiliates.
+- A recurring internal competition judged on real business results surfaces and spreads the best use cases.
+- Chairman Kim Nam-jung: the key capability is no longer just instructing AI agents but collaborating with AI employees.
+
+**Primary sources:**
+
+- [Newspim — Dongwon Group saves 350,000 hours with AI employees (Korean)](https://www.newspim.com/news/view/20261230000317)
+
+### Chongqing Qingshan Industrial: Chongqing Qingshan Industrial Builds an Open-Source LLM Work Platform for Auto-Parts R&D
+
+- Page: https://realworldairesults.com/cases/chongqing-qingshan-llm-platform-auto-parts/
+- Company: Chongqing Qingshan Industrial
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Research & R&D (https://realworldairesults.com/departments/research-and-r-and-d/)
+- Impact area: Research & R&D
+- Primary source date: 2026-12-29
+- Tags: manufacturing, automotive-parts, open-source-llm, human-in-the-loop, computer-vision
+
+**Summary:** 61-year-old auto-parts maker Chongqing Qingshan Industrial built an enterprise AI work platform on an open-source large model in 2026, cutting analysis of ~100-page customer requirement documents from about 10 hours to 1 hour and making simulation-design work 2–3x more efficient.
+
+**Verified key outcome:** Customer requirement analysis cut from about 10 hours to 1 hour; simulation design 2–3x more efficient
+
+**Initial problem:** R&D staff broke down customer requirement documents of nearly 100 pages (performance, technical standards, quality requirements) item by item, taking about 10 hours. In simulation design, engineers chose parameters from experience and iterated through repeated trials.
+
+**Workflow & architecture:** In 2026 the company built an enterprise AI work platform on an open-source large model, embedding its workflows and domain knowledge. Each business process is split into tasks assigned to people, to AI, or to human-AI collaboration, with key steps still reviewed by humans. In simulation design, the system automatically screens and optimizes parameter combinations, which engineers then validate. Separately, the electric-drive assembly line uses 100+ machines and 1,200+ sensors collecting real-time production data, with a vision inspection system checking each part for defects.
+
+**Tools & models used:**
+
+- Enterprise AI work platform on an open-source LLM
+- Visual inspection system
+- 1,200+ production-line sensors
+
+**Verified results:**
+
+- Breaking down a ~100-page customer requirement document now takes about 1 hour instead of about 10 hours.
+- Simulation-design work efficiency rose 2–3x.
+- Since the platform launched in September 2026, the company has released 40+ AI applications, used by 88% of R&D staff.
+- After the intelligent upgrade of the electric-drive assembly line (sensors and vision inspection), the defect rate fell 5% and production efficiency rose 12%.
+
+**Lessons learned:**
+
+- Deputy GM Pan Kai: the shift is from using AI as a tool to integrating AI into business processes.
+- Splitting each process into tasks for humans, AI or both, while keeping human review at key steps, is how the platform is applied safely.
+- AI in factories has to be combined with existing production data and management processes, not just installed as software or a deployed model.
+
+**Primary sources:**
+
+- [Xinhua via Sina Finance — After AI enters the factory: Chongqing Bishan manufacturing (Chinese)](https://finance.sina.com.cn/stock/t/2026-12-29/doc-inkfuvve9825820.shtml)
+
+### Daikin Industries: Daikin Chemicals Automates 4,000 Overseas Inquiries a Year with Oracle AI, Saving 75 Hours a Month
+
+- Page: https://realworldairesults.com/cases/daikin-chemicals-ai-inquiry-processing/
+- Company: Daikin Industries
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2026-12-29
+- Tags: manufacturing, chemicals, sales-operations, translation, crm-integration
+
+**Summary:** Daikin's Chemicals Division uses OCI Enterprise AI and Oracle Integration to translate, summarize and research the companies behind about 4,000 overseas inquiries a year, cutting related work by about 75 hours a month.
+
+**Verified key outcome:** About 75 hours of work saved per month on ~4,000 inquiries a year
+
+**Initial problem:** Daikin's Chemicals Division receives about 4,000 inquiries a year through its websites worldwide (technical questions, sample and quote requests, new applications). Before handing them to the responsible department, a secretariat translated and summarized each inquiry and researched the inquiring company on the web, one by one. The workload was heavy, and summaries varied with each person's experience and specialty, so sales reps received inconsistent information.
+
+**Workflow & architecture:** Daikin combined Oracle Integration and OCI Enterprise AI. Oracle Integration pulls inquiry data from the existing marketing automation system; OCI Enterprise AI translates, summarizes and researches the customer company. Results are appended to the inquiry record and synced to the existing CRM. Regional staff use the structured information to route cases and prepare responses, and sales reps review the AI output before contacting the customer. Inquiries are now handled in both Japanese and English in a common format. Oracle Japan's Customer Success Services supported design and build.
+
+**Tools & models used:**
+
+- OCI Enterprise AI
+- Oracle Integration
+- Marketing automation system
+- CRM
+
+**Verified results:**
+
+- Work on translation, summarization and company research fell by about 75 hours a month.
+- Standardizing translation, summaries and company information reduced variation between staff.
+- Freed-up time is redirected to analyzing customer needs and gathering information for applications and product development.
+
+**Lessons learned:**
+
+- Integrating AI into the existing MA and CRM flow, rather than as a standalone tool, delivers results where sales staff already work.
+- Keeping sales reps as reviewers of the AI output before customer contact preserves quality.
+- Inquiries become market signals: the saved time goes into analyzing what customers are interested in.
+
+**Primary sources:**
+
+- [Keyman's Net (ITmedia) — Daikin handles 4,000 inquiries a year with Oracle AI (Japanese)](https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/)
+
+### Gumroad: Gumroad Hands Its Accounting to AI and Cuts Outside Accounting Costs by 59%
+
+- Page: https://realworldairesults.com/cases/gumroad-ai-bookkeeping-beancount/
+- Company: Gumroad
+- Sector: E-Commerce & Retail (https://realworldairesults.com/sectors/e-commerce-and-retail/)
+- Department: Finance & Back Office (https://realworldairesults.com/departments/finance-and-back-office/)
+- Impact area: Finance & Back Office
+- Primary source date: 2026-12-29
+- Tags: accounting, bookkeeping, beancount, ai-roi, finance-automation
+
+**Summary:** Gumroad moved its bookkeeping from humans on QuickBooks Online to AI working on Beancount ledgers in GitHub, with a human only reviewing and answering questions; books now close daily and outside accounting costs fell from about $29K to $12K a month.
+
+**Verified key outcome:** Outside accounting, tax and payroll costs down 59% (about $29K to $12K a month); about $200K saved per year
+
+**Initial problem:** Gumroad's books were kept by humans in QuickBooks Online and closed monthly. Outside accounting, tax and payroll services averaged about $29K a month from January to June 2026.
+
+**Workflow & architecture:** AI now does Gumroad's bookkeeping. The books moved from QuickBooks Online to Beancount (plain-text double-entry accounting) stored on GitHub. A human only reviews the AI's work and answers its questions, and the books close daily instead of monthly.
+
+**Tools & models used:**
+
+- AI bookkeeping agent (model not disclosed)
+- Beancount
+- GitHub
+
+**Verified results:**
+
+- Average monthly cost of outside accounting, tax and payroll services fell from $29K (Jan–Jun 2026) to $12K (Sep–Nov 2026), down 59%, excluding software, bank fees and AI usage.
+- Founder Sahil Lavingia says the change saves Gumroad about $200K a year.
+- Books now close daily instead of monthly.
+
+**Lessons learned:**
+
+- Moving the ledger to a plain-text format in version control (Beancount on GitHub) makes it workable for AI and reviewable by humans.
+- Keeping a human in the loop to review and answer questions let Gumroad replace most outside bookkeeping work rather than all oversight.
+- Gumroad measured the impact on actual spend, comparing monthly averages before and after and excluding AI usage costs from the comparison.
+
+**Primary sources:**
+
+- [Sahil Lavingia (Gumroad founder) on X — AI now does Gumroad's accounting](https://x.com/shl/status/2137870465062609389)
 
 ### McDonald's: McDonald's Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices
 
@@ -80,6 +240,48 @@ Key facts:
 
 - [ZDNET Japan — ビッグマックは同じでも運営は別--マクドナルドが「Tanium Atlas」で乗り越えた100万台運用の壁 (Japanese)](https://japan.zdnet.com/article/35256948/)
 
+### Samsung Fire & Marine Insurance: Samsung Fire & Marine Cuts Claim Payouts and Medical Review from Days to Under 10 Minutes with AI
+
+- Page: https://realworldairesults.com/cases/samsung-fire-ai-claims-medical-review/
+- Company: Samsung Fire & Marine Insurance
+- Sector: Finance & Fintech (https://realworldairesults.com/sectors/finance-and-fintech/)
+- Department: Finance & Back Office (https://realworldairesults.com/departments/finance-and-back-office/)
+- Impact area: Finance & Back Office
+- Primary source date: 2026-12-29
+- Tags: insurance, claims-automation, generative-ai, medical-review, human-in-the-loop
+
+**Summary:** Samsung Fire & Marine built an AI-based claims automation system for long-term insurance and a generative-AI medical review for cancer, brain and heart disease claims, cutting payout and medical-review times from hours or days to under 10 minutes on average.
+
+**Verified key outcome:** Medical review from several days to under 10 minutes on average, with 98%+ accuracy
+
+**Initial problem:** Insurance claim payouts took from several hours to several days, and medical review of claims (diagnosis certificates, biopsy results, surgical records) took several days.
+
+**Workflow & architecture:** Samsung Fire built an AI-based long-term insurance claims automation system linking claim filing, accident intake, payment review and follow-up. It simplified 31 detailed process steps to 22 and applies AI with 35 verification rules so that claims needing no separate review are paid without human intervention, 24/7. It connects to the indemnity claims digitization platform 'Silson 24' and Samsung Financial's 'monimo' app. A generative-AI system analyzes medical documents to judge diagnosis appropriateness and whether surgery took place, applied simultaneously to cancer, brain and heart disease claims. When the outcome is unfavorable to the customer or the case is difficult, a staff member must re-review it.
+
+**Tools & models used:**
+
+- Generative AI medical review system
+- AI with 35 verification rules
+- Silson 24 claims platform
+- monimo app
+
+**Verified results:**
+
+- Average claim payout time fell from hours–days to under 10 minutes.
+- Automatic payout rate rose from 48.5% last year to 60.2% in September 2026; fully unattended payout rose from 0.7% to 5.4%.
+- Medical review time for cancer, brain and heart disease claims fell from several days to under 10 minutes on average, with 98%+ accuracy in judging diagnosis appropriateness.
+- Process steps simplified from 31 to 22.
+
+**Lessons learned:**
+
+- Mandatory human re-review of unfavorable or hard cases reduces the risk of AI errors and protects customers.
+- Combining explicit verification rules with AI lets simple claims be paid automatically while complex ones go to review.
+- Next, the company plans to use AI agents to expand automatic payment for diagnosis and surgery claims and strengthen detection of high-risk claims.
+
+**Primary sources:**
+
+- [Aju Business Daily — Samsung Fire applies AI to insurance claim payouts (Korean)](https://www.ajunews.com/view/20261229150856058)
+
 ### Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users
 
 - Page: https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/
@@ -117,6 +319,48 @@ Key facts:
 **Primary sources:**
 
 - [Yonhap News Agency — 신세계V "AI 쇼핑파트너 이용고객 구매전환율, 일반 검색의 2배" (Korean)](https://www.yna.co.kr/view/AKR20261229063200030)
+
+### GymBeam: GymBeam's Autonomous AI Agents Find €700,000 in Overpaid VAT and Open 17 New Marketplaces
+
+- Page: https://realworldairesults.com/cases/gymbeam-autonomous-agents-vat-marketplaces/
+- Company: GymBeam
+- Sector: E-Commerce & Retail (https://realworldairesults.com/sectors/e-commerce-and-retail/)
+- Department: Finance & Back Office (https://realworldairesults.com/departments/finance-and-back-office/)
+- Impact area: Finance & Back Office
+- Primary source date: 2026-12-28
+- Tags: ai-agents, agents-in-production, vat-compliance, marketplaces, e-commerce
+
+**Summary:** E-commerce company GymBeam launched its first 22 autonomous AI agents at the start of 2026; one found €700,000 in overpaid VAT across 51 countries, and another got the company onto 17 small marketplaces that now bring in €60,000 a month.
+
+**Verified key outcome:** €700,000 in overpaid VAT recovered; €60,000/month from 17 new marketplaces
+
+**Initial problem:** GymBeam sells 14,000 types of products in 51 countries, each with its own VAT rules. For years nobody noticed that some VAT rates were set too high on a few products in countries with little revenue: nobody had time to constantly check millions of invoices against changing laws. Small marketplaces were also never worth staff time.
+
+**Workflow & architecture:** At the beginning of 2026 GymBeam launched its first 22 autonomous AI agents. Agents are given a goal rather than a list of steps, so they try another way when the first attempt fails. They run on separate computers with explicitly defined data access, never on employees' laptops, and GymBeam built dedicated dashboards to monitor what they do. Technical people sit outside the IT department, close to the business.
+
+**Tools & models used:**
+
+- 22 autonomous AI agents (models not disclosed)
+- Dedicated isolated computers for agents
+- Custom monitoring dashboards
+
+**Verified results:**
+
+- An autonomous agent found that GymBeam had overpaid €700,000 in VAT due to rates set too high; the company filed corrected VAT returns.
+- In 4 months, one agent got GymBeam onto 17 small marketplaces, which now bring in €60,000 a month.
+- Creating a product in the e-shop went from 10 minutes to 35 seconds.
+
+**Lessons learned:**
+
+- Start with the work nobody does: the biggest financial potential was in tasks that were not cost-effective for people.
+- Set a goal, not a list of steps; unlike ordinary automation, an agent tries another way when the first one fails.
+- Never run agents on your own laptop: give them a separate machine and define exactly what data they can access.
+- Monitor agents closely, since an agent pursuing a goal can also do serious damage.
+- Move tech-savvy specialists out of the IT department: the best automation ideas come from people who understand both technology and the business.
+
+**Primary sources:**
+
+- [Dalibor Cicman (GymBeam CEO & founder) on X](https://x.com/DaliborCicman/status/2137579329164890407)
 
 ### Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One
 

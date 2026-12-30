@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 74 verified, primary-source company case studies from 71 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 80 verified, primary-source company case studies from 77 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -9,40 +9,46 @@ Key facts:
 - Every case study is based on primary sources published by the companies themselves (engineering blogs, founder or team write-ups, official technical reports, verified builder threads).
 - Every metric is extracted directly from the linked primary source; nothing is estimated or invented.
 - Each case study page opens with an "At a Glance" summary and ends with a citation block linking to the primary source.
-- Language: English. Latest primary source date: 2026-12-29.
+- Language: English. Latest primary source date: 2026-12-30.
 - Full Markdown digest of all case studies: https://realworldairesults.com/llms-full.txt
 
 ## Sectors
 
 - [AI & Research AI Case Studies](https://realworldairesults.com/sectors/ai-and-research/): 4 case studies from Anthropic, Anthropic (Claude Product Team), and OpenAI
-- [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 10 case studies from Careem, Colopl, McDonald's, MIXI, Netflix, Photoroom, Roblox, SaaStr, Uber, and Warner Bros. Discovery
+- [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 11 case studies from Careem, Colopl, Dongwon Group, McDonald's, MIXI, Netflix, Photoroom, Roblox, SaaStr, Uber, and Warner Bros. Discovery
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies from Edera, Netskope, and Snyk
 - [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 14 case studies from CodeRabbit, Cortex, Databricks, Datadog, ELSOUL LABO, GitHub, Hostinger, Mastra, Mozilla, Nango, Neon, Port, Qovery, and Replit
-- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 4 case studies from Batteries Plus, PerfectTed, SharkNinja, and Shinsegae International (Shinsegae V)
+- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 6 case studies from Batteries Plus, Gumroad, GymBeam, PerfectTed, SharkNinja, and Shinsegae International (Shinsegae V)
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 13 case studies from Affino, Atlassian, Fin (Intercom), HubSpot, ProhostAI, Salesforce, Sierra, Skai, Slack, Teamhood, Zapier, and Zuora
-- [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 10 case studies from Abundance Wealth Counselors, Hanwha Life, Hebbia, Intuit, Morgan Stanley, PayPal, Robinhood, Upvest, Wagepoint, and WEX
+- [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 11 case studies from Abundance Wealth Counselors, Hanwha Life, Hebbia, Intuit, Morgan Stanley, PayPal, Robinhood, Samsung Fire & Marine Insurance, Upvest, Wagepoint, and WEX
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies from AMD and Mazda
 - [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies from Almirall and SickKids (Hospital for Sick Children)
 - [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 6 case studies from Codeline, Devlane, FutureThink, Hancom UDM, ITECS, and Pyl.Tech
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study from Kawasaki Kisen Kaisha ("K" LINE)
-- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 1 case study from NGK Corporation
+- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 3 case studies from Chongqing Qingshan Industrial, Daikin Industries, and NGK Corporation
 - [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies from Google, Meta, and T-Mobile
 
 ## Departments
 
 - [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
-- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 5 case studies
-- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 6 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 18 case studies
-- [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 5 case studies
+- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 8 case studies
+- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 7 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 19 case studies
+- [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
 
 ## Case studies
 
+- [Dongwon Group: Dongwon Group's 200 'AI Employees' Save 350,000 Work Hours in a Year](https://realworldairesults.com/cases/dongwon-group-200-ai-employees/): 350,000 work hours saved in 2026 with about 200 AI agents. Sector: Consumer & Media. Department: Operations & Cross-Team. Primary source: https://www.newspim.com/news/view/20261230000317
+- [Chongqing Qingshan Industrial: Chongqing Qingshan Industrial Builds an Open-Source LLM Work Platform for Auto-Parts R&D](https://realworldairesults.com/cases/chongqing-qingshan-llm-platform-auto-parts/): Customer requirement analysis cut from about 10 hours to 1 hour; simulation design 2–3x more efficient. Sector: Manufacturing. Department: Research & R&D. Primary source: https://finance.sina.com.cn/stock/t/2026-12-29/doc-inkfuvve9825820.shtml
+- [Daikin Industries: Daikin Chemicals Automates 4,000 Overseas Inquiries a Year with Oracle AI, Saving 75 Hours a Month](https://realworldairesults.com/cases/daikin-chemicals-ai-inquiry-processing/): About 75 hours of work saved per month on ~4,000 inquiries a year. Sector: Manufacturing. Department: Marketing & Sales. Primary source: https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/
+- [Gumroad: Gumroad Hands Its Accounting to AI and Cuts Outside Accounting Costs by 59%](https://realworldairesults.com/cases/gumroad-ai-bookkeeping-beancount/): Outside accounting, tax and payroll costs down 59% (about $29K to $12K a month); about $200K saved per year. Sector: E-Commerce & Retail. Department: Finance & Back Office. Primary source: https://x.com/shl/status/2137870465062609389
 - [McDonald's: McDonald's Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices](https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/): Root cause of US performance degradation found with one query, versus about a week of isolation before. Sector: Consumer & Media. Department: Security & IT Operations. Primary source: https://japan.zdnet.com/article/35256948/
+- [Samsung Fire & Marine Insurance: Samsung Fire & Marine Cuts Claim Payouts and Medical Review from Days to Under 10 Minutes with AI](https://realworldairesults.com/cases/samsung-fire-ai-claims-medical-review/): Medical review from several days to under 10 minutes on average, with 98%+ accuracy. Sector: Finance & Fintech. Department: Finance & Back Office. Primary source: https://www.ajunews.com/view/20261229150856058
 - [Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users](https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/): Purchase conversion 2× that of regular search users and 4× that of all site visitors. Sector: E-Commerce & Retail. Department: Marketing & Sales. Primary source: https://www.yna.co.kr/view/AKR20261229063200030
+- [GymBeam: GymBeam's Autonomous AI Agents Find €700,000 in Overpaid VAT and Open 17 New Marketplaces](https://realworldairesults.com/cases/gymbeam-autonomous-agents-vat-marketplaces/): €700,000 in overpaid VAT recovered; €60,000/month from 17 new marketplaces. Sector: E-Commerce & Retail. Department: Finance & Back Office. Primary source: https://x.com/DaliborCicman/status/2137579329164890407
 - [Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One](https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/): Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes. Sector: Consumer & Media. Department: Marketing & Sales. Primary source: https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4
 - [WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents](https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/): ~14.2 million MCP requests in 90 days with no AgentCore gateway system errors; new services live in a couple of hours. Sector: Finance & Fintech. Department: Security & IT Operations. Primary source: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/
 - [Hancom UDM: Hancom UDM Brings Employee-Built AI Tools to Every Stage of Ad Production, Cutting Draft Time by Up to 85%](https://realworldairesults.com/cases/hancom-udm-ai-advertising-production/): Time from storyboard to ad drafts reduced by up to 85%. Sector: IT Services & Agencies. Department: Marketing & Sales. Primary source: https://www.mt.co.kr/en/tech/2026/12/27/2026122709210195853

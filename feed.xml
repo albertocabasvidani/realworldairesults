@@ -6,7 +6,47 @@
     <atom:link href="https://realworldairesults.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified, primary-source company case studies on how real businesses improve their processes with AI.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Dongwon Group: Dongwon Group&apos;s 200 &apos;AI Employees&apos; Save 350,000 Work Hours in a Year</title>
+      <link>https://realworldairesults.com/cases/dongwon-group-200-ai-employees/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/dongwon-group-200-ai-employees/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Consumer &amp; Media</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>South Korean conglomerate Dongwon Group deployed about 200 AI agents as &apos;AI employees&apos; across sales, institutional catering, logistics and livestock in 2026, and says they saved 350,000 work hours this year. Verified key outcome: 350,000 work hours saved in 2026 with about 200 AI agents. Primary source: https://www.newspim.com/news/view/20261230000317</description>
+    </item>
+    <item>
+      <title>Chongqing Qingshan Industrial: Chongqing Qingshan Industrial Builds an Open-Source LLM Work Platform for Auto-Parts R&amp;D</title>
+      <link>https://realworldairesults.com/cases/chongqing-qingshan-llm-platform-auto-parts/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/chongqing-qingshan-llm-platform-auto-parts/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Research &amp; R&amp;D</category>
+      <description>61-year-old auto-parts maker Chongqing Qingshan Industrial built an enterprise AI work platform on an open-source large model in 2026, cutting analysis of ~100-page customer requirement documents from about 10 hours to 1 hour and making simulation-design work 2–3x more efficient. Verified key outcome: Customer requirement analysis cut from about 10 hours to 1 hour; simulation design 2–3x more efficient. Primary source: https://finance.sina.com.cn/stock/t/2026-12-29/doc-inkfuvve9825820.shtml</description>
+    </item>
+    <item>
+      <title>Daikin Industries: Daikin Chemicals Automates 4,000 Overseas Inquiries a Year with Oracle AI, Saving 75 Hours a Month</title>
+      <link>https://realworldairesults.com/cases/daikin-chemicals-ai-inquiry-processing/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/daikin-chemicals-ai-inquiry-processing/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Daikin&apos;s Chemicals Division uses OCI Enterprise AI and Oracle Integration to translate, summarize and research the companies behind about 4,000 overseas inquiries a year, cutting related work by about 75 hours a month. Verified key outcome: About 75 hours of work saved per month on ~4,000 inquiries a year. Primary source: https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/</description>
+    </item>
+    <item>
+      <title>Gumroad: Gumroad Hands Its Accounting to AI and Cuts Outside Accounting Costs by 59%</title>
+      <link>https://realworldairesults.com/cases/gumroad-ai-bookkeeping-beancount/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/gumroad-ai-bookkeeping-beancount/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Finance &amp; Back Office</category>
+      <description>Gumroad moved its bookkeeping from humans on QuickBooks Online to AI working on Beancount ledgers in GitHub, with a human only reviewing and answering questions; books now close daily and outside accounting costs fell from about $29K to $12K a month. Verified key outcome: Outside accounting, tax and payroll costs down 59% (about $29K to $12K a month); about $200K saved per year. Primary source: https://x.com/shl/status/2137870465062609389</description>
+    </item>
     <item>
       <title>McDonald&apos;s: McDonald&apos;s Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices</title>
       <link>https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/</link>
@@ -18,6 +58,16 @@
       <description>McDonald&apos;s endpoint management team used Tanium Atlas to query nearly one million devices in natural language, finding within two months of adoption the memory exhaustion behind performance problems in the US market that previously took about a week to isolate. Verified key outcome: Root cause of US performance degradation found with one query, versus about a week of isolation before. Primary source: https://japan.zdnet.com/article/35256948/</description>
     </item>
     <item>
+      <title>Samsung Fire &amp; Marine Insurance: Samsung Fire &amp; Marine Cuts Claim Payouts and Medical Review from Days to Under 10 Minutes with AI</title>
+      <link>https://realworldairesults.com/cases/samsung-fire-ai-claims-medical-review/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/samsung-fire-ai-claims-medical-review/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Finance &amp; Fintech</category>
+      <category>Finance &amp; Back Office</category>
+      <description>Samsung Fire &amp; Marine built an AI-based claims automation system for long-term insurance and a generative-AI medical review for cancer, brain and heart disease claims, cutting payout and medical-review times from hours or days to under 10 minutes on average. Verified key outcome: Medical review from several days to under 10 minutes on average, with 98%+ accuracy. Primary source: https://www.ajunews.com/view/20261229150856058</description>
+    </item>
+    <item>
       <title>Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users</title>
       <link>https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</guid>
@@ -26,6 +76,16 @@
       <category>E-Commerce &amp; Retail</category>
       <category>Marketing &amp; Sales</category>
       <description>Shinsegae International&apos;s online platform Shinsegae V launched an in-house conversational AI shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search. Verified key outcome: Purchase conversion 2× that of regular search users and 4× that of all site visitors. Primary source: https://www.yna.co.kr/view/AKR20261229063200030</description>
+    </item>
+    <item>
+      <title>GymBeam: GymBeam&apos;s Autonomous AI Agents Find €700,000 in Overpaid VAT and Open 17 New Marketplaces</title>
+      <link>https://realworldairesults.com/cases/gymbeam-autonomous-agents-vat-marketplaces/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/gymbeam-autonomous-agents-vat-marketplaces/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Finance &amp; Back Office</category>
+      <description>E-commerce company GymBeam launched its first 22 autonomous AI agents at the start of 2026; one found €700,000 in overpaid VAT across 51 countries, and another got the company onto 17 small marketplaces that now bring in €60,000 a month. Verified key outcome: €700,000 in overpaid VAT recovered; €60,000/month from 17 new marketplaces. Primary source: https://x.com/DaliborCicman/status/2137579329164890407</description>
     </item>
     <item>
       <title>Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One</title>
