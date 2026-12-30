@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 87 verified, primary-source company case studies from 83 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 84 verified, primary-source company case studies from 81 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -17,13 +17,13 @@ Key facts:
 - [AI & Research AI Case Studies](https://realworldairesults.com/sectors/ai-and-research/): 5 case studies
 - [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 10 case studies
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 4 case studies
-- [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 18 case studies
+- [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 17 case studies
 - [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 5 case studies
-- [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 15 case studies
+- [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 14 case studies
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 12 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
 - [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies
-- [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 8 case studies
+- [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 7 case studies
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study
 - [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 1 case study
 - [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies
@@ -33,8 +33,8 @@ Key facts:
 - [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 2 case studies
 - [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 5 case studies
-- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 8 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 21 case studies
+- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 7 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 19 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 5 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 10 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 35 case studies
@@ -861,48 +861,6 @@ Key facts:
 **Primary sources:**
 
 - [Anthropic Research — How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research)
-
-### GitHub: Five Copilot Skills GitHub Employees Use Every Day Across Teams
-
-- Page: https://realworldairesults.com/cases/github-copilot-skills-internal/
-- Company: GitHub
-- Sector: Developer Tools & Cloud (https://realworldairesults.com/sectors/developer-tools-and-cloud/)
-- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
-- Impact area: Internal Operations
-- Primary source date: 2026-12-21
-- Tags: agent-skills, github-copilot, legal, documentation, social-media
-
-**Summary:** Five GitHub teams—Docs, Legal, Social Media, Open Source Programs, and Engineering Management—packaged recurring workflows into versioned SKILL.md folders reviewed via pull requests.
-
-**Verified key outcome:** 5 cross-team workflows standardized as PR-reviewed SKILL.md folders across Docs, Legal, Social & Eng
-
-**Initial problem:** Recurring operational tasks—identifying docs pages affected by a shared snippet, checking AI contract summaries against source clauses, keeping video captions clear of social UI controls, checking for replies before following up, and comparing service SLOs against guidelines—required repetitive manual setup.
-
-**Workflow & architecture:** Teams encoded each task into `.github/skills/<name>/SKILL.md` files reviewed in pull requests: Docs classifies changed paths and reusable snippets; Legal's Eyeball plugin puts highlighted screenshots of source contract clauses next to AI analysis in Word; Social Media's `embed-captions` burns Mona Sans SRT captions in safe zones for Reels/TikTok; Cat Herder checks emails, chat, and GitHub Issues before drafting follow-ups; `slo-review` diffs service uptime targets against internal guidelines.
-
-**Tools & models used:**
-
-- GitHub Copilot App
-- GitHub Copilot CLI
-- SKILL.md
-- Eyeball Plugin (Legal)
-- GitHub Pull Requests
-
-**Verified results:**
-
-- Repeatable workflows are shared across teammates and improved collaboratively via pull requests instead of ad-hoc prompts.
-- Legal reviewers verify AI contract summaries side-by-side against highlighted screenshots of the exact source clause.
-- Social video captions stay consistently aligned to speech and scene cuts without overlapping platform controls.
-
-**Lessons learned:**
-
-- Hand off the setup and keep the human judgment.
-- Start small enough to verify by hand, then have a teammate run the skill cold and use their first question to refine SKILL.md.
-- Skill instructions never grant or restrict permissions—enforce access strictly through tool permission settings.
-
-**Primary sources:**
-
-- [The GitHub Blog — These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)
 
 ### Hebbia: Hebbia Reaches Sourced M&A Answers in 40% Fewer Agent Steps with GPT-6.3
 
@@ -2292,44 +2250,6 @@ Key facts:
 
 - [OpenAI — How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
 
-### Metaview: How Metaview Went from Sub-20% to 90% Company-Wide AI Adoption in Under a Year
-
-- Page: https://realworldairesults.com/cases/metaview-90-percent-company-wide-ai-adoption/
-- Company: Metaview
-- Sector: Enterprise Software & SaaS (https://realworldairesults.com/sectors/enterprise-software-and-saas/)
-- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
-- Impact area: Internal Operations
-- Primary source date: 2026-12-09
-- Tags: ai-adoption, claude-code, mcp, slack-agent, data-democratization
-
-**Summary:** Metaview replaced a single-owner master spreadsheet with a queryable internal database, MCP connectors, Claude Code, and a Slack agent—driving company-wide AI adoption from under 20% to 90%.
-
-**Verified key outcome:** Company-wide AI adoption grew from <20% to 90% in under a year across all departments
-
-**Initial problem:** Critical internal company tracking lived in one master spreadsheet that only one person understood, keeping non-technical teams dependent on manual reporting and limiting AI adoption below 20%.
-
-**Workflow & architecture:** Metaview migrated internal tracking into a queryable database connected via MCP to Claude Code and an internal Slack agent, letting any department run live queries (including tracking AI adoption by department itself).
-
-**Tools & models used:**
-
-- Claude Code
-- MCP Connector
-- Internal Slack Agent
-- Queryable Company Database
-
-**Verified results:**
-
-- Scaled internal AI adoption from under 20% to 90% company-wide in less than a year.
-- Replaced single-owner spreadsheet bottlenecks with self-serve conversational data queries across departments.
-
-**Lessons learned:**
-
-- Moving company data out of brittle spreadsheets into an MCP-accessible database is often the single highest-leverage unlock for company-wide AI adoption.
-
-**Primary sources:**
-
-- [Lenny's Newsletter — How Metaview hit 90% AI adoption company-wide](https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company)
-
 ### Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context
 
 - Page: https://realworldairesults.com/cases/slack-speck-internal-coding-agent/
@@ -3286,42 +3206,6 @@ Key facts:
 **Primary sources:**
 
 - [PayU Blog — Questions Before Code: What We Learned Building an AI Delivery Pipeline at PayU](https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/)
-
-### Omnius: Restructuring a Marketing Agency Into an AI-Native Organization at Omnius
-
-- Page: https://realworldairesults.com/cases/omnius-ai-native-marketing-company/
-- Company: Omnius
-- Sector: IT Services & Agencies (https://realworldairesults.com/sectors/it-services-and-agencies/)
-- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
-- Impact area: Customer, Sales & Marketing
-- Primary source date: 2026-11-30
-- Tags: ai-native-org, marketing-agency, distribution, operating-model, seo
-
-**Summary:** B2B SaaS marketing agency Omnius published its internal H2 2026 transformation blueprint detailing how it rebuilt client delivery, research, and operations around AI-native workflows.
-
-**Verified key outcome:** Full H2 2026 operating-model transformation of a B2B SaaS marketing agency to AI-native workflows
-
-**Initial problem:** As AI dramatically expanded the supply of software and content faster than buyer attention, traditional labor-heavy agency workflows risked losing both speed and strategic differentiation.
-
-**Workflow & architecture:** Starting from a May 2026 internal transformation memo, Omnius systematically redesigned its agency operating model—embedding AI tooling, automated research pipelines, and AI fluency standards across client marketing and SEO delivery.
-
-**Tools & models used:**
-
-- Internal AI Marketing Workflows
-- AI Fluency Operating Standards
-
-**Verified results:**
-
-- Transitioned agency delivery from manual execution toward AI-native marketing and distribution operations across H2 2026.
-- Published its complete internal transformation memo and applied examples as a reusable playbook.
-
-**Lessons learned:**
-
-- When software creation becomes abundant, distribution and AI-native execution speed become the decisive competitive moats for agencies.
-
-**Primary sources:**
-
-- [Omnius — Building an AI-native marketing company](https://www.omnius.so/thoughts/building-an-ai-native-marketing-company)
 
 ### Zapier: Personal Software Factories for Every Engineer with Sidekick
 

@@ -208,16 +208,6 @@
       <description>Anthropic measured how its researchers used AI agents across 542 R&amp;D workstreams throughout 2026, shifting human roles from direct execution to agent supervision. Verified key outcome: 100× median researcher spend on AI agents in 2026; ~75% of analysis and coding at AL4+. Primary source: https://www.anthropic.com/research/ai-changing-ai-research</description>
     </item>
     <item>
-      <title>GitHub: Five Copilot Skills GitHub Employees Use Every Day Across Teams</title>
-      <link>https://realworldairesults.com/cases/github-copilot-skills-internal/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/github-copilot-skills-internal/</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Developer Tools &amp; Cloud</category>
-      <category>Operations &amp; Cross-Team</category>
-      <description>Five GitHub teams—Docs, Legal, Social Media, Open Source Programs, and Engineering Management—packaged recurring workflows into versioned SKILL.md folders reviewed via pull requests. Verified key outcome: 5 cross-team workflows standardized as PR-reviewed SKILL.md folders across Docs, Legal, Social &amp; Eng. Primary source: https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</description>
-    </item>
-    <item>
       <title>Hebbia: Hebbia Reaches Sourced M&amp;A Answers in 40% Fewer Agent Steps with GPT-6.3</title>
       <link>https://realworldairesults.com/cases/hebbia-gpt63-astra-ma-research/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/hebbia-gpt63-astra-ma-research/</guid>
@@ -588,16 +578,6 @@
       <description>Mazda&apos;s aerodynamics and crash safety teams collaborated with OpenAI Forward Deployed Engineers to evaluate Astra on vehicle drag prediction using high-fidelity CFD simulation data. Verified key outcome: Vehicle drag prediction error dropped from 5.7% (zero-shot) to 0.95% on DrivAerML CFD benchmark. Primary source: https://openai.com/index/mazda-openai-automotive-design-astra</description>
     </item>
     <item>
-      <title>Metaview: How Metaview Went from Sub-20% to 90% Company-Wide AI Adoption in Under a Year</title>
-      <link>https://realworldairesults.com/cases/metaview-90-percent-company-wide-ai-adoption/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/metaview-90-percent-company-wide-ai-adoption/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Enterprise Software &amp; SaaS</category>
-      <category>Operations &amp; Cross-Team</category>
-      <description>Metaview replaced a single-owner master spreadsheet with a queryable internal database, MCP connectors, Claude Code, and a Slack agent—driving company-wide AI adoption from under 20% to 90%. Verified key outcome: Company-wide AI adoption grew from &lt;20% to 90% in under a year across all departments. Primary source: https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company</description>
-    </item>
-    <item>
       <title>Slack: Speck: Moving the Coding Agent Into Slack Instead of Relaying Context</title>
       <link>https://realworldairesults.com/cases/slack-speck-internal-coding-agent/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/slack-speck-internal-coding-agent/</guid>
@@ -846,16 +826,6 @@
       <category>Finance &amp; Fintech</category>
       <category>Software Engineering</category>
       <description>PayU built Astro, an internal control plane atop Cursor&apos;s headless agent CLI that automates the full delivery lifecycle from Jira ticket and design doc to GitLab merge request with role-gated approvals. Verified key outcome: End-to-end Jira-to-GitLab delivery pipeline with plan gate, role-gated actions &amp; immutable audit trail. Primary source: https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/</description>
-    </item>
-    <item>
-      <title>Omnius: Restructuring a Marketing Agency Into an AI-Native Organization at Omnius</title>
-      <link>https://realworldairesults.com/cases/omnius-ai-native-marketing-company/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/omnius-ai-native-marketing-company/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>IT Services &amp; Agencies</category>
-      <category>Marketing &amp; Sales</category>
-      <description>B2B SaaS marketing agency Omnius published its internal H2 2026 transformation blueprint detailing how it rebuilt client delivery, research, and operations around AI-native workflows. Verified key outcome: Full H2 2026 operating-model transformation of a B2B SaaS marketing agency to AI-native workflows. Primary source: https://www.omnius.so/thoughts/building-an-ai-native-marketing-company</description>
     </item>
     <item>
       <title>Zapier: Personal Software Factories for Every Engineer with Sidekick</title>
