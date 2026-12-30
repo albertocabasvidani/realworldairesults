@@ -4,7 +4,7 @@
     <title>Real World AI Results</title>
     <link>https://realworldairesults.com/</link>
     <atom:link href="https://realworldairesults.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Verified, primary-source company case studies on how real businesses improve their processes with AI.</description>
+    <description>Verified, primary-source case studies on how companies and public organizations improve their processes with AI.</description>
     <language>en</language>
     <lastBuildDate>Wed, 30 Dec 2026 09:00:00 GMT</lastBuildDate>
     <item>
@@ -68,6 +68,16 @@
       <description>Samsung Fire &amp; Marine built an AI-based claims automation system for long-term insurance and a generative-AI medical review for cancer, brain and heart disease claims, cutting payout and medical-review times from hours or days to under 10 minutes on average. Verified key outcome: Medical review from several days to under 10 minutes on average, with 98%+ accuracy. Primary source: https://www.ajunews.com/view/20261229150856058</description>
     </item>
     <item>
+      <title>Seogu Library (Incheon Metropolitan Office of Education): Seogu Library in Incheon Cuts Book-List Preparation Time by 66.7% with Staff-Built Generative AI Tools</title>
+      <link>https://realworldairesults.com/cases/seogu-library-incheon-generative-ai-book-lists/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/seogu-library-incheon-generative-ai-book-lists/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Seogu Library, a public library run by the Incheon Metropolitan Office of Education, set up a staff task force that built three generative-AI programs for book acquisition, exhibition book curation and user guidance, cutting book-list preparation time by 66.7%. Verified key outcome: Book-list preparation time reduced by 66.7%; book-acquisition process simplified by about 66.7%. Primary source: https://www.lawissue.co.kr/view.php?ud=202612291436299386d94aa4ada6_12</description>
+    </item>
+    <item>
       <title>Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users</title>
       <link>https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</guid>
@@ -116,6 +126,26 @@
       <category>IT Services &amp; Agencies</category>
       <category>Marketing &amp; Sales</category>
       <description>Hancom UDM, an integrated marketing company under the Hancom Group, introduced AI into every stage of advertising production, reducing the time from writing storyboards to generating ad drafts by up to 85%. Verified key outcome: Time from storyboard to ad drafts reduced by up to 85%. Primary source: https://www.mt.co.kr/en/tech/2026/12/27/2026122709210195853</description>
+    </item>
+    <item>
+      <title>Hong Kong Companies Registry: Hong Kong Companies Registry Raises Accuracy of Capturing Hard-Copy Form Data from 70% to 97% with AI</title>
+      <link>https://realworldairesults.com/cases/hong-kong-companies-registry-ai-hard-copy-forms/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hong-kong-companies-registry-ai-hard-copy-forms/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>The Hong Kong Companies Registry adopted AI to capture the data in hard-copy forms submitted by companies and turn it into data on the Company Register, improving the accuracy rate from 70% to 97%. Verified key outcome: Accuracy of capturing hard-copy form data into the Company Register rose from 70% to 97%. Primary source: https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html</description>
+    </item>
+    <item>
+      <title>Hong Kong Transport Department: Hong Kong Transport Department Cuts Licence Renewal Notices from 10 Working Days to One with AI</title>
+      <link>https://realworldairesults.com/cases/hong-kong-transport-department-ai-licence-renewal/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hong-kong-transport-department-ai-licence-renewal/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>The Hong Kong Transport Department&apos;s Easy Licence Application Approval project uses large language model-based AI to process online vehicle licence renewal applications, reducing the time to issue renewal notices from a maximum of 10 working days to one working day. Verified key outcome: Renewal notices issued in one working day instead of up to 10 working days. Primary source: https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html , https://www.news.gov.hk/eng/2026/08/20260820/20260820_113129_235.html</description>
     </item>
     <item>
       <title>SickKids (Hospital for Sick Children): SickKids Uses Locally Developed AI to Anticipate ER Bottlenecks and Cut Stays by Up to 120 Minutes</title>

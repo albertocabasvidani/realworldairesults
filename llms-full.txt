@@ -1,12 +1,12 @@
 # Real World AI Results
 
-> A curated directory of 80 verified, primary-source company case studies from 77 companies, explaining in detail how real businesses improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 83 verified, primary-source case studies from 80 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
 Key facts:
 
-- Every case study is based on primary sources published by the companies themselves (engineering blogs, founder or team write-ups, official technical reports, verified builder threads).
+- Every case study is based on primary sources published by the organizations themselves (company engineering blogs, official public-body reports and press releases, founder or team write-ups, official technical reports, verified builder threads).
 - Every metric is extracted directly from the linked primary source; nothing is estimated or invented.
 - Each case study page opens with an "At a Glance" summary and ends with a citation block linking to the primary source.
 - Language: English. Latest primary source date: 2026-12-30.
@@ -26,6 +26,7 @@ Key facts:
 - [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 6 case studies
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study
 - [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 3 case studies
+- [Public Sector & Government AI Case Studies](https://realworldairesults.com/sectors/public-sector-and-government/): 3 case studies
 - [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies
 
 ## Departments
@@ -34,7 +35,7 @@ Key facts:
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
 - [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 8 case studies
 - [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 7 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 19 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 22 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
@@ -282,6 +283,49 @@ Key facts:
 
 - [Aju Business Daily — Samsung Fire applies AI to insurance claim payouts (Korean)](https://www.ajunews.com/view/20261229150856058)
 
+### Seogu Library (Incheon Metropolitan Office of Education): Seogu Library in Incheon Cuts Book-List Preparation Time by 66.7% with Staff-Built Generative AI Tools
+
+- Page: https://realworldairesults.com/cases/seogu-library-incheon-generative-ai-book-lists/
+- Company: Seogu Library (Incheon Metropolitan Office of Education)
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-29
+- Tags: public-library, public-sector, generative-ai, book-acquisition, book-curation, chatbot
+
+**Summary:** Seogu Library, a public library run by the Incheon Metropolitan Office of Education, set up a staff task force that built three generative-AI programs for book acquisition, exhibition book curation and user guidance, cutting book-list preparation time by 66.7%.
+
+**Verified key outcome:** Book-list preparation time reduced by 66.7%; book-acquisition process simplified by about 66.7%
+
+**Initial problem:** Library staff carried a heavy burden of repetitive administrative and materials-management work, and the library wanted to reduce that workload while improving convenience for users.
+
+**Workflow & architecture:** The library formed a dedicated task force for AI-based work improvement and built three programs based on generative AI, starting from improvement tasks that staff identified themselves and from the results of a user survey. The 'Suseo Narae' web app supports book purchasing by automating the search for information on books to buy and the check for duplicates against existing holdings. The 'Book Curation Workshop' supports selecting books that fit an exhibition theme, organizing the list and producing promotional materials. For users, the library introduced 'Nuri Bot', a conversational chatbot that answers questions about the library at any time, designed for 24-hour guidance and reflecting opinions collected in the user survey. Staff took part directly in development, which the library says also improved their digital skills.
+
+**Tools & models used:**
+
+- ChatGPT
+- NotebookLM
+- Claude
+- 'Suseo Narae' acquisitions web app
+- 'Book Curation Workshop'
+- 'Nuri Bot' chatbot
+
+**Verified results:**
+
+- Time to prepare book lists with the 'Book Curation Workshop' fell by 66.7% compared with before.
+- The 'Suseo Narae' acquisitions web app simplified the overall book-purchasing process by about 66.7%.
+- Users can check library information through the 'Nuri Bot' chatbot 24 hours a day.
+
+**Lessons learned:**
+
+- Starting from improvement tasks found by the staff themselves and from user surveys kept the tools tied to real repetitive work.
+- Having staff take part in building the programs doubled as digital-skills training.
+- The library plans to keep looking for AI uses that reduce repetitive staff work and improve user services.
+
+**Primary sources:**
+
+- [Lawissue — Seogu Library of the Incheon Metropolitan Office of Education improves work with generative AI, cutting book-list preparation time by 66.7% (Korean)](https://www.lawissue.co.kr/view.php?ud=202612291436299386d94aa4ada6_12)
+
 ### Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users
 
 - Page: https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/
@@ -500,6 +544,77 @@ Key facts:
 **Primary sources:**
 
 - [MoneyToday — Hancom UDM adopts AI across advertising production, cuts design draft time by up to 85%](https://www.mt.co.kr/en/tech/2026/12/27/2026122709210195853)
+
+### Hong Kong Companies Registry: Hong Kong Companies Registry Raises Accuracy of Capturing Hard-Copy Form Data from 70% to 97% with AI
+
+- Page: https://realworldairesults.com/cases/hong-kong-companies-registry-ai-hard-copy-forms/
+- Company: Hong Kong Companies Registry
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-27
+- Tags: government, public-sector, data-capture, document-processing, hong-kong
+
+**Summary:** The Hong Kong Companies Registry adopted AI to capture the data in hard-copy forms submitted by companies and turn it into data on the Company Register, improving the accuracy rate from 70% to 97%.
+
+**Verified key outcome:** Accuracy of capturing hard-copy form data into the Company Register rose from 70% to 97%
+
+**Initial problem:** Transferring the content of hard-copy forms submitted by companies into the Company Register had an accuracy rate of 70%.
+
+**Workflow & architecture:** The project is part of the first batch of 30 AI efficacy enhancement projects, involving 13 departments, facilitated by the Hong Kong Government's AI Efficacy Enhancement Team led by the Deputy Chief Secretary since October 2025, and was among those rolled out in the second half of 2026. The Companies Registry uses AI to capture the data contained in hard-copy forms submitted by companies and convert it into the data stored on the Company Register.
+
+**Tools & models used:**
+
+- AI data capture for hard-copy forms
+
+**Verified results:**
+
+- Accuracy rate of capturing data from hard-copy company forms into the Company Register improved from 70% to 97%.
+
+**Lessons learned:**
+
+- Applying AI to data entry from paper filings can raise accuracy well above the previous level, reducing the errors that need correction on the register.
+
+**Primary sources:**
+
+- [Hong Kong Government news.gov.hk — 30 AI enhancements facilitated](https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html)
+
+### Hong Kong Transport Department: Hong Kong Transport Department Cuts Licence Renewal Notices from 10 Working Days to One with AI
+
+- Page: https://realworldairesults.com/cases/hong-kong-transport-department-ai-licence-renewal/
+- Company: Hong Kong Transport Department
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-27
+- Tags: government, public-sector, licensing, large-language-models, document-verification, hong-kong
+
+**Summary:** The Hong Kong Transport Department's Easy Licence Application Approval project uses large language model-based AI to process online vehicle licence renewal applications, reducing the time to issue renewal notices from a maximum of 10 working days to one working day.
+
+**Verified key outcome:** Renewal notices issued in one working day instead of up to 10 working days
+
+**Initial problem:** After a vehicle owner submitted an online vehicle licence renewal application, issuing the renewal notice took up to 10 working days.
+
+**Workflow & architecture:** The project is one of the first batch of 30 AI efficacy enhancement projects, involving 13 departments, facilitated by the Hong Kong Government's AI Efficacy Enhancement Team led by the Deputy Chief Secretary since October 2025. The Easy Licence Application Approval system uses large language model technology to automatically recognise, cross-check and verify the application documents submitted for online vehicle licence renewals, and was rolled out in the second half of 2026. The department had earlier said the system aimed to push automatic approvals past 90% of online renewals.
+
+**Tools & models used:**
+
+- Large language model-based AI
+- Easy Licence Application Approval system
+
+**Verified results:**
+
+- Time required to issue renewal notices for online vehicle licence renewals reduced from a maximum of 10 working days to one working day.
+
+**Lessons learned:**
+
+- Automating document recognition and cross-checking with a large language model targets the manual verification step that made renewal notices take up to 10 working days.
+- A central government team coordinating AI projects across departments helped move licensing automation into rollout.
+
+**Primary sources:**
+
+- [Hong Kong Government news.gov.hk — 30 AI enhancements facilitated](https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html)
+- [Hong Kong Government news.gov.hk — AI systems to boost smart mobility (August 2026)](https://www.news.gov.hk/eng/2026/08/20260820/20260820_113129_235.html)
 
 ### SickKids (Hospital for Sick Children): SickKids Uses Locally Developed AI to Anticipate ER Bottlenecks and Cut Stays by Up to 120 Minutes
 
