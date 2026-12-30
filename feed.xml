@@ -318,16 +318,6 @@
       <description>Atlassian&apos;s internal IT Service Desk scaled Rovo&apos;s Request Resolver agent from 0% to 30% of Level 1 tickets resolved autonomously in four months. Verified key outcome: 0% to 30% of IT Service Desk L1 tickets resolved autonomously in 4 months. Primary source: https://www.atlassian.com/blog/how-we-build/how-atlassians-it-service-desk-uses-ai-to-autonomously-resolve-tickets</description>
     </item>
     <item>
-      <title>Brex: Accelerating Fintech Security Reviews with Daybreak at Brex</title>
-      <link>https://realworldairesults.com/cases/brex-daybreak-security-reviews/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/brex-daybreak-security-reviews/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Finance &amp; Fintech</category>
-      <category>Security &amp; IT Operations</category>
-      <description>Brex&apos;s Trust team tested OpenAI Daybreak to review software changes at developer shipping speed, cutting false alarms so senior security engineers focus on complex investigations. Verified key outcome: Fewer false alarms in fintech security reviews, freeing senior engineers for deep investigations. Primary source: https://openai.com/business/customer-stories/brex-daybreak-security-reviews/</description>
-    </item>
-    <item>
       <title>Skai: Skai&apos;s Autonomous Engineering Agent Platform: 75% PRs Merged Without Regression</title>
       <link>https://realworldairesults.com/cases/skai-akai-autonomous-engineering-agents/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/skai-akai-autonomous-engineering-agents/</guid>
@@ -348,16 +338,6 @@
       <description>Using its Forge software factory, Snyk shipped 140+ platform releases and 63+ GA features in 2026—including shipping a post-quantum cryptography detection rule across 21 languages overnight. Verified key outcome: 140+ releases &amp; 63+ GA features in 2026; post-quantum rule live across 21 languages overnight. Primary source: https://snyk.io/blog/building-snyk-software-factory-ai-agents/</description>
     </item>
     <item>
-      <title>Emporia Research: Merged Is Not Done: Why Emporia Retired Line-by-Line Code Review at 2.5× PR Volume</title>
-      <link>https://realworldairesults.com/cases/emporia-research-retiring-line-by-line-review/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/emporia-research-retiring-line-by-line-review/</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Enterprise Software &amp; SaaS</category>
-      <category>Software Engineering</category>
-      <description>When monthly merged PRs jumped 2.5× (from 116 to 295) and first-approval wait times quadrupled from 6 to 24 hours, Emporia retired manual line-by-line review for most changes in favor of rigorous outcome verification. Verified key outcome: PRs/month grew 116 → 295 (2.5×) &amp; 1,000+ line PRs nearly tripled, driving shift from diff reading to outcome verification. Primary source: https://www.emporiaresearch.com/blog/merged-is-not-done</description>
-    </item>
-    <item>
       <title>FutureThink: How FutureThink Saved 33+ Hours/Week Across Calendar, CRM, Content &amp; Reporting</title>
       <link>https://realworldairesults.com/cases/futurethink-own-agentic-ai-case-study/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/futurethink-own-agentic-ai-case-study/</guid>
@@ -366,16 +346,6 @@
       <category>IT Services &amp; Agencies</category>
       <category>Operations &amp; Cross-Team</category>
       <description>Innovation consultancy FutureThink turned itself into its own agentic AI case study—eliminating manual calendar management and saving 33+ hours weekly across Salesforce pipeline ops, scripts, and reporting. Verified key outcome: 8+ hrs/wk calendar, 10+ hrs/wk Salesforce ops, 10+ hrs/wk reporting &amp; 5+ hrs/script saved. Primary source: https://futurethink.com/we-became-our-own-case-study-in-agentic-ai/</description>
-    </item>
-    <item>
-      <title>Meesho: How Meesho Clears Low-Risk Pull Requests with Codex and GPT-6.1 Sol</title>
-      <link>https://realworldairesults.com/cases/meesho-codex-low-risk-pr-review/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/meesho-codex-low-risk-pr-review/</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>E-Commerce &amp; Retail</category>
-      <category>Software Engineering</category>
-      <description>Indian e-commerce marketplace Meesho built a code review system using GPT-6.1 Sol and the Codex SDK that verifies proven bugs, clears low-risk PRs faster, and escalates cross-service risks to humans. Verified key outcome: Automated risk-tiered PR review clearing low-risk changes while routing cross-service risks to humans. Primary source: https://openai.com/business/customer-stories/meesho-code-review-codex</description>
     </item>
     <item>
       <title>Port: How Port Uses Its Own Platform to Let AI Agents Fix 25% of Bugs</title>
@@ -388,14 +358,14 @@
       <description>Internal developer portal company Port pointed its own catalog, preview environments, and 4-check scorecard at its bug queue—allowing AI agents to safely fix 25% of Port&apos;s bugs. Verified key outcome: AI agents safely fix 25% of Port&apos;s bugs using preview environments &amp; a 4-check scorecard. Primary source: https://www.port.io/blog/ai-agents-fix-bugs</description>
     </item>
     <item>
-      <title>Qovery: How Qovery Built a Plan-First AI Software Factory from Issue to Merge Request</title>
+      <title>Qovery: Qovery&apos;s AI Software Factory Gets 675 Merge Requests Merged in 25 Days</title>
       <link>https://realworldairesults.com/cases/qovery-ai-software-factory/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/qovery-ai-software-factory/</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
       <dc:creator>Alberto Cabas Vidani</dc:creator>
       <category>Developer Tools &amp; Cloud</category>
       <category>Software Engineering</category>
-      <description>Qovery built a structured AI software factory where engineers agree on the implementation plan before agents write code, every change is reviewed, and decision records preserve architectural rationale. Verified key outcome: Standardized issue-to-MR software factory with upfront plan agreement &amp; persistent decision records. Primary source: https://www.qovery.com/blog/how-we-built-an-ai-software-factory</description>
+      <description>Qovery built a structured AI software factory where engineers agree on the implementation plan before agents write code, every change is reviewed, and decision records preserve architectural rationale. In 25 days in December 2026, the factory got 675 merge requests merged, with $19,706 spent on models. Verified key outcome: 675 merge requests merged in 25 days; $19,706 model spend (about $29 per merged MR). Primary source: https://www.qovery.com/blog/how-we-built-an-ai-software-factory , https://www.qovery.com/blog/ai-software-factory-cost-and-results</description>
     </item>
     <item>
       <title>CodeRabbit: From Design to Production Pull Requests: How a Designer Ships with Codex</title>
@@ -488,16 +458,6 @@
       <description>AMD&apos;s high-performance ML training team uses a Grok Build agent to read GPU logs and build unified diagnostic dashboards in about a week instead of a month. Verified key outcome: New GPU diagnostic features built in ~1 week instead of ~1 month (~4× faster; agent writes bulk in 2–3 days). Primary source: https://grok.com/stories/amd</description>
     </item>
     <item>
-      <title>HubSpot: Giving Agents a Real Computer: Dev Containers and VMs at HubSpot</title>
-      <link>https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/hubspot-dev-containers-for-agents/</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Enterprise Software &amp; SaaS</category>
-      <category>Software Engineering</category>
-      <description>HubSpot Engineering built persistent dev-container and VM infrastructure so coding agents outlive single chats, run real builds and tests safely, and collaborate as multiple agents in one conversation. Verified key outcome: Persistent VM/container sandboxes supporting multi-agent conversations with suspend/resume. Primary source: https://hubspot.engineering/blog/giving-agents-a-real-computer/</description>
-    </item>
-    <item>
       <title>Nango: How Nango&apos;s Agentic Pipeline Shipped 17,000+ New API Agent Tools in Three Weeks</title>
       <link>https://realworldairesults.com/cases/nango-agentic-pipeline-25000-agent-tools/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/nango-agentic-pipeline-25000-agent-tools/</guid>
@@ -528,24 +488,14 @@
       <description>SaaS company Teamhood documented its candid 300-day transformation from a 15-person team to 5 humans running 10+ specialized agent roles and strict quality gates to build Teamhood v2 in 180 days. Verified key outcome: Built full enterprise Teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff). Primary source: https://teamhood.com/kanban/300-brutal-days-later-product-company-in-an-ai-era/</description>
     </item>
     <item>
-      <title>Tempo: Pyramid: Tempo&apos;s Multiplayer Agent Platform Running 15M+ Tool Calls in 60 Days</title>
-      <link>https://realworldairesults.com/cases/tempo-pyramid-internal-agent-platform/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/tempo-pyramid-internal-agent-platform/</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Developer Tools &amp; Cloud</category>
-      <category>Operations &amp; Cross-Team</category>
-      <description>Tempo built Pyramid, a multiplayer web/Mac/iPhone internal agent platform across all company systems that executed 470,000+ turns and 15M+ tool calls in its first 60 days with 99.9%+ autonomy. Verified key outcome: 470,000+ turns &amp; 15M+ tool calls in 60 days; &gt;99.9% executed autonomously (&lt;8,500 approval prompts). Primary source: https://tempo.com/blog/how-we-built-pyramid/</description>
-    </item>
-    <item>
-      <title>Uber: Vibe at Uber: The Internal Platform Behind 30,000 AI-Built Apps</title>
+      <title>Uber: Vibe at Uber: Internal AI-Built Apps Save Thousands of Weeks of Work</title>
       <link>https://realworldairesults.com/cases/uber-vibe-30000-ai-built-apps/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/uber-vibe-30000-ai-built-apps/</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
       <dc:creator>Alberto Cabas Vidani</dc:creator>
       <category>Consumer &amp; Media</category>
       <category>Operations &amp; Cross-Team</category>
-      <description>Uber built Vibe, an internal platform giving AI agents UI hosting, data storage, and identity-scoped access to internal tools—enabling employees across Uber to ship 30,000 AI-built apps. Verified key outcome: 30,000 internal AI-built apps deployed with user-identity permission enforcement. Primary source: https://www.uber.com/us/en/blog/ai-vibe-coding/</description>
+      <description>Uber built Vibe, an internal platform giving AI agents UI hosting, data storage, and identity-scoped access to internal tools—enabling employees across Uber to ship 30,000 AI-built apps. Based on surveys of app owners, Vibe apps saved thousands of weeks of engineering and coordination time across the company. Verified key outcome: Thousands of weeks of engineering and coordination time saved, based on app owner surveys. Primary source: https://www.uber.com/us/en/blog/ai-vibe-coding/</description>
     </item>
     <item>
       <title>Wagepoint: Inside Wagepoint&apos;s Agentic Software Factory: 80–90% of Decisions Before Code</title>
@@ -556,16 +506,6 @@
       <category>Finance &amp; Fintech</category>
       <category>Software Engineering</category>
       <description>At payroll fintech Wagepoint, engineers stopped writing code manually and instead make 80–90% of architectural decisions upfront while orchestrating 15+ sub-agents to refactor, test, and review code. Verified key outcome: 15 sub-agents + reviewer model refactored &amp; tested endpoints for $27 in compute; zero manual coding. Primary source: https://www.wagepoint.com/resources/blog/rethinking-how-software-is-built-inside-wagepoints-agentic-software-factory/</description>
-    </item>
-    <item>
-      <title>Dropbox: Nova: Connecting AI Token Spend to Measurable Engineering ROI</title>
-      <link>https://realworldairesults.com/cases/dropbox-nova-ai-token-roi/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/dropbox-nova-ai-token-roi/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Developer Tools &amp; Cloud</category>
-      <category>Data &amp; Analytics</category>
-      <description>Dropbox built Nova to track multi-step coding agent token consumption across large codebases and tie AI spend directly to measurable engineering outcomes. Verified key outcome: Internal FinOps platform linking coding-agent token spend directly to engineering ROI. Primary source: https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</description>
     </item>
     <item>
       <title>Mazda: Rethinking Automotive Aerodynamics and Crash Safety Design with Astra</title>
@@ -618,16 +558,6 @@
       <description>Digital agency Codeline replaced a coordination layer that once managed 30–40 freelancers with AI agents running core engineering, sales, and operations workflows across a lean 12-person team. Verified key outcome: 12-person agency running core engineering, sales &amp; ops on agents (down from 30–40 freelancer ops). Primary source: https://www.codeline.co/work/how-a-12-person-agency-runs-on-coding-agents</description>
     </item>
     <item>
-      <title>Perplexity: How Perplexity Builds and Secures Its AI Search Stack with Codex &amp; Daybreak</title>
-      <link>https://realworldairesults.com/cases/perplexity-codex-daybreak-engineering/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/perplexity-codex-daybreak-engineering/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>AI &amp; Research</category>
-      <category>Software Engineering</category>
-      <description>Perplexity&apos;s Enterprise and Infrastructure engineering team uses Codex to accelerate agentic product development and Daybreak to secure its production stack. Verified key outcome: Unified Codex build + Daybreak security workflow powering Perplexity&apos;s enterprise work agent. Primary source: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/</description>
-    </item>
-    <item>
       <title>Affino: Twenty-Nine Times the Work: From 228 to 6,619 Weekly Tasks at Affino</title>
       <link>https://realworldairesults.com/cases/affino-29x-weekly-tasks-with-agents/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/affino-29x-weekly-tasks-with-agents/</guid>
@@ -658,14 +588,14 @@
       <description>PayPal used a coordinated multi-agent workflow to modernize the 2016 front end of Chargehound (spanning 3 UI frameworks and 18 merchant routes)—reaching staging in 1 week and production in 3 months. Verified key outcome: 18-month estimate cut to 1 week to staging (34k LoC) &amp; 3 months to production (90k+ LoC, 580 files). Primary source: https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/</description>
     </item>
     <item>
-      <title>ProhostAI: How ProhostAI Runs on 11 Humans and 13 AI Employees in the Same Chat &amp; Board</title>
+      <title>ProhostAI: ProhostAI: With 11 People and 13 AI Employees, About Two Thirds of PRs Are Opened by Agents</title>
       <link>https://realworldairesults.com/cases/prohostai-11-humans-13-ai-employees/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/prohostai-11-humans-13-ai-employees/</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
       <dc:creator>Alberto Cabas Vidani</dc:creator>
       <category>Enterprise Software &amp; SaaS</category>
       <category>Operations &amp; Cross-Team</category>
-      <description>Startup ProhostAI operates with 11 humans and 13 role-specific AI employees sharing the same team chat and task board—including &apos;Parker&apos;, a PR babysitter checking open PRs every 30 minutes. Verified key outcome: 11 humans + 13 clearly scoped AI employees (e.g., PR babysitter checking open PRs every 30 min). Primary source: https://prohost.ai/blog/how-we-run-our-company-on-ai-employees</description>
+      <description>Startup ProhostAI operates with 11 humans and 13 role-specific AI employees sharing the same team chat and task board—including &apos;Parker&apos;, a PR babysitter checking open PRs every 30 minutes. In the 30 days to November 17, about 6,400 pull requests were merged into its main codebase, and about two thirds of them were opened by AI agents. Verified key outcome: About 6,400 PRs merged in 30 days; about two thirds opened by AI agents. Primary source: https://prohost.ai/blog/how-we-run-our-company-on-ai-employees</description>
     </item>
     <item>
       <title>Salesforce: Building an AI-First Back Office: 60+ Processes Across 10+ Functions</title>
@@ -688,26 +618,6 @@
       <description>Managed service provider ITECS built three scoped internal agents for accounting, service desk logging, and IT documentation—accessible directly in Microsoft Teams, Codex, and Claude Code—saving ~45 hours per week. Verified key outcome: Manual ops cut from ~54 hours to ~9 hours/week (~45 hours/week returned) across 3 scoped agents. Primary source: https://itecs.ai/insights/how-itecs-runs-on-ai-agents</description>
     </item>
     <item>
-      <title>Cybervize: Running Cybervize on Agents and Sovereign AI with Independent Review Gates</title>
-      <link>https://realworldairesults.com/cases/cybervize-agents-and-sovereign-ai/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/cybervize-agents-and-sovereign-ai/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Cybersecurity</category>
-      <category>Security &amp; IT Operations</category>
-      <description>German cybersecurity firm Cybervize runs its product engineering and internal IT on sovereign AI agents where every change logs step-by-step evidence, passes an independent review gate, and requires human approval before leaving the company. Verified key outcome: End-to-end agentic product &amp; IT operations with mandatory step evidence &amp; external approval gate. Primary source: https://www.cybervize.de/en/blog/running-cybervize-with-agents</description>
-    </item>
-    <item>
-      <title>GoDaddy: Closing the Loop on Agent Skills Using Telemetry and Git at GoDaddy</title>
-      <link>https://realworldairesults.com/cases/godaddy-closing-the-loop-agent-skills/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/godaddy-closing-the-loop-agent-skills/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Developer Tools &amp; Cloud</category>
-      <category>Software Engineering</category>
-      <description>GoDaddy closed the feedback loop on shared internal agent skills by capturing passive usage telemetry from normal runs and keeping Git as the single source of truth for skill improvements. Verified key outcome: Closed-loop skill recognition, adoption &amp; evidence-based improvement using passive run telemetry. Primary source: https://www.godaddy.com/resources/news/closing-the-loop-on-agent-skills</description>
-    </item>
-    <item>
       <title>Mastra: Five Internal Marketing Agents That Doubled Team Capacity</title>
       <link>https://realworldairesults.com/cases/mastra-marketing-agents-sitrep/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/mastra-marketing-agents-sitrep/</guid>
@@ -726,16 +636,6 @@
       <category>Cybersecurity</category>
       <category>Software Engineering</category>
       <description>Small systems engineering team Edera built nightly QA and PR review agents that install fresh builds on clean VMs, run 178 adversarial scenarios across Xen and KVM, and file tickets only on verified reproductions. Verified key outcome: 178 nightly adversarial QA scenarios on fresh Xen/KVM VMs; zero flaky single-failure tickets. Primary source: https://edera.dev/stories/the-ai-agents-helping-us-review-test-and-improve-edera</description>
-    </item>
-    <item>
-      <title>Ekipa: Running Ekipa as an Agentic Organisation, One Human-Reviewed Agent at a Time</title>
-      <link>https://realworldairesults.com/cases/ekipa-agentic-organisation-five-waves/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/ekipa-agentic-organisation-five-waves/</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>IT Services &amp; Agencies</category>
-      <category>Marketing &amp; Sales</category>
-      <description>Consulting firm Ekipa is transitioning its own operations to agents in five waves—starting with a CRM agent that reads emails and meetings and queues every proposed update for human review. Verified key outcome: 5-wave internal agent rollout starting with human-approved CRM updates from emails &amp; meetings. Primary source: https://ekipa.co/insights/blogs/running-ekipa-as-an-agentic-organisation/</description>
     </item>
     <item>
       <title>Fin (Intercom): From AI Code Review to Autonomous PR Approval: 78% of Core PRs at Fin</title>
@@ -758,14 +658,14 @@
       <description>Intuit and OpenAI built NightFalcon, combining Intuit&apos;s internal business context with OpenAI Daybreak cyber capabilities to automate vulnerability investigations and guide remediation. Verified key outcome: 87% of NightFalcon security findings were confirmed vulnerabilities that were fixed. Primary source: https://openai.com/business/customer-stories/intuit/</description>
     </item>
     <item>
-      <title>Netskope: AI Chief of Staff in Netskope&apos;s Customer Zero Team: Six Months in Production</title>
+      <title>Netskope: Netskope&apos;s AI Chief of Staff Cuts the Morning Operational Review from 30–45 Minutes to a Few Minutes</title>
       <link>https://realworldairesults.com/cases/netskope-ai-chief-of-staff/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/netskope-ai-chief-of-staff/</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
       <dc:creator>Alberto Cabas Vidani</dc:creator>
       <category>Cybersecurity</category>
       <category>Security &amp; IT Operations</category>
-      <description>Netskope&apos;s Customer Zero Principal Engineer built in 6 weeks and ran for 6 months in production an AI Chief of Staff with persistent memory, explicit skill routing, and 9 live MCP connectors. Verified key outcome: 66 skills, 60 Slack channels, 9 live MCP connectors &amp; 5 Jira boards running 6 months in production. Primary source: https://community.netskope.com/inside-netskope-22/ai-chief-of-staff-at-netskope-six-months-in-part-1-the-problem-and-the-architecture-9140 , https://community.netskope.com/inside-netskope-22/ai-chief-of-staff-at-netskope-six-months-in-part-3-lessons-adoption-and-the-template-9142</description>
+      <description>Netskope&apos;s Customer Zero Principal Engineer built in 6 weeks and ran for 6 months in production an AI Chief of Staff with persistent memory, explicit skill routing, and 9 live MCP connectors. Its author&apos;s morning operational review went from 30–45 minutes to a few minutes of reading. Verified key outcome: Morning operational review reduced from 30–45 minutes to a few minutes of reading. Primary source: https://community.netskope.com/inside-netskope-22/ai-chief-of-staff-at-netskope-six-months-in-part-1-the-problem-and-the-architecture-9140 , https://community.netskope.com/inside-netskope-22/ai-chief-of-staff-at-netskope-six-months-in-part-3-lessons-adoption-and-the-template-9142 , https://community.netskope.com/inside-netskope-22/ai-chief-of-staff-at-netskope-six-months-in-part-2-running-it-every-day-9141</description>
     </item>
     <item>
       <title>Salesforce: How Writing Less Code Accelerated Agentforce Voice Engineering by 10×</title>
@@ -778,14 +678,14 @@
       <description>Salesforce&apos;s Agentforce Voice team overcame production deployment bottlenecks—where fewer than 10 customers were live in June 2026—by redesigning testing and AI-assisted development to eliminate troubleshooting drag. Verified key outcome: 10× engineering acceleration by eliminating voice-agent production testing bottlenecks. Primary source: https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/</description>
     </item>
     <item>
-      <title>Sierra: Pinecone: One General Cloud Agent as Sierra&apos;s Company Operating System</title>
+      <title>Sierra: Sierra&apos;s Pinecone: 70% of Pull Requests Opened Through One Company-Wide AI Agent</title>
       <link>https://realworldairesults.com/cases/sierra-pinecone-company-os/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/sierra-pinecone-company-os/</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
       <dc:creator>Alberto Cabas Vidani</dc:creator>
       <category>Enterprise Software &amp; SaaS</category>
       <category>Operations &amp; Cross-Team</category>
-      <description>Sierra merged separate coding, data, and support agents into one company-wide cloud agent (Pinecone) accessible across Slack, mobile, Docs, PRs, and meetings—plus user-built internal web apps called Campsites. Verified key outcome: 95%+ weekly employee adoption; 520 people across 23 departments shipped internal apps in 1 month. Primary source: https://sierra.ai/blog/evolving-pinecone-the-ai-agent-sierra-runs-on</description>
+      <description>Sierra merged separate coding, data, and support agents into one company-wide cloud agent (Pinecone) accessible across Slack, mobile, Docs, PRs, and meetings—plus user-built internal web apps called Campsites. In July 2026, Sierra reported that 70% of its PRs had been opened through Pinecone in the previous month. Verified key outcome: 70% of PRs opened through Pinecone in the month reported by Sierra in July 2026. Primary source: https://sierra.ai/blog/evolving-pinecone-the-ai-agent-sierra-runs-on , https://sierra.ai/blog/pinecone-harnessing-the-wisdom-of-the-workforce</description>
     </item>
     <item>
       <title>Hostinger: Running Parallel Coding Agents at Hostinger: Lessons from 198 Pull Requests</title>
@@ -798,14 +698,14 @@
       <description>Hostinger shared an engineering postmortem from running 5–10 parallel Claude Code agents—shipping 198 PRs while debugging unexpected OOM kills and broken package installs. Verified key outcome: 198 pull requests shipped via 5–10 parallel Claude Code agents; diagnosed local OOM bottlenecks. Primary source: https://www.hostinger.com/blog/ai-coding-agents-parallel/</description>
     </item>
     <item>
-      <title>Neon: Building a Software Factory on Neon with Ephemeral Database Branches</title>
+      <title>Neon: Neon&apos;s Software Factory Agents Merge 187 PRs in a Month on Database Storage</title>
       <link>https://realworldairesults.com/cases/neon-database-branching-software-factory/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/neon-database-branching-software-factory/</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
       <dc:creator>Alberto Cabas Vidani</dc:creator>
       <category>Developer Tools &amp; Cloud</category>
       <category>Software Engineering</category>
-      <description>Neon built internal software factories that turn GitHub issues and Sentry errors into PRs, giving each agent sandbox its own auto-expiring Neon database branch. Verified key outcome: Automated GitHub/Sentry-to-PR factory with isolated 7-day auto-expiring Postgres branches per task. Primary source: https://neon.com/blog/building-a-software-factory-on-neon</description>
+      <description>Neon built internal software factories that turn GitHub issues and Sentry errors into PRs, giving each agent sandbox its own auto-expiring Neon database branch. In a later one-month experiment on database storage, agents merged 187 PRs and 4 projects reached code-complete. Verified key outcome: 187 PRs merged and 4 projects code-complete in one month. Primary source: https://neon.com/blog/building-a-software-factory-on-neon , https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month</description>
     </item>
     <item>
       <title>Cortex: From AI Skeptics to Nearly 4× Monthly PRs with Fewer Incidents at Cortex</title>
@@ -816,16 +716,6 @@
       <category>Developer Tools &amp; Cloud</category>
       <category>Software Engineering</category>
       <description>Cortex&apos;s senior engineering leadership went from skeptical of early coding agents to scaling nearly 4× monthly pull requests while pairing AI code review with stronger test infrastructure to reduce incidents. Verified key outcome: Nearly 4× monthly PR volume paired with AI code review, stronger tests &amp; fewer incidents. Primary source: https://builders.cortex.io/blog/building-with-ai-at-cortex/</description>
-    </item>
-    <item>
-      <title>PayU: Astro: An Internal AI Control Plane Eliminating SDLC Handoffs</title>
-      <link>https://realworldairesults.com/cases/payu-astro-ai-delivery-pipeline/</link>
-      <guid isPermaLink="true">https://realworldairesults.com/cases/payu-astro-ai-delivery-pipeline/</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
-      <dc:creator>Alberto Cabas Vidani</dc:creator>
-      <category>Finance &amp; Fintech</category>
-      <category>Software Engineering</category>
-      <description>PayU built Astro, an internal control plane atop Cursor&apos;s headless agent CLI that automates the full delivery lifecycle from Jira ticket and design doc to GitLab merge request with role-gated approvals. Verified key outcome: End-to-end Jira-to-GitLab delivery pipeline with plan gate, role-gated actions &amp; immutable audit trail. Primary source: https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/</description>
     </item>
     <item>
       <title>Zapier: Personal Software Factories for Every Engineer with Sidekick</title>
