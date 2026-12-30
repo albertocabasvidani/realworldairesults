@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 85 verified, primary-source case studies from 82 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 87 verified, primary-source case studies from 84 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -17,13 +17,13 @@ Key facts:
 - [AI & Research AI Case Studies](https://realworldairesults.com/sectors/ai-and-research/): 4 case studies
 - [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 11 case studies
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies
-- [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 14 case studies
+- [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 15 case studies
 - [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 6 case studies
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 13 case studies
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 11 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
 - [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 4 case studies
-- [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 6 case studies
+- [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 7 case studies
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study
 - [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 3 case studies
 - [Public Sector & Government AI Case Studies](https://realworldairesults.com/sectors/public-sector-and-government/): 3 case studies
@@ -34,8 +34,8 @@ Key facts:
 - [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
 - [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 8 case studies
-- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 7 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 24 case studies
+- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 8 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 25 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
@@ -2407,6 +2407,52 @@ Key facts:
 
 - [Teamhood — 300 brutal days later: product company in an AI era](https://teamhood.com/kanban/300-brutal-days-later-product-company-in-an-ai-era/)
 
+### Tempo: Pyramid: Over 99.9% of Tool Calls Execute Autonomously on Tempo's Internal Agent Platform
+
+- Page: https://realworldairesults.com/cases/tempo-pyramid-internal-agent-platform/
+- Company: Tempo
+- Sector: Developer Tools & Cloud (https://realworldairesults.com/sectors/developer-tools-and-cloud/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-10
+- Tags: multiplayer-agents, pyramid, autonomous-tool-calls, long-horizon, internal-platform
+
+**Summary:** Tempo built Pyramid, a multiplayer web/Mac/iPhone internal agent platform across all company systems that executed 470,000+ turns and 15M+ tool calls in its first 60 days with 99.9%+ autonomy.
+
+**Verified key outcome:** Over 99.9% of tool calls executed autonomously without waiting on a human; longest unattended run over 5 hours
+
+**Initial problem:** Fragmented personal dotfiles, ad-hoc bots, and single-player chat sessions prevented teams from collaborating with agents in shared operational threads.
+
+**Workflow & architecture:** Tempo shipped Pyramid as a multiplayer app for web, Mac and iPhone, connected to all company systems and infrastructure. Threads run on a remote harness, persist across turns and are shared across the organization by default; threads started in Slack are mirrored between Pyramid and Slack. Non-confidential context from Slack, Linear, GitHub and Pyramid threads is indexed in Postgres with row-level security. The backend and harness hold credentials and manage integrations, mostly through MCP, while agents run commands in isolated sandboxes. Teams share skills and automations, such as weekly updates to executive decks, design intake drafts and post-call follow-ups.
+
+**Tools & models used:**
+
+- Pyramid (Tempo internal multiplayer agent platform)
+- MCP
+- PostgreSQL
+- Slack
+- Linear
+- GitHub
+- Kata microVM containers
+- AWS
+
+**Verified results:**
+
+- Over 99.9% of tool calls executed autonomously without waiting on a human: more than 15 million tool calls with fewer than 8,500 approval prompts in the first 60 days.
+- The longest unattended run lasted over 5 hours; Pyramid ran over 470,000 turns in its first 60 days.
+- Teams across the company use it for completed work: BizOps refreshes slide decks weekly, Design ships brand tooling and event microsites to production, and agents build, test and ship Pyramid's own iOS app to TestFlight.
+
+**Lessons learned:**
+
+- Building an agent harness is more an organizational challenge than a technical one: teams, including legal and security, must agree on agent access and governance.
+- Keeping separated trust boundaries, with credentials only in the backend, lets agents use additional compute on other providers safely.
+- A bespoke memory system with wikis did not work; Tempo replaced it with SQL queries over a permission-protected event log.
+- Pushing the shift too fast leaves people unable to adapt, so Tempo still supports how people work today.
+
+**Primary sources:**
+
+- [Tempo Blog — How we built Pyramid, Tempo's internal agent platform](https://tempo.com/blog/how-we-built-pyramid/)
+
 ### Uber: Vibe at Uber: Internal AI-Built Apps Save Thousands of Weeks of Work
 
 - Page: https://realworldairesults.com/cases/uber-vibe-30000-ai-built-apps/
@@ -3297,6 +3343,46 @@ Key facts:
 **Primary sources:**
 
 - [Cortex Builders Blog — Building with AI at Cortex](https://builders.cortex.io/blog/building-with-ai-at-cortex/)
+
+### Omnius: Omnius Builds a Shared AI Agency System and Its Agent Harness in Under a Week
+
+- Page: https://realworldairesults.com/cases/omnius-ai-native-marketing-company/
+- Company: Omnius
+- Sector: IT Services & Agencies (https://realworldairesults.com/sectors/it-services-and-agencies/)
+- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2026-11-30
+- Tags: ai-native-org, marketing-agency, distribution, operating-model, seo
+
+**Summary:** B2B SaaS marketing agency Omnius moved its team's work into Atomic, a shared system of data, skills, agents and workflows, and built the agent harness that runs and reviews agent work in less than one week.
+
+**Verified key outcome:** Agent harness that runs and reviews agent work built in less than one week; Omnius notes most people would say a working internal tool can't be built in 4 weeks
+
+**Initial problem:** AI is expanding the supply of software and content faster than buyer attention. If each marketer builds separate AI workflows, everyone's output depends on their own prompts and partial context, and the organization itself does not become smarter. Off-the-shelf AI search tools that Omnius tested in late 2023 and early 2024 were insufficient.
+
+**Workflow & architecture:** Omnius built Atomic, also called Atomic AGI, first for its own team. Atomic stores data from Google, LLM engines, websites and client work in one place with its context, and the company's skills, agents and workflows run on it with built-in rules and quality checks. An agent harness runs and reviews agent work across Omnius workflows, alongside documented workflows and website components. Observations from each client project become benchmarks, better inputs for agents or reusable workflows for the next project. The team does its work inside the system and reports where it falls short, so the system is improved iteratively. Omnius also tracks GitHub-like commits and contributions to outputs and internal systems.
+
+**Tools & models used:**
+
+- Atomic (Atomic AGI)
+- Internal agent harness
+- LLMs
+- Documented workflows and website components
+
+**Verified results:**
+
+- Omnius built its agent harness, the layer that runs and reviews agent work across its workflows, in less than one week. The author writes that most people would say a working internal tool can't be built in 4 weeks.
+- The marketing team has a shared system where skills, agents and workflows run on the same data and context, with built-in rules and quality checks.
+
+**Lessons learned:**
+
+- The speed of building the harness rested on years of process documentation and data collected beforehand.
+- Omnius uses LLMs where probabilistic generation adds value; stable calculations, traceable decisions and judgment calls stay with deterministic tools and people.
+- Individual AI setups can fragment an organization; a shared system needs standardized data, shared context, different access levels and a clear owner for each capability.
+
+**Primary sources:**
+
+- [Omnius — Building an AI-native marketing company](https://www.omnius.so/thoughts/building-an-ai-native-marketing-company)
 
 ### Zapier: Personal Software Factories for Every Engineer with Sidekick
 

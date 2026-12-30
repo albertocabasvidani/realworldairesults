@@ -608,6 +608,16 @@
       <description>SaaS company Teamhood documented its candid 300-day transformation from a 15-person team to 5 humans running 10+ specialized agent roles and strict quality gates to build Teamhood v2 in 180 days. Verified key outcome: Built full enterprise Teamhood v2 in 180 days with 5 humans + 10+ specialized agent roles (from 15 staff). Primary source: https://teamhood.com/kanban/300-brutal-days-later-product-company-in-an-ai-era/</description>
     </item>
     <item>
+      <title>Tempo: Pyramid: Over 99.9% of Tool Calls Execute Autonomously on Tempo&apos;s Internal Agent Platform</title>
+      <link>https://realworldairesults.com/cases/tempo-pyramid-internal-agent-platform/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/tempo-pyramid-internal-agent-platform/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Developer Tools &amp; Cloud</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Tempo built Pyramid, a multiplayer web/Mac/iPhone internal agent platform across all company systems that executed 470,000+ turns and 15M+ tool calls in its first 60 days with 99.9%+ autonomy. Verified key outcome: Over 99.9% of tool calls executed autonomously without waiting on a human; longest unattended run over 5 hours. Primary source: https://tempo.com/blog/how-we-built-pyramid/</description>
+    </item>
+    <item>
       <title>Uber: Vibe at Uber: Internal AI-Built Apps Save Thousands of Weeks of Work</title>
       <link>https://realworldairesults.com/cases/uber-vibe-30000-ai-built-apps/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/uber-vibe-30000-ai-built-apps/</guid>
@@ -836,6 +846,16 @@
       <category>Developer Tools &amp; Cloud</category>
       <category>Software Engineering</category>
       <description>Cortex&apos;s senior engineering leadership went from skeptical of early coding agents to scaling nearly 4× monthly pull requests while pairing AI code review with stronger test infrastructure to reduce incidents. Verified key outcome: Nearly 4× monthly PR volume paired with AI code review, stronger tests &amp; fewer incidents. Primary source: https://builders.cortex.io/blog/building-with-ai-at-cortex/</description>
+    </item>
+    <item>
+      <title>Omnius: Omnius Builds a Shared AI Agency System and Its Agent Harness in Under a Week</title>
+      <link>https://realworldairesults.com/cases/omnius-ai-native-marketing-company/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/omnius-ai-native-marketing-company/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>IT Services &amp; Agencies</category>
+      <category>Marketing &amp; Sales</category>
+      <description>B2B SaaS marketing agency Omnius moved its team&apos;s work into Atomic, a shared system of data, skills, agents and workflows, and built the agent harness that runs and reviews agent work in less than one week. Verified key outcome: Agent harness that runs and reviews agent work built in less than one week; Omnius notes most people would say a working internal tool can&apos;t be built in 4 weeks. Primary source: https://www.omnius.so/thoughts/building-an-ai-native-marketing-company</description>
     </item>
     <item>
       <title>Zapier: Personal Software Factories for Every Engineer with Sidekick</title>
