@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 83 verified, primary-source case studies from 80 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 85 verified, primary-source case studies from 82 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -22,7 +22,7 @@ Key facts:
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 13 case studies
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 11 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
-- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 2 case studies
+- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 4 case studies
 - [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 6 case studies
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 1 case study
 - [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 3 case studies
@@ -35,7 +35,7 @@ Key facts:
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
 - [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 8 case studies
 - [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 7 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 22 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 24 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
@@ -459,6 +459,88 @@ Key facts:
 **Primary sources:**
 
 - [Netflix Technology Blog — From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog](https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4)
+
+### Sichuan Provincial People's Hospital: Sichuan Provincial People's Hospital: AI Blood-Collection Robots, Reports in About 10 Minutes
+
+- Page: https://realworldairesults.com/cases/sichuan-provincial-peoples-hospital-ai-blood-collection-robots/
+- Company: Sichuan Provincial People's Hospital
+- Sector: Healthcare (https://realworldairesults.com/sectors/healthcare/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-28
+- Tags: healthcare, public-hospital, blood-collection, medical-robots, computer-vision, ultrasound, laboratory-testing
+
+**Summary:** Sichuan Provincial People's Hospital, a public hospital in southwest China, uses intelligent blood-collection robots that combine infrared binocular recognition with ultrasound imaging to find veins and locate the puncture site automatically, and that integrate blood collection with laboratory testing, so test reports can be ready in as little as about 10 minutes.
+
+**Verified key outcome:** Test reports ready in as little as about 10 minutes with the blood-collection robots
+
+**Initial problem:** Drawing blood depends on nurses finding and puncturing a vein, and patients then wait for laboratory results. The hospital looked to smart devices to make blood collection faster, more accurate and safer, and to reduce nurses' workload.
+
+**Workflow & architecture:** The patient places an arm in the robot. According to the staff member interviewed by CGTN, the intelligent blood-collection robot combines infrared binocular recognition with ultrasound detection and imaging, which lets it image a broad area of the vessels and accurately locate the target puncture site. The robot identifies the blood vessels and locates the puncture point automatically, and the system integrates blood collection with laboratory testing, so the sample moves on to testing without a separate manual handoff. CGTN reports that the robots are already used in routine clinical care.
+
+**Tools & models used:**
+
+- Intelligent blood-collection robot
+- Infrared binocular recognition
+- Ultrasound detection and imaging
+- Integrated laboratory testing
+
+**Verified results:**
+
+- With the help of the smart robots, testing reports can be ready in as little as about 10 minutes.
+- The robots automatically identify blood vessels and locate the puncture site.
+- Pan Chun, director of the hospital's Intensive Care Medicine Center, said the process is quick and convenient, needs only a small blood sample, is less painful for patients and reduces nurses' workload.
+
+**Lessons learned:**
+
+- Combining vessel imaging (infrared and ultrasound) with automatic puncture-site location takes the most skill-dependent step of blood collection off the nurse.
+- Integrating collection and laboratory testing in one workflow is what makes a report in about 10 minutes possible.
+- A smaller blood sample matters for patient comfort, especially in intensive care.
+
+**Primary sources:**
+
+- [CGTN — Robots in hospitals: AI-powered blood collection (video, 28 Dec 2026)](https://news.cgtn.com/news/2026-12-28/Robots-in-hospitals-AI-powered-blood-collection-1TfjVj2Zcek/p.html)
+- [Bastille Post (CGTN report) — Hospitals in Sichuan improve diagnostic accuracy, treatment efficiency with help of AI](https://www.bastillepost.com/global/article/6489837-hospitals-in-sichuan-improve-diagnostic-accuracy-treatment-efficiency-with-help-of-ai)
+
+### West China Hospital of Sichuan University: West China Hospital Uses AI and Laser Guidance for Precise Punctures in About Four Minutes
+
+- Page: https://realworldairesults.com/cases/west-china-hospital-ai-laser-guided-puncture/
+- Company: West China Hospital of Sichuan University
+- Sector: Healthcare (https://realworldairesults.com/sectors/healthcare/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-28
+- Tags: healthcare, public-hospital, puncture, needle-guidance, laser-guidance, ct-imaging
+
+**Summary:** West China Hospital of Sichuan University uses a needle-guidance system that combines visual laser guidance with artificial intelligence to help doctors follow a pre-planned needle path, letting physicians perform precise punctures in about four minutes.
+
+**Verified key outcome:** Precise punctures performed in about four minutes with laser guidance and AI
+
+**Initial problem:** Needle puncture procedures are common in hospitals, and precise positioning is critical. Doctors previously relied mainly on their own experience to plan and follow the needle path while avoiding critical anatomical structures.
+
+**Workflow & architecture:** The hospital adopted a needle-guidance system that uses a visual laser to help doctors carry out the procedure along a pre-planned needle path. The system's screen shows the planned needle-path angle and depth. According to the doctor interviewed by CGTN, laser guidance helps determine the optimal puncture angle, while artificial intelligence helps avoid critical anatomical structures. Doctors are thus supported by intelligent positioning instead of relying solely on experience. Liu Dan, director of the Department of Respiratory and Critical Care Medicine, said the equipment currently serves mainly as a guidance and positioning aid and may later be combined with robotic arms to improve needle-holding stability.
+
+**Tools & models used:**
+
+- Laser needle-guidance and positioning system
+- Artificial intelligence for avoiding critical anatomical structures
+- CT imaging
+
+**Verified results:**
+
+- Laser-guided technology helps physicians perform precise punctures in about four minutes.
+- The system shows the planned needle-path angle and depth, and AI helps the physician avoid critical anatomical structures.
+- The hospital describes the human-machine collaboration as improving the efficiency, precision and safety of the procedure.
+
+**Lessons learned:**
+
+- Pairing laser guidance for the puncture angle with AI that flags critical structures supports doctors without replacing them.
+- Using the system as a guidance aid, with the doctor still holding the needle, keeps the physician in control of the procedure.
+
+**Primary sources:**
+
+- [CGTN — Robots in hospitals: AI-powered blood collection (video, 28 Dec 2026)](https://news.cgtn.com/news/2026-12-28/Robots-in-hospitals-AI-powered-blood-collection-1TfjVj2Zcek/p.html)
+- [Bastille Post (CGTN report) — Hospitals in Sichuan improve diagnostic accuracy, treatment efficiency with help of AI](https://www.bastillepost.com/global/article/6489837-hospitals-in-sichuan-improve-diagnostic-accuracy-treatment-efficiency-with-help-of-ai)
 
 ### WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents
 

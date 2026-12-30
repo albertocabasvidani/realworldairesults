@@ -108,6 +108,26 @@
       <description>Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster. Verified key outcome: Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes. Primary source: https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4</description>
     </item>
     <item>
+      <title>Sichuan Provincial People&apos;s Hospital: Sichuan Provincial People&apos;s Hospital: AI Blood-Collection Robots, Reports in About 10 Minutes</title>
+      <link>https://realworldairesults.com/cases/sichuan-provincial-peoples-hospital-ai-blood-collection-robots/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/sichuan-provincial-peoples-hospital-ai-blood-collection-robots/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Healthcare</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Sichuan Provincial People&apos;s Hospital, a public hospital in southwest China, uses intelligent blood-collection robots that combine infrared binocular recognition with ultrasound imaging to find veins and locate the puncture site automatically, and that integrate blood collection with laboratory testing, so test reports can be ready in as little as about 10 minutes. Verified key outcome: Test reports ready in as little as about 10 minutes with the blood-collection robots. Primary source: https://news.cgtn.com/news/2026-12-28/Robots-in-hospitals-AI-powered-blood-collection-1TfjVj2Zcek/p.html , https://www.bastillepost.com/global/article/6489837-hospitals-in-sichuan-improve-diagnostic-accuracy-treatment-efficiency-with-help-of-ai</description>
+    </item>
+    <item>
+      <title>West China Hospital of Sichuan University: West China Hospital Uses AI and Laser Guidance for Precise Punctures in About Four Minutes</title>
+      <link>https://realworldairesults.com/cases/west-china-hospital-ai-laser-guided-puncture/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/west-china-hospital-ai-laser-guided-puncture/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Healthcare</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>West China Hospital of Sichuan University uses a needle-guidance system that combines visual laser guidance with artificial intelligence to help doctors follow a pre-planned needle path, letting physicians perform precise punctures in about four minutes. Verified key outcome: Precise punctures performed in about four minutes with laser guidance and AI. Primary source: https://news.cgtn.com/news/2026-12-28/Robots-in-hospitals-AI-powered-blood-collection-1TfjVj2Zcek/p.html , https://www.bastillepost.com/global/article/6489837-hospitals-in-sichuan-improve-diagnostic-accuracy-treatment-efficiency-with-help-of-ai</description>
+    </item>
+    <item>
       <title>WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents</title>
       <link>https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/</guid>
