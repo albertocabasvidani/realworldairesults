@@ -40,6 +40,11 @@ Key facts:
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 30 case studies
 
+## Topics
+
+- [AI ROI Case Studies: What Organizations Reported](https://realworldairesults.com/ai-roi/): 13 case studies. Compare real AI ROI examples: reported cost savings, time saved, AI operating costs, and revenue or pipeline results, each linked to its primary source.
+- [AI Agents in Production: Real-World Examples and Results](https://realworldairesults.com/ai-agents-in-production/): 16 case studies. Real examples of AI agents in production across software engineering, finance, IT, customer service, and operations, with workflows, safeguards, and verified results.
+
 ## Case studies
 
 - [Dongwon Group: Dongwon Group's 200 'AI Employees' Save 350,000 Work Hours in a Year](https://realworldairesults.com/cases/dongwon-group-200-ai-employees/): 350,000 work hours saved in 2026 with about 200 AI agents. Sector: Consumer & Media. Department: Operations & Cross-Team. Primary source: https://www.newspim.com/news/view/20261230000317
