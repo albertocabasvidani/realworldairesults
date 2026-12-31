@@ -6,7 +6,27 @@
     <atom:link href="https://realworldairesults.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified, primary-source case studies on how companies and public organizations improve their processes with AI.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Jeju Mieden Farm: Jeju Mieden Farm Cuts Farm Log Entries from 10 Minutes to 31 Seconds with an AI Voice Assistant</title>
+      <link>https://realworldairesults.com/cases/jeju-mieden-farm-ai-voice-farm-log/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/jeju-mieden-farm-ai-voice-farm-log/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Agriculture</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>With support from the Jeju Center for Creative Economy &amp; Innovation, Jeju Mieden Farm adopted an AI farm management assistant that turns spoken descriptions of farm work into log entries. Recording an entry fell from about 10 minutes to an average of 31 seconds. Verified key outcome: Farm log entry time reduced about 95%, from about 10 minutes to an average of 31 seconds. Primary source: https://www.venturesquare.net/1141293/</description>
+    </item>
+    <item>
+      <title>Abu Dhabi Public Health Centre (ADPHC): Abu Dhabi Cuts Emergency Facility Identification Time from 20 Minutes to Two with AI</title>
+      <link>https://realworldairesults.com/cases/abu-dhabi-ai-unified-medical-operations-command-centre/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/abu-dhabi-ai-unified-medical-operations-command-centre/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>The Department of Health – Abu Dhabi and the Abu Dhabi Public Health Centre use AI and predictive analytics at the Unified Medical Operations Command Centre to route emergency patients and anticipate hospital pressure. Identifying the most suitable facility for an emergency fell from 20 minutes to two. Verified key outcome: Time to identify the most suitable healthcare facility cut 90%, from 20 minutes to 2 minutes (H1 2026 vs 2024). Primary source: https://www.zawya.com/en/business/abu-dhabi-focus/abu-dhabi-enhances-proactive-medical-emergency-response-with-ai-3361608</description>
+    </item>
     <item>
       <title>Dongwon Group: Dongwon Group&apos;s 200 &apos;AI Employees&apos; Save 350,000 Work Hours in a Year</title>
       <link>https://realworldairesults.com/cases/dongwon-group-200-ai-employees/</link>
@@ -16,6 +36,66 @@
       <category>Consumer &amp; Media</category>
       <category>Operations &amp; Cross-Team</category>
       <description>South Korean conglomerate Dongwon Group deployed about 200 AI agents as &apos;AI employees&apos; across sales, institutional catering, logistics and livestock in 2026, and says they saved 350,000 work hours this year. Verified key outcome: 350,000 work hours saved in 2026 with about 200 AI agents. Primary source: https://www.newspim.com/news/view/20261230000317</description>
+    </item>
+    <item>
+      <title>Dropbox: Dropbox Saves About 40 Hours per Product Launch by Generating Content with AWS Quick</title>
+      <link>https://realworldairesults.com/cases/dropbox-aws-quick-product-launch-content/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/dropbox-aws-quick-product-launch-content/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Enterprise Software &amp; SaaS</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Dropbox built its Launch Readiness Content Orchestration Platform on AWS Quick to gather information from more than 20 systems and generate release notes, FAQs and support guides for human review, saving teams approximately 40 hours of collective effort per launch. Verified key outcome: Approximately 40 hours of collective effort saved per product launch, aggregating content from 20+ source systems. Primary source: https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</description>
+    </item>
+    <item>
+      <title>Hyundai Marine &amp; Fire Insurance: Hyundai Marine &amp; Fire Insurance Prepares Insurance Proposals in Under a Minute with Hi-Helper AI</title>
+      <link>https://realworldairesults.com/cases/hyundai-marine-hi-helper-ai-prenatal-insurance/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hyundai-marine-hi-helper-ai-prenatal-insurance/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Finance &amp; Fintech</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Hyundai Marine &amp; Fire Insurance introduced Hi-Helper, an AI system that helps sales agents prepare complex insurance proposals, including prenatal insurance. It checks eligibility and recommends coverage options, cutting proposal preparation from tens of minutes to under one minute. Verified key outcome: Insurance proposal preparation reduced from tens of minutes to under 1 minute. Primary source: https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18</description>
+    </item>
+    <item>
+      <title>Senpex: Senpex Dispatchers Get Logistics Answers in Under 60 Seconds with an AI Agent</title>
+      <link>https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Logistics &amp; Transportation</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Last-mile delivery platform Senpex worked with New Math Data to build a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers ask questions in plain language and get answers from live data, usually in under a minute, and driver performance reports are now generated automatically. Verified key outcome: Routine operational questions answered in under 60 seconds, down from an estimated 30–60 minutes with a developer. Primary source: https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</description>
+    </item>
+    <item>
+      <title>Shanghai Electric Power Generation Equipment: Shanghai Electric Boosts Turbine Blade Capacity 15% and Cuts Scrap to Virtually Zero with AI Vision</title>
+      <link>https://realworldairesults.com/cases/shanghai-electric-ai-turbine-blade-production/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/shanghai-electric-ai-turbine-blade-production/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Shanghai Electric Power Generation Equipment upgraded its turbine blade production line with AI vision, digital systems and robotic arms. The robots pick randomly positioned components with 99.9% accuracy, helping increase production capacity by 15%, while scrapped blades have fallen to virtually zero. Verified key outcome: Production capacity up 15%; scrapped blades per 10,000 reduced from 2.7 to virtually zero. Primary source: https://en.imsilkroad.com/p/353713.html</description>
+    </item>
+    <item>
+      <title>Snaptrude: Snaptrude Ships in Six Months What Used to Take Two Years with AI Coding Agents</title>
+      <link>https://realworldairesults.com/cases/snaptrude-internal-ai-coding-agents/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/snaptrude-internal-ai-coding-agents/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Enterprise Software &amp; SaaS</category>
+      <category>Software Engineering</category>
+      <description>Snaptrude, which builds AI software for designing buildings, uses AI agents to write about half of its code. Founder Altaf Ganihar says the company now ships in six months what previously took two years. Verified key outcome: Ships in six months what used to take two years; AI agents write about half of the code. Primary source: https://x.com/altafganihar/status/2138192007981834278</description>
+    </item>
+    <item>
+      <title>Yeosu City Urban Management Corporation: Yeosu City Urban Management Corporation Cuts Health Administration Time 90% with In-House AI</title>
+      <link>https://realworldairesults.com/cases/yeosu-urban-management-ai-occupational-safety-health/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/yeosu-urban-management-ai-occupational-safety-health/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Yeosu City Urban Management Corporation&apos;s frontline staff used generative AI to build their own occupational safety and health management system. The Korean public corporation reduced the time spent on health administration by 90% and shared the system free of charge with 67 companies and public bodies. Verified key outcome: Health administration work time reduced by 90%; system shared free with 67 companies and public bodies. Primary source: https://www.breaknews.com/1265560</description>
     </item>
     <item>
       <title>Chongqing Qingshan Industrial: Chongqing Qingshan Industrial Builds an Open-Source LLM Work Platform for Auto-Parts R&amp;D</title>
@@ -48,6 +128,16 @@
       <description>Gumroad moved its bookkeeping from humans on QuickBooks Online to AI working on Beancount ledgers in GitHub, with a human only reviewing and answering questions; books now close daily and outside accounting costs fell from about $29K to $12K a month. Verified key outcome: Outside accounting, tax and payroll costs down 59% (about $29K to $12K a month); about $200K saved per year. Primary source: https://x.com/shl/status/2137870465062609389</description>
     </item>
     <item>
+      <title>Harman Automotive: Harman Cuts Defects 37% and Raises Output with Arch Systems AI Agents</title>
+      <link>https://realworldairesults.com/cases/harman-arch-systems-ai-manufacturing-agents/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/harman-arch-systems-ai-manufacturing-agents/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Harman Automotive uses Arch Systems AI agents in its electronics factories to investigate failed circuit boards and recommend corrective actions. According to Arch Systems, between January and August 2025 Harman reduced defects per million units by 37% and increased component placements by approximately 30% across four sites. Verified key outcome: Defects per million units down 37%; component placements up about 30% across four sites (Jan–Aug 2025). Primary source: https://aimmediahouse.com/manufacturing/harman-deploys-ai-agents-sees-defect-rates-fall-37</description>
+    </item>
+    <item>
       <title>McDonald&apos;s: McDonald&apos;s Uses Tanium Atlas to Diagnose Performance Problems Across Nearly One Million Devices</title>
       <link>https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/mcdonalds-tanium-atlas-endpoint-performance/</guid>
@@ -78,6 +168,16 @@
       <description>Seogu Library, a public library run by the Incheon Metropolitan Office of Education, set up a staff task force that built three generative-AI programs for book acquisition, exhibition book curation and user guidance, cutting book-list preparation time by 66.7%. Verified key outcome: Book-list preparation time reduced by 66.7%; book-acquisition process simplified by about 66.7%. Primary source: https://www.lawissue.co.kr/view.php?ud=202612291436299386d94aa4ada6_12</description>
     </item>
     <item>
+      <title>Shinhan Bank: Shinhan Bank Cuts Appraisal Report Checking Time by About 70% with an AI Agent</title>
+      <link>https://realworldairesults.com/cases/shinhan-bank-ai-appraisal-report-checking-agent/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/shinhan-bank-ai-appraisal-report-checking-agent/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Finance &amp; Fintech</category>
+      <category>Finance &amp; Back Office</category>
+      <description>Shinhan Bank introduced an AI agent that combines a large language model, robotic process automation and optical character recognition to check appraisal reports for collateral loans. In its initial use on multi-unit buildings, checking time per report fell by about 70%. Verified key outcome: Checking time per appraisal report reduced by about 70%. Primary source: https://www.thebigdata.co.kr/view.php?ud=2026122817113656380a47484cf8_23</description>
+    </item>
+    <item>
       <title>Shinsegae International (Shinsegae V): Shinsegae V: Shoppers Using Its In-House AI Shopping Agent Convert at Twice the Rate of Search Users</title>
       <link>https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/shinsegae-v-ai-shopping-partner/</guid>
@@ -86,6 +186,26 @@
       <category>E-Commerce &amp; Retail</category>
       <category>Marketing &amp; Sales</category>
       <description>Shinsegae International&apos;s online platform Shinsegae V launched an in-house conversational AI shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search. Verified key outcome: Purchase conversion 2× that of regular search users and 4× that of all site visitors. Primary source: https://www.yna.co.kr/view/AKR20261229063200030</description>
+    </item>
+    <item>
+      <title>WADIZ: WADIZ Cuts Crowdfunding Project Publication Time 79% with AI Monitoring</title>
+      <link>https://realworldairesults.com/cases/wadiz-ai-monitoring-crowdfunding-projects/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/wadiz-ai-monitoring-crowdfunding-projects/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Crowdfunding platform WADIZ replaced advance approval of every project with AI monitoring combined with operator review. Median publication time fell from approximately 96 hours to approximately 20 hours, and the share of projects published on the same day rose from 5.3% to 35.6%. Verified key outcome: Median publication time cut 79%, from about 96 hours to about 20 hours. Primary source: https://www.venturesquare.net/en/1140667/</description>
+    </item>
+    <item>
+      <title>Yulhyeon Elementary School (Seoul): Seoul School Administrator&apos;s AI Assistant Cuts Rule Lookups from Up to 30 Minutes to About One</title>
+      <link>https://realworldairesults.com/cases/seoul-yulhyeon-elementary-ai-sen-administrative-assistant/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/seoul-yulhyeon-elementary-ai-sen-administrative-assistant/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Finance &amp; Back Office</category>
+      <description>An administrative officer at Yulhyeon Elementary School in Seoul built AI-SEN 서무비서, a web assistant that answers school administration questions by citing 102 indexed guideline and manual collections. Finding a rule now takes about a minute or less instead of 10 to 30 minutes. Verified key outcome: Rule lookup reduced from 10–30 minutes to about 1 minute or less; estimated 300–970 hours saved over about 2,000 questions. Primary source: https://www.newsis.com/view/NISX20261229_0003927967</description>
     </item>
     <item>
       <title>GymBeam: GymBeam&apos;s Autonomous AI Agents Find €700,000 in Overpaid VAT and Open 17 New Marketplaces</title>
