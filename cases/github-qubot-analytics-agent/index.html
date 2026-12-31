@@ -26,6 +26,8 @@
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/github-qubot-analytics-agent/#article","headline":"GitHub: Qubot: An In-House Analytics Agent That Learns Between Requests","name":"GitHub: Qubot: An In-House Analytics Agent That Learns Between Requests","description":"GitHub added nightly and weekly asynchronous learning loops to its internal analytics agent Qubot, turning employee query history and session logs into reusable knowledge.","abstract":"GitHub (Developer Tools & Cloud, Data & Analytics): +20 percentage points accuracy on hard analytics questions with no latency increase","url":"https://realworldairesults.com/cases/github-qubot-analytics-agent/","datePublished":"2026-12-22","dateModified":"2026-12-22","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/github-qubot-analytics-agent/"},"about":[{"@type":"Organization","name":"GitHub"},{"@type":"Thing","name":"Developer Tools & Cloud","url":"https://realworldairesults.com/sectors/developer-tools-and-cloud/"},{"@type":"Thing","name":"Data & Analytics","url":"https://realworldairesults.com/departments/data-and-analytics/"}],"articleSection":"Developer Tools & Cloud","keywords":"Developer Tools & Cloud, Data & Analytics, Internal Operations, data-analytics, learning-loop, sql-kql, copilot-cloud-agent, self-improving","citation":[{"@type":"CreativeWork","name":"The GitHub Blog — What if your data analytics agent can learn in between requests?","url":"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"}],"isBasedOn":["https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Developer Tools & Cloud","item":"https://realworldairesults.com/sectors/developer-tools-and-cloud/"},{"@type":"ListItem","position":4,"name":"GitHub","item":"https://realworldairesults.com/cases/github-qubot-analytics-agent/"}]}</script>
+  <meta name="google-adsense-account" content="ca-pub-7303361297226779">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7303361297226779" crossorigin="anonymous"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -121,6 +123,7 @@
           <p>Even after a curated data catalog made Qubot 3× faster, critical context lived outside the catalog—in daily human-written SQL/KQL queries and Qubot&#39;s own session logs full of recurring errors. Searching months of history per request was too slow and expensive.</p>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-primary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_primary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="3111420357"></ins></div></aside>
         <section class="detail-section" id="workflow-architecture">
           <h2>Workflow &amp; Architecture</h2>
           <p>GitHub built two offline loops: (1) A nightly job pulls query logs from both query engines, applies shape filtering (human ad-hoc queries with joins/CTEs/window functions, excluding Airflow), fingerprinting, and multi-user quality scoring, then describes each query&#39;s business intent into a partitioned searchable table. (2) A weekly Copilot automation audits Qubot&#39;s past Cloud Agent session logs for recurring failures and opens focused PRs to fix skills, instructions, or stale catalog entries.</p>
@@ -145,6 +148,7 @@
           </ul>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-secondary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_secondary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="4592022983"></ins></div></aside>
         <section class="detail-section" id="lessons-learned">
           <h2>Lessons Learned</h2>
           <ul class="bullet-list">
@@ -344,6 +348,8 @@
         <a href="../../departments/">Browse by department</a>
         <a href="../../ai-roi/">AI ROI</a> <a href="../../ai-agents-in-production/">AI agents in production</a>
         <a href="../../methodology/">Methodology</a>
+        <a href="../../privacy/">Privacy Policy</a>
+        <button type="button" class="ad-consent-button" data-consent-settings="../../privacy/">Privacy settings</button>
         <a href="../../feed.xml">RSS feed</a>
         <a href="../../llms.txt">llms.txt</a>
         <a href="../../sitemap.xml">Sitemap</a>
@@ -355,5 +361,6 @@
     </div>
   </footer>
   <script src="../../assets/app.js" defer></script>
+  <script src="../../assets/adsense.js" defer></script>
 </body>
 </html>

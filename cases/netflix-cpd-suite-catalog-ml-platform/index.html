@@ -26,6 +26,8 @@
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/#article","headline":"Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One","name":"Netflix: Netflix Rebuilt Its Catalog ML Platform and Made Typical Turnaround 9× Faster, from Nine Hours to One","description":"Netflix rebuilt the platform that runs machine learning over every title to produce artwork candidates, clips, synopses and tags, after finding only 39% of the nine-hour median turnaround was compute; with the same models, typical turnaround got 9× faster.","abstract":"Netflix (Consumer & Media, Marketing & Sales): Typical turnaround 9× faster; p95 from nearly 25 hours to 1 hour 18 minutes","url":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/","datePublished":"2026-12-28","dateModified":"2026-12-28","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/"},"about":[{"@type":"Organization","name":"Netflix"},{"@type":"Thing","name":"Consumer & Media","url":"https://realworldairesults.com/sectors/consumer-and-media/"},{"@type":"Thing","name":"Marketing & Sales","url":"https://realworldairesults.com/departments/marketing-and-sales/"}],"articleSection":"Consumer & Media","keywords":"Consumer & Media, Marketing & Sales, Internal Operations, ml-platform, media-pipelines, workflow-orchestration, caching, content-promotion","citation":[{"@type":"CreativeWork","name":"Netflix Technology Blog — From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog","url":"https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4"}],"isBasedOn":["https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4"]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Consumer & Media","item":"https://realworldairesults.com/sectors/consumer-and-media/"},{"@type":"ListItem","position":4,"name":"Netflix","item":"https://realworldairesults.com/cases/netflix-cpd-suite-catalog-ml-platform/"}]}</script>
+  <meta name="google-adsense-account" content="ca-pub-7303361297226779">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7303361297226779" crossorigin="anonymous"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -123,6 +125,7 @@
           <p>Every title needs artwork, clips, synopses, tags and maturity ratings around launch. On the previous platform, built for search features rather than launch deadlines, a typical 45–60 minute episode took a median of nine hours to process and one in twenty took more than a day, often too late for fast-turnaround launches. Every test also meant a production deployment.</p>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-primary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_primary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="3111420357"></ins></div></aside>
         <section class="detail-section" id="workflow-architecture">
           <h2>Workflow &amp; Architecture</h2>
           <p>Measuring first showed the median run spent 3 hours 35 minutes computing out of 9 hours 10 minutes. The new platform, CPD Suite, has a FastAPI gateway, Maestro workflow orchestration and Python pipelines in Metaflow, with inference on Netflix&#39;s shared GPU platform. It caches completed flow runs keyed by flow, asset version and code version so GPU steps are skipped on hits, reuses shared building blocks such as shot detection and CLIP embeddings, coalesces bursty season requests, guarantees a terminal event for every request, and gives every pull request its own isolated copy of the platform. Preprocessing was fused into the model actor to avoid out-of-memory errors.</p>
@@ -154,6 +157,7 @@
           </ul>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-secondary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_secondary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="4592022983"></ins></div></aside>
         <section class="detail-section" id="lessons-learned">
           <h2>Lessons Learned</h2>
           <ul class="bullet-list">
@@ -354,6 +358,8 @@
         <a href="../../departments/">Browse by department</a>
         <a href="../../ai-roi/">AI ROI</a> <a href="../../ai-agents-in-production/">AI agents in production</a>
         <a href="../../methodology/">Methodology</a>
+        <a href="../../privacy/">Privacy Policy</a>
+        <button type="button" class="ad-consent-button" data-consent-settings="../../privacy/">Privacy settings</button>
         <a href="../../feed.xml">RSS feed</a>
         <a href="../../llms.txt">llms.txt</a>
         <a href="../../sitemap.xml">Sitemap</a>
@@ -365,5 +371,6 @@
     </div>
   </footer>
   <script src="../../assets/app.js" defer></script>
+  <script src="../../assets/adsense.js" defer></script>
 </body>
 </html>

@@ -26,6 +26,8 @@
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/#article","headline":"WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents","name":"WEX: WEX Built a Shared, Identity-Aware MCP Gateway for Nearly 6,500 Team Members and AI Agents","description":"WEX, with AWS Professional Services, built a shared MCP gateway on Amazon Bedrock AgentCore with Okta as the identity anchor, so people and AI agents reach Jira, GitHub, Google Workspace, Splunk and internal systems with traceable, per-user permissions.","abstract":"WEX (Finance & Fintech, Security & IT Operations): ~14.2 million MCP requests in 90 days with no AgentCore gateway system errors; new services live in a couple of hours","url":"https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/","datePublished":"2026-12-28","dateModified":"2026-12-28","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/"},"about":[{"@type":"Organization","name":"WEX"},{"@type":"Thing","name":"Finance & Fintech","url":"https://realworldairesults.com/sectors/finance-and-fintech/"},{"@type":"Thing","name":"Security & IT Operations","url":"https://realworldairesults.com/departments/security-and-it-operations/"}],"articleSection":"Finance & Fintech","keywords":"Finance & Fintech, Security & IT Operations, Security & Compliance, mcp, amazon-bedrock-agentcore, identity, okta, agents-in-production","citation":[{"@type":"CreativeWork","name":"AWS Machine Learning Blog — How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore","url":"https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"}],"isBasedOn":["https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Finance & Fintech","item":"https://realworldairesults.com/sectors/finance-and-fintech/"},{"@type":"ListItem","position":4,"name":"WEX","item":"https://realworldairesults.com/cases/wex-identity-aware-mcp-gateway-agentcore/"}]}</script>
+  <meta name="google-adsense-account" content="ca-pub-7303361297226779">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7303361297226779" crossorigin="anonymous"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -123,6 +125,7 @@
           <p>As WEX&#39;s internal assistants moved from answering questions to taking action, teams built their own connections to Jira, GitHub, Google Workspace and internal services with inconsistent authentication and personal access tokens on laptops. Callers ranged from developers in IDEs to people and agents, and teams run agents on their own platforms, so governance had to live at a shared control point. For a regulated fintech, a shared service account was not acceptable.</p>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-primary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_primary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="3111420357"></ins></div></aside>
         <section class="detail-section" id="workflow-architecture">
           <h2>Workflow &amp; Architecture</h2>
           <p>The WEX MCP Gateway uses AgentCore gateway and AgentCore identity. People sign in to Okta with OIDC and PKCE; agents use their own Okta identity or token exchange to act for a user. CloudFront with AWS WAF routes each service hostname to its own gateway; the gateway validates the JWT, runs interceptors and evaluates Cedar policies, then AgentCore identity returns a credential scoped to the caller. There is one gateway per service domain, inbound identity is separated from downstream credentials, and gateways, targets, interceptors and policies are Terraform modules. Onboarding a new service is mostly configuration and was packaged as a skill for coding agents.</p>
@@ -154,6 +157,7 @@
           </ul>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-secondary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_secondary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="4592022983"></ins></div></aside>
         <section class="detail-section" id="lessons-learned">
           <h2>Lessons Learned</h2>
           <ul class="bullet-list">
@@ -354,6 +358,8 @@
         <a href="../../departments/">Browse by department</a>
         <a href="../../ai-roi/">AI ROI</a> <a href="../../ai-agents-in-production/">AI agents in production</a>
         <a href="../../methodology/">Methodology</a>
+        <a href="../../privacy/">Privacy Policy</a>
+        <button type="button" class="ad-consent-button" data-consent-settings="../../privacy/">Privacy settings</button>
         <a href="../../feed.xml">RSS feed</a>
         <a href="../../llms.txt">llms.txt</a>
         <a href="../../sitemap.xml">Sitemap</a>
@@ -365,5 +371,6 @@
     </div>
   </footer>
   <script src="../../assets/app.js" defer></script>
+  <script src="../../assets/adsense.js" defer></script>
 </body>
 </html>

@@ -26,6 +26,8 @@
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/#article","headline":"Senpex: Senpex Dispatchers Get Logistics Answers in Under 60 Seconds with an AI Agent","name":"Senpex: Senpex Dispatchers Get Logistics Answers in Under 60 Seconds with an AI Agent","description":"Last-mile delivery platform Senpex worked with New Math Data to build a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers ask questions in plain language and get answers from live data, usually in under a minute, and driver performance reports are now generated automatically.","abstract":"Senpex (Logistics & Transportation, Operations & Cross-Team): Routine operational questions answered in under 60 seconds, down from an estimated 30–60 minutes with a developer","url":"https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/","datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"en","author":{"@type":"Person","name":"Alberto Cabas Vidani"},"publisher":{"@id":"https://realworldairesults.com/#organization"},"isPartOf":{"@id":"https://realworldairesults.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/"},"about":[{"@type":"Organization","name":"Senpex"},{"@type":"Thing","name":"Logistics & Transportation","url":"https://realworldairesults.com/sectors/logistics-and-transportation/"},{"@type":"Thing","name":"Operations & Cross-Team","url":"https://realworldairesults.com/departments/operations-and-cross-team/"}],"articleSection":"Logistics & Transportation","keywords":"Logistics & Transportation, Operations & Cross-Team, Internal Operations, mcp, logistics, text-to-sql, amazon-bedrock, driver-performance","citation":[{"@type":"CreativeWork","name":"AWS Machine Learning Blog — How Senpex built a logistics MCP server on Amazon Bedrock AgentCore","url":"https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"}],"isBasedOn":["https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realworldairesults.com/"},{"@type":"ListItem","position":2,"name":"Sectors","item":"https://realworldairesults.com/sectors/"},{"@type":"ListItem","position":3,"name":"Logistics & Transportation","item":"https://realworldairesults.com/sectors/logistics-and-transportation/"},{"@type":"ListItem","position":4,"name":"Senpex","item":"https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/"}]}</script>
+  <meta name="google-adsense-account" content="ca-pub-7303361297226779">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7303361297226779" crossorigin="anonymous"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -122,6 +124,7 @@
           <p>Senpex manages hundreds of active drivers and thousands of daily orders across the United States and Canada. Its dispatch and operations teams could not query the Amazon Redshift data warehouse without SQL knowledge or a developer. Answers took minutes to hours, sometimes too late to reassign a driver and avoid a missed delivery. Driver performance tracking was also manual.</p>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-primary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_primary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="3111420357"></ins></div></aside>
         <section class="detail-section" id="workflow-architecture">
           <h2>Workflow &amp; Architecture</h2>
           <p>New Math Data built a Python MCP server with FastMCP and hosts it on Amazon Bedrock AgentCore runtime. Dispatchers sign in through Auth0 from Claude or another MCP-compatible client. The server registers five read-only tools. For analytics questions, Anthropic Claude on Amazon Bedrock generates SQL using an Amazon Bedrock SQL knowledge base seeded with curated query examples and schema context; the query runs against Redshift, and the answer shows the SQL so users can verify it. Separately, Amazon EventBridge triggers a daily, weekly and monthly pipeline in which AWS Lambda computes driver ratings from on-time arrivals, pickups, dropoffs, cancellations and delivery volume. Amazon Bedrock then writes a narrative report for each driver, stored in Amazon S3. AgentCore Identity authorizes requests, Amazon Bedrock Guardrails filters content, and traces go to Amazon CloudWatch.</p>
@@ -157,6 +160,7 @@
           </ul>
         </section>
 
+<aside class="ad-unit" data-ad-placement="case-secondary" aria-label="Advertisements"><span class="ad-label">Advertisements</span><div class="ad-space"><ins class="adsbygoogle adsense_case_secondary" style="display:block" data-ad-client="ca-pub-7303361297226779" data-ad-slot="4592022983"></ins></div></aside>
         <section class="detail-section" id="lessons-learned">
           <h2>Lessons Learned</h2>
           <ul class="bullet-list">
@@ -356,6 +360,8 @@
         <a href="../../departments/">Browse by department</a>
         <a href="../../ai-roi/">AI ROI</a> <a href="../../ai-agents-in-production/">AI agents in production</a>
         <a href="../../methodology/">Methodology</a>
+        <a href="../../privacy/">Privacy Policy</a>
+        <button type="button" class="ad-consent-button" data-consent-settings="../../privacy/">Privacy settings</button>
         <a href="../../feed.xml">RSS feed</a>
         <a href="../../llms.txt">llms.txt</a>
         <a href="../../sitemap.xml">Sitemap</a>
@@ -367,5 +373,6 @@
     </div>
   </footer>
   <script src="../../assets/app.js" defer></script>
+  <script src="../../assets/adsense.js" defer></script>
 </body>
 </html>

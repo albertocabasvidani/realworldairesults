@@ -76,6 +76,20 @@
       const hasFilters = Boolean(q || sector || dept || impact || activeTag || sort !== "date-desc");
       resetBtn.hidden = !hasFilters;
       emptyState.hidden = visible > 0;
+      const catalogAds = grid.querySelectorAll(":scope > [data-home-ad]");
+      if (catalogAds.length) {
+        const visibleCards = sorted.filter((card) => !card.hidden);
+        for (const ad of catalogAds) {
+          const after = Number(ad.dataset.homeAd);
+          // Keep at least three case studies after the ad and never show ads on empty results.
+          ad.hidden = visibleCards.length < after + 3;
+          if (!ad.hidden) {
+            const anchor = visibleCards[after - 1];
+            if (anchor.nextElementSibling !== ad) anchor.after(ad);
+          }
+        }
+        grid.dispatchEvent(new Event("catalogfiltered"));
+      }
       syncUrlParams();
     }
 

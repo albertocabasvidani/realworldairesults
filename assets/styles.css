@@ -458,3 +458,78 @@ select {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .site-header::after { display: none; }
 }
+
+/* Advertising: flat, clearly separated from editorial content. */
+.ad-unit {
+  display: block;
+  grid-column: 1 / -1;
+  list-style: none;
+  margin: 3rem 0;
+  padding: 0.85rem 0 1.25rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  text-align: center;
+  min-width: 0;
+  max-width: 100%;
+  box-shadow: none;
+  animation: none;
+}
+.ad-unit[hidden] { display: none; }
+.ad-unit .ad-label {
+  display: block;
+  margin: 0 0 0.65rem;
+  color: var(--ink-light);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  font-weight: 600;
+  text-align: center;
+}
+.ad-unit .ad-space {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 250px;
+}
+.ad-unit ins.adsbygoogle {
+  display: block;
+  width: 100%;
+  max-width: 970px;
+  height: 250px;
+  min-height: 250px;
+}
+@media (min-width: 768px) {
+  .ad-unit .ad-space,
+  .ad-unit ins.adsbygoogle {
+    min-height: 280px;
+  }
+  .ad-unit ins.adsbygoogle { height: 280px; }
+}
+/* Preserve enough width for ads on very narrow phones. */
+@media (max-width: 359px) {
+  .ad-unit {
+    margin-left: -1.25rem;
+    margin-right: -1.25rem;
+    width: calc(100% + 2.5rem);
+    max-width: none;
+  }
+}
+.ad-consent-button {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+@media print {
+  .ad-unit { display: none; }
+}
+
+.privacy-section p + p { margin-top: 0.85rem; }
