@@ -6,7 +6,57 @@
     <atom:link href="https://realworldairesults.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified, primary-source case studies on how companies and public organizations improve their processes with AI.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>GS Shop (GS Retail): GS Shop Halves AR Studio Production Time for TV Shopping Broadcasts with an In-House AI Agent</title>
+      <link>https://realworldairesults.com/cases/gs-shop-ai-agent-ar-studio-production/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/gs-shop-ai-agent-ar-studio-production/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>South Korean TV home-shopping channel GS Shop uses an AI agent it developed in-house to build 3D sets for its broadcasts. The agent operates professional video production software directly and cut the average time to build an augmented reality (AR) studio from 20 days to 10. Verified key outcome: Average AR studio production time cut 50%, from 20 days to 10 days. Primary source: https://www.newsis.com/view/NISX20261231_0003931821</description>
+    </item>
+    <item>
+      <title>Manifest Law: Manifest Law Cuts Work Visa Preparation from 4 Hours to About 20 Minutes with Its AI Agent Team Stella</title>
+      <link>https://realworldairesults.com/cases/manifest-law-stella-ai-agents-work-visa-preparation/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/manifest-law-stella-ai-agents-work-visa-preparation/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Legal Services</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Immigration law firm Manifest Law uses Stella, its team of AI agents, to prepare immigration cases for its attorneys. According to founder and CEO Dan Mishin, the time attorneys need to prepare the most common U.S. work visa fell from 4 hours to about 20 minutes. Verified key outcome: Work visa preparation time for attorneys cut from 4 hours to about 20 minutes. Primary source: https://x.com/mishindan1/status/2138827756603638064</description>
+    </item>
+    <item>
+      <title>Seongwon: Steel Pipe Maker Seongwon Cuts Surface Defects 60% with AI Weld Seam Inspection</title>
+      <link>https://realworldairesults.com/cases/seongwon-ai-weld-seam-quality-inspection/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/seongwon-ai-weld-seam-quality-inspection/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>At its Gwangyang plant, South Korean stainless steel pipe maker Seongwon uses an AI system that tracks the weld seam in real time and analyzes seam movement and equipment position to detect quality anomalies, a check that used to depend on operators&apos; eyes and experience. The surface defect rate fell from 3% to 1.2%. Verified key outcome: Surface defect rate down 60%, from 3% to 1.2%. Primary source: https://www.edaily.co.kr/News/Read?newsId=01374326648593456&amp;mediaCodeNo=257</description>
+    </item>
+    <item>
+      <title>Federal Aviation Administration (FAA): FAA&apos;s SMART AI Tool Reroutes 1,000+ Flights, Saving Passengers an Average of 12 Minutes</title>
+      <link>https://realworldairesults.com/cases/faa-smart-ai-airspace-congestion-prediction/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/faa-smart-ai-airspace-congestion-prediction/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>The U.S. Federal Aviation Administration uses SMART, an AI-assisted tool developed with Air Space Intelligence, to anticipate airspace congestion and recommend flight-plan changes. Since rollout it has helped reroute more than 1,000 flights, saving nearly 131,000 passengers an average of 12 minutes and nearly 100 gallons of fuel per flight. Verified key outcome: 1,000+ flights rerouted, average 12 minutes saved and nearly 100 gallons of fuel saved per flight. Primary source: https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart , https://www.ithome.com.tw/news/181861</description>
+    </item>
+    <item>
+      <title>Israel Ministry of Finance: Israel&apos;s Ministry of Finance Cuts Tax Revenue Forecast Errors by up to 40% with AI</title>
+      <link>https://realworldairesults.com/cases/israel-ministry-of-finance-ai-tax-revenue-forecasting/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/israel-ministry-of-finance-ai-tax-revenue-forecasting/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Finance &amp; Back Office</category>
+      <description>With AWS Professional Services, Israel&apos;s Ministry of Finance built a platform that trains three AI models per tax stream on more than 20 years of collection data and picks the best one. Forecast errors fell by up to 40% and economic shifts now show up within weeks instead of eight months. Verified key outcome: Tax forecast errors down by up to 40%; economic shifts detected in weeks instead of 8 months. Primary source: https://aws.amazon.com/blogs/publicsector/faster-fairer-more-accurate-digital-transformation-and-ai-in-tax/</description>
+    </item>
     <item>
       <title>Jeju Mieden Farm: Jeju Mieden Farm Cuts Farm Log Entries from 10 Minutes to 31 Seconds with an AI Voice Assistant</title>
       <link>https://realworldairesults.com/cases/jeju-mieden-farm-ai-voice-farm-log/</link>
@@ -16,6 +66,26 @@
       <category>Agriculture</category>
       <category>Operations &amp; Cross-Team</category>
       <description>With support from the Jeju Center for Creative Economy &amp; Innovation, Jeju Mieden Farm adopted an AI farm management assistant that turns spoken descriptions of farm work into log entries. Recording an entry fell from about 10 minutes to an average of 31 seconds. Verified key outcome: Farm log entry time reduced about 95%, from about 10 minutes to an average of 31 seconds. Primary source: https://www.venturesquare.net/1141293/</description>
+    </item>
+    <item>
+      <title>TAMKO Building Products: TAMKO Uses Claude to Cut Production Line Restarts 95% and Avoid a $60 Million Factory</title>
+      <link>https://realworldairesults.com/cases/tamko-claude-production-line-restarts/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/tamko-claude-production-line-restarts/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Roofing manufacturer TAMKO gave Anthropic&apos;s Claude years of production data, drawings and manuals to understand why a polyester mat line restarted up to 130 times a day. Claude found that an existing pump could act as a real-time viscosity gauge, giving engineers about an hour&apos;s warning before a filament break. Together with equipment and control changes, restarts fell 95% and the company no longer needs a planned $60 million factory. Verified key outcome: Production restarts down 95%; about $60 million of new-factory capital avoided. Primary source: https://aimmediahouse.com/manufacturing/claude-may-have-saved-tamko-a-60-million-factory</description>
+    </item>
+    <item>
+      <title>Yuyu Pharma: Yuyu Pharma Halves Packaging Defects with AI Visual Inspection and Robots</title>
+      <link>https://realworldairesults.com/cases/yuyu-pharma-ai-visual-inspection-packaging-line/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/yuyu-pharma-ai-visual-inspection-packaging-line/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>At its Jecheon factory, South Korean drugmaker Yuyu Pharma automated all seven stages of secondary packaging for omega-3 capsules, with an AI visual inspection system rejecting defective packages before a robotic arm boxes them. Productivity rose from 313 to 834 units per worker-hour and the defect rate fell from 0.4% to 0.2%. Verified key outcome: Packaging defect rate halved (0.4% to 0.2%); productivity up 166.5% to 834 units per worker-hour. Primary source: https://aimmediahouse.com/manufacturing/yuyu-pharma-halves-packaging-defects-with-ai-and-robots</description>
     </item>
     <item>
       <title>Abu Dhabi Public Health Centre (ADPHC): Abu Dhabi Cuts Emergency Facility Identification Time from 20 Minutes to Two with AI</title>
@@ -58,6 +128,16 @@
       <description>Hyundai Marine &amp; Fire Insurance introduced Hi-Helper, an AI system that helps sales agents prepare complex insurance proposals, including prenatal insurance. It checks eligibility and recommends coverage options, cutting proposal preparation from tens of minutes to under one minute. Verified key outcome: Insurance proposal preparation reduced from tens of minutes to under 1 minute. Primary source: https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18</description>
     </item>
     <item>
+      <title>National Agricultural Products Quality Management Service (Korea): Korea&apos;s Agricultural Quality Agency Cuts Rice Grading from 40+ Minutes to 5–10 Seconds with AI</title>
+      <link>https://realworldairesults.com/cases/korea-naqs-ai-rice-grade-inspection/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/korea-naqs-ai-rice-grade-inspection/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>The research laboratory of South Korea&apos;s National Agricultural Products Quality Management Service developed an AI rice grade analyzer that photographs a 50-gram sample and analyzes about 2,500 grains one by one. Grading that took an inspector more than 40 minutes now produces a result in 5–10 seconds, with 95.3–98.1% accuracy on damaged grains. Verified key outcome: Rice grading time cut from over 40 minutes to 5–10 seconds per sample. Primary source: https://www.donga.com/news/Economy/article/all/20261230/135291672/1</description>
+    </item>
+    <item>
       <title>Senpex: Senpex Dispatchers Get Logistics Answers in Under 60 Seconds with an AI Agent</title>
       <link>https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/</guid>
@@ -86,6 +166,16 @@
       <category>Enterprise Software &amp; SaaS</category>
       <category>Software Engineering</category>
       <description>Snaptrude, which builds AI software for designing buildings, uses AI agents to write about half of its code. Founder Altaf Ganihar says the company now ships in six months what previously took two years. Verified key outcome: Ships in six months what used to take two years; AI agents write about half of the code. Primary source: https://x.com/altafganihar/status/2138192007981834278</description>
+    </item>
+    <item>
+      <title>Velinora: Velinora Runs Marketing and Operations with AI Agents, Cutting Daily Workload by an Estimated 80%</title>
+      <link>https://realworldairesults.com/cases/velinora-ai-agents-marketing-operations/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/velinora-ai-agents-marketing-operations/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Marketing &amp; Sales</category>
+      <description>Bed linen brand Velinora, founded in September 2026, is run by Aza Borshchigova and her son with a team of AI agents handling organization, social media, marketing, content and web design. Borshchigova estimates her daily workload has dropped by about 80% and she now spends at most one hour a day on the brand&apos;s organizational tasks. Verified key outcome: Daily workload reduced by an estimated 80%; at most 1 hour a day on organizational tasks. Primary source: https://www.businessinsider.de/wirtschaft/ich-baute-mit-17-ki-agenten-eine-firma-auf-so-spare-ich-80-prozent-arbeitszeit/1d9ffyy/</description>
     </item>
     <item>
       <title>Yeosu City Urban Management Corporation: Yeosu City Urban Management Corporation Cuts Health Administration Time 90% with In-House AI</title>
@@ -186,6 +276,16 @@
       <category>E-Commerce &amp; Retail</category>
       <category>Marketing &amp; Sales</category>
       <description>Shinsegae International&apos;s online platform Shinsegae V launched an in-house conversational AI shopping agent; customers who used it showed a purchase conversion rate twice that of customers using regular search. Verified key outcome: Purchase conversion 2× that of regular search users and 4× that of all site visitors. Primary source: https://www.yna.co.kr/view/AKR20261229063200030</description>
+    </item>
+    <item>
+      <title>Sun Yat-sen University Cancer Center: Sun Yat-sen University Cancer Center Cuts Medical Record Coding from 30 to 5–6 Minutes with AI</title>
+      <link>https://realworldairesults.com/cases/sun-yat-sen-university-cancer-center-ai-icd-coding/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/sun-yat-sen-university-cancer-center-ai-icd-coding/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Healthcare</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Sun Yat-sen University Cancer Center, a large public hospital in China, embedded AI across clinical and administrative workflows on a hospital-wide platform with human review. Its redesigned ICD coding workflow, which shows suggested codes with the source text behind them, cut coding time per medical record from about 30 minutes to 5–6 minutes in 2026 with higher accuracy. Verified key outcome: ICD coding time per medical record cut from about 30 minutes to 5–6 minutes. Primary source: https://www.cet.com.cn/cms/show-10691377.html</description>
     </item>
     <item>
       <title>WADIZ: WADIZ Cuts Crowdfunding Project Publication Time 79% with AI Monitoring</title>

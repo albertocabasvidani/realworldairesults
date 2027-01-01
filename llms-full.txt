@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 99 verified, primary-source case studies from 96 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 109 verified, primary-source case studies from 106 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -9,7 +9,7 @@ Key facts:
 - Every case study is based on primary sources published by the organizations themselves (company engineering blogs, official public-body reports and press releases, founder or team write-ups, official technical reports, verified builder threads).
 - Every metric is extracted directly from the linked primary source; nothing is estimated or invented.
 - Each case study page opens with an "At a Glance" summary and ends with a citation block linking to the primary source.
-- Language: English. Latest primary source date: 2026-12-31.
+- Language: English. Latest primary source date: 2027-01-01.
 - Full Markdown digest of all case studies: https://realworldairesults.com/llms-full.txt
 
 ## Sectors
@@ -19,24 +19,25 @@ Key facts:
 - [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 11 case studies
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies
 - [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 15 case studies
-- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 7 case studies
+- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 9 case studies
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 15 case studies
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 13 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
-- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 4 case studies
+- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 5 case studies
 - [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 7 case studies
+- [Legal Services AI Case Studies](https://realworldairesults.com/sectors/legal-services/): 1 case study
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 2 case studies
-- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 5 case studies
-- [Public Sector & Government AI Case Studies](https://realworldairesults.com/sectors/public-sector-and-government/): 6 case studies
+- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 8 case studies
+- [Public Sector & Government AI Case Studies](https://realworldairesults.com/sectors/public-sector-and-government/): 9 case studies
 - [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies
 
 ## Departments
 
 - [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
-- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 10 case studies
-- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 10 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 32 case studies
+- [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 11 case studies
+- [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 11 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 40 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 31 case studies
@@ -47,6 +48,195 @@ Key facts:
 - [AI Agents in Production: Real-World Examples and Results](https://realworldairesults.com/ai-agents-in-production/): 16 case studies. Real examples of AI agents in production across software engineering, finance, IT, customer service, and operations, with workflows, safeguards, and verified results.
 
 ## Case studies (full summaries)
+
+### GS Shop (GS Retail): GS Shop Halves AR Studio Production Time for TV Shopping Broadcasts with an In-House AI Agent
+
+- Page: https://realworldairesults.com/cases/gs-shop-ai-agent-ar-studio-production/
+- Company: GS Shop (GS Retail)
+- Sector: E-Commerce & Retail (https://realworldairesults.com/sectors/e-commerce-and-retail/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2027-01-01
+- Tags: ai-agents, tv-shopping, augmented-reality, 3d-production, video-production, retail
+
+**Summary:** South Korean TV home-shopping channel GS Shop uses an AI agent it developed in-house to build 3D sets for its broadcasts. The agent operates professional video production software directly and cut the average time to build an augmented reality (AR) studio from 20 days to 10.
+
+**Verified key outcome:** Average AR studio production time cut 50%, from 20 days to 10 days
+
+**Initial problem:** Korean retailers, including TV home-shopping operators, face slowing domestic growth and rising labor and logistics costs, and are using AI to lower the cost of operations such as broadcast production. Building a 3D augmented reality studio for a GS Shop broadcast took an average of 20 days.
+
+**Workflow & architecture:** GS Shop built its own AI agent to produce 3D broadcast stages. Instead of staff doing every step by hand, the AI agent directly operates professional video production software to build the AR studio sets used on air. For 2027 the company plans a shared '3D/AR asset library' so that 3D spaces and special effects already produced can be reused across broadcasts instead of building a new stage each time.
+
+**Tools & models used:**
+
+- In-house AI agent
+- Professional 3D/video production software operated by the agent
+- AR studio broadcast setup
+
+**Verified results:**
+
+- Average time to build an AR studio fell from 20 days to 10 days.
+- Broadcasts using AR studios grew from 10 in 2025 to 52 in 2026.
+
+**Lessons learned:**
+
+- Letting an agent operate the existing professional tools, rather than replacing them, sped up a specialist production task.
+- Faster set production made it possible to scale a format (AR broadcasts) from a handful of shows to dozens a year; reusing assets through a shared library is the next step to cut cost further.
+
+**Primary sources:**
+
+- [Newsis — Retailers reshape operations with AI to cut costs (Korean)](https://www.newsis.com/view/NISX20261231_0003931821)
+
+### Manifest Law: Manifest Law Cuts Work Visa Preparation from 4 Hours to About 20 Minutes with Its AI Agent Team Stella
+
+- Page: https://realworldairesults.com/cases/manifest-law-stella-ai-agents-work-visa-preparation/
+- Company: Manifest Law
+- Sector: Legal Services (https://realworldairesults.com/sectors/legal-services/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2027-01-01
+- Tags: legal, immigration, ai-agents, document-preparation, law-firm
+
+**Summary:** Immigration law firm Manifest Law uses Stella, its team of AI agents, to prepare immigration cases for its attorneys. According to founder and CEO Dan Mishin, the time attorneys need to prepare the most common U.S. work visa fell from 4 hours to about 20 minutes.
+
+**Verified key outcome:** Work visa preparation time for attorneys cut from 4 hours to about 20 minutes
+
+**Initial problem:** Preparing the most common U.S. work visa application took Manifest Law's attorneys about 4 hours per case, a large amount of attorney time for a firm handling a growing volume of corporate immigration filings.
+
+**Workflow & architecture:** Manifest Law built Stella, a team of AI agents that prepares immigration filings for its attorneys, starting with the firm's most common U.S. work visa. Attorneys remain responsible for the cases and for filing them; Mishin says more agent-supported workflows are to follow.
+
+**Tools & models used:**
+
+- Stella (Manifest Law's AI agent team)
+
+**Verified results:**
+
+- Time for attorneys to prepare the most common U.S. work visa fell from 4 hours to about 20 minutes.
+- Mishin also reports that time to file cases for attorneys is about 40% faster in 2026.
+
+**Lessons learned:**
+
+- Starting with the highest-volume filing type concentrates the time savings where attorneys spend the most hours.
+- The firm reports these results alongside attorney-led filing, with the agents preparing the work rather than filing on their own.
+
+**Primary sources:**
+
+- [Dan Mishin (Founder and CEO, Manifest) on X — 2026 results at Manifest Law](https://x.com/mishindan1/status/2138827756603638064)
+
+### Seongwon: Steel Pipe Maker Seongwon Cuts Surface Defects 60% with AI Weld Seam Inspection
+
+- Page: https://realworldairesults.com/cases/seongwon-ai-weld-seam-quality-inspection/
+- Company: Seongwon
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2027-01-01
+- Tags: manufacturing, steel, welding, quality-inspection, computer-vision, sme
+
+**Summary:** At its Gwangyang plant, South Korean stainless steel pipe maker Seongwon uses an AI system that tracks the weld seam in real time and analyzes seam movement and equipment position to detect quality anomalies, a check that used to depend on operators' eyes and experience. The surface defect rate fell from 3% to 1.2%.
+
+**Verified key outcome:** Surface defect rate down 60%, from 3% to 1.2%
+
+**Initial problem:** When flat steel sheet is rolled into a pipe, small deviations make the seam shift from side to side; if the welder leaves the seam center the product is defective, so operators had to adjust equipment constantly. Weld quality control relied on workers' eyes and experience. Seongwon, with about 100 employees, also faces low-price competition and an aging skilled workforce.
+
+**Workflow & architecture:** An AI-based quality inspection system tracks the weld position along the pipe seam in real time and analyzes the seam's movement and the equipment position to judge whether quality is abnormal. Seongwon is also collecting roller gaps and angles, vibration and current data with sensors and recording operations on camera to train AI on how skilled workers adjust the straightening equipment, aiming to cut setup time when pipe specifications change (today 40–50 minutes to a full day) to under 10 minutes. The work is part of a government-backed autonomous manufacturing project.
+
+**Tools & models used:**
+
+- AI-based weld seam tracking and quality inspection system
+- Sensors and cameras on production equipment
+
+**Verified results:**
+
+- After the AI quality inspection system was introduced, the surface defect rate fell from 3% to 1.2%, a 60% reduction.
+
+**Lessons learned:**
+
+- Turning skilled workers' judgment into sensor and camera data is a way to preserve know-how as experienced staff age.
+- Real-time AI monitoring replaced a purely visual check at the point where defects originate.
+
+**Primary sources:**
+
+- [Edaily — AI trained on skilled workers' experience cut defects 60% (Korean)](https://www.edaily.co.kr/News/Read?newsId=01374326648593456&mediaCodeNo=257)
+
+### Federal Aviation Administration (FAA): FAA's SMART AI Tool Reroutes 1,000+ Flights, Saving Passengers an Average of 12 Minutes
+
+- Page: https://realworldairesults.com/cases/faa-smart-ai-airspace-congestion-prediction/
+- Company: Federal Aviation Administration (FAA)
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: public-sector, air-traffic-management, aviation, forecasting, government, human-in-the-loop
+
+**Summary:** The U.S. Federal Aviation Administration uses SMART, an AI-assisted tool developed with Air Space Intelligence, to anticipate airspace congestion and recommend flight-plan changes. Since rollout it has helped reroute more than 1,000 flights, saving nearly 131,000 passengers an average of 12 minutes and nearly 100 gallons of fuel per flight.
+
+**Verified key outcome:** 1,000+ flights rerouted, average 12 minutes saved and nearly 100 gallons of fuel saved per flight
+
+**Initial problem:** When too many flights are scheduled through the same airspace at the same time, or bad weather reduces usable airspace, capacity constraints cascade into delays and cancellations across the U.S. air traffic system.
+
+**Workflow & architecture:** SMART (Strategic Management of Airspace, Routes, and Trajectories), developed with Air Space Intelligence, integrates about 200 data streams on weather, flight paths, traffic flows and air traffic staffing, and uses AI to predict where congestion or weather constraints will occur hours to weeks ahead. A team of FAA specialists analyzes SMART's output and sends flight-planning recommendations to airline dispatch and the FAA's Air Traffic Control System Command Center. Command Center traffic managers evaluate them and, if accepted, route them to local controllers, who decide whether to act. SMART is not connected to any air traffic control system and controllers keep full responsibility for aircraft separation.
+
+**Tools & models used:**
+
+- SMART (Air Space Intelligence)
+- About 200 data streams: weather, flight paths, traffic flow, staffing
+- FAA Air Traffic Control System Command Center workflow
+
+**Verified results:**
+
+- Helped safely reroute more than 1,000 flights since initial rollout.
+- Saved flyers an average of 12 minutes.
+- Reduced fuel use by nearly 100 gallons per flight.
+- Benefited nearly 131,000 passengers.
+
+**Lessons learned:**
+
+- Keeping humans at every decision point (FAA specialists, Command Center, local controllers) let the agency deploy AI recommendations without touching safety-critical control systems.
+- Combining many operational data streams allowed constraints to be predicted early enough for airlines to adjust flight plans.
+
+**Primary sources:**
+
+- [FAA — Transportation Department signs deal with Air Space Intelligence as SMART helps reduce flight delays](https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart)
+- [iThome — FAA uses AI to reroute over 1,000 flights (Chinese)](https://www.ithome.com.tw/news/181861)
+
+### Israel Ministry of Finance: Israel's Ministry of Finance Cuts Tax Revenue Forecast Errors by up to 40% with AI
+
+- Page: https://realworldairesults.com/cases/israel-ministry-of-finance-ai-tax-revenue-forecasting/
+- Company: Israel Ministry of Finance
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Finance & Back Office (https://realworldairesults.com/departments/finance-and-back-office/)
+- Impact area: Finance & Back Office
+- Primary source date: 2026-12-31
+- Tags: public-sector, tax, forecasting, machine-learning, government, aws
+
+**Summary:** With AWS Professional Services, Israel's Ministry of Finance built a platform that trains three AI models per tax stream on more than 20 years of collection data and picks the best one. Forecast errors fell by up to 40% and economic shifts now show up within weeks instead of eight months.
+
+**Verified key outcome:** Tax forecast errors down by up to 40%; economic shifts detected in weeks instead of 8 months
+
+**Initial problem:** The Ministry of Finance manages about $160 billion in annual tax revenue, so a 1% forecasting error can mean $1.6–1.8 billion in extra borrowing and $80 million in interest. Economic shifts took about eight months to show up in its forecasts.
+
+**Workflow & architecture:** Working with AWS Professional Services, the Ministry built a forecasting platform that, for each tax revenue stream, trains three AI models on more than 20 years of collection data and dozens of economic indicators, then selects the best-performing model. Officials can query the data in plain Hebrew. The AI supports the Ministry's economists rather than replacing them, and the project started from a business question rather than from the technology.
+
+**Tools & models used:**
+
+- AWS Professional Services
+- Three AI forecasting models per tax stream with automatic model selection
+- Natural-language querying in Hebrew
+
+**Verified results:**
+
+- Forecast errors fell by up to 40%.
+- Economic shifts show up within weeks instead of eight months.
+
+**Lessons learned:**
+
+- Quantifying the cost of forecast error (borrowing and interest) made the business case concrete before building.
+- Training several models per revenue stream and selecting the best one handled the different behavior of each tax type.
+
+**Primary sources:**
+
+- [AWS Public Sector Blog — Faster, fairer, more accurate: digital transformation and AI in tax](https://aws.amazon.com/blogs/publicsector/faster-fairer-more-accurate-digital-transformation-and-ai-in-tax/)
 
 ### Jeju Mieden Farm: Jeju Mieden Farm Cuts Farm Log Entries from 10 Minutes to 31 Seconds with an AI Voice Assistant
 
@@ -85,6 +275,87 @@ Key facts:
 **Primary sources:**
 
 - [VentureSquare — Farm log entries from 10 minutes to 31 seconds: Jeju Mieden Farm wins two small business AI awards](https://www.venturesquare.net/1141293/)
+
+### TAMKO Building Products: TAMKO Uses Claude to Cut Production Line Restarts 95% and Avoid a $60 Million Factory
+
+- Page: https://realworldairesults.com/cases/tamko-claude-production-line-restarts/
+- Company: TAMKO Building Products
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: manufacturing, claude, predictive-maintenance, process-optimization, root-cause-analysis, building-materials
+
+**Summary:** Roofing manufacturer TAMKO gave Anthropic's Claude years of production data, drawings and manuals to understand why a polyester mat line restarted up to 130 times a day. Claude found that an existing pump could act as a real-time viscosity gauge, giving engineers about an hour's warning before a filament break. Together with equipment and control changes, restarts fell 95% and the company no longer needs a planned $60 million factory.
+
+**Verified key outcome:** Production restarts down 95%; about $60 million of new-factory capital avoided
+
+**Initial problem:** TAMKO's Columbus, Kansas facility, which makes the polyester mat reinforcing its premium shingles, was running out of capacity and the company planned to build another factory. In winter 2023-24 one line restarted as many as 130 times a day, and a single broken filament could halt it — the most persistent problem in the plant's history, according to CEO David Humphreys.
+
+**Workflow & architecture:** Instead of fixing issues one by one, engineers asked what the best settings for the whole line were. They supplied AI with years of production data, engineering drawings, equipment models and operating manuals (many in Italian, as an Italian company built the plant). In 2026 Claude identified that a pump already installed could double as a real-time gauge of polyester viscosity, giving about an hour's warning before a filament break. Engineers also optimized settings, installed new equipment and added automated controls. Claude now analyzes production data together with operators' and technicians' shift notes, flags which equipment alarms need attention, and gives plant managers their three most pressing issues every morning.
+
+**Tools & models used:**
+
+- Anthropic Claude
+- Historical production data, engineering drawings, equipment models and manuals
+- Existing pump used as viscosity indicator
+- Automated controls
+
+**Verified results:**
+
+- Production restarts fell 95%, to about one per 1.2 million square feet of polyester mat.
+- The line now runs at 95% uptime and faster than before.
+- Uptime across TAMKO's roofing lines improved by five percentage points in 12 months, each point worth about $1 million a year.
+- The added capacity means TAMKO no longer needs to build a new factory, avoiding about $60 million of capital.
+
+**Lessons learned:**
+
+- Feeding the AI the full context of the line (data, drawings, manuals) enabled a whole-system answer rather than one-off fixes.
+- The biggest gain came from existing equipment used in a new way, combined with engineering and control changes.
+
+**Primary sources:**
+
+- [AIM Media House (Deployed) — Claude may have saved TAMKO a $60 million factory](https://aimmediahouse.com/manufacturing/claude-may-have-saved-tamko-a-60-million-factory)
+
+### Yuyu Pharma: Yuyu Pharma Halves Packaging Defects with AI Visual Inspection and Robots
+
+- Page: https://realworldairesults.com/cases/yuyu-pharma-ai-visual-inspection-packaging-line/
+- Company: Yuyu Pharma
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: manufacturing, pharmaceuticals, computer-vision, quality-inspection, robotics, factory-automation
+
+**Summary:** At its Jecheon factory, South Korean drugmaker Yuyu Pharma automated all seven stages of secondary packaging for omega-3 capsules, with an AI visual inspection system rejecting defective packages before a robotic arm boxes them. Productivity rose from 313 to 834 units per worker-hour and the defect rate fell from 0.4% to 0.2%.
+
+**Verified key outcome:** Packaging defect rate halved (0.4% to 0.2%); productivity up 166.5% to 834 units per worker-hour
+
+**Initial problem:** Omega-3 soft capsules account for about 30% of Yuyu Pharma's revenue, and the packaging line at its 2006-built Jecheon factory needed four workers. About one package in 250 was defective, and the company was working to lower manufacturing costs.
+
+**Workflow & architecture:** Yuyu Pharma automated all seven secondary packaging stages, from checking carton gluing to folding, filling, sealing and labeling. An AI-powered visual inspection system examines the packaging and rejects defective products before an articulated robotic arm places them into boxes. Elsewhere in the plant, autonomous mobile robots scan barcodes and move pallets to automated wrapping and storage. An AI task force set up in August 2025 and two internal AI competitions in 2026 let employees propose automations of everyday tasks.
+
+**Tools & models used:**
+
+- AI-powered visual inspection system
+- Articulated robotic arm
+- Autonomous mobile robots
+
+**Verified results:**
+
+- Productivity rose from 313 to 834 units per worker-hour, a 166.5% improvement.
+- The packaging defect rate fell from 0.4% to 0.2% (from about 1 in 250 to 1 in 500).
+- The line now needs two people instead of four; the other two were redeployed in the factory.
+- Of 12 solutions from the first internal AI competition, 11 entered regular operations: supplier evaluation reports now take 2 hours instead of 6.5, and logistics serial-number processing 3 minutes instead of 25.
+
+**Lessons learned:**
+
+- Placing AI inspection before robotic boxing stops defects from leaving the line.
+- Asking employees who know the factory floor to propose automations produced solutions that mostly went into regular use.
+
+**Primary sources:**
+
+- [AIM Media House (Deployed) — Yuyu Pharma halves packaging defects with AI and robots](https://aimmediahouse.com/manufacturing/yuyu-pharma-halves-packaging-defects-with-ai-and-robots)
 
 ### Abu Dhabi Public Health Centre (ADPHC): Abu Dhabi Cuts Emergency Facility Identification Time from 20 Minutes to Two with AI
 
@@ -254,6 +525,42 @@ Key facts:
 
 - [FNTimes (Korea Financial Times) — Hyundai Marine & Fire Insurance applies AI to prenatal insurance proposals](https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18)
 
+### National Agricultural Products Quality Management Service (Korea): Korea's Agricultural Quality Agency Cuts Rice Grading from 40+ Minutes to 5–10 Seconds with AI
+
+- Page: https://realworldairesults.com/cases/korea-naqs-ai-rice-grade-inspection/
+- Company: National Agricultural Products Quality Management Service (Korea)
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-30
+- Tags: public-sector, agriculture, computer-vision, quality-inspection, government, food-safety
+
+**Summary:** The research laboratory of South Korea's National Agricultural Products Quality Management Service developed an AI rice grade analyzer that photographs a 50-gram sample and analyzes about 2,500 grains one by one. Grading that took an inspector more than 40 minutes now produces a result in 5–10 seconds, with 95.3–98.1% accuracy on damaged grains.
+
+**Verified key outcome:** Rice grading time cut from over 40 minutes to 5–10 seconds per sample
+
+**Initial problem:** Since 1915, rice grade inspection relied on inspectors examining a 50-gram sample (about 2,500 grains) by eye. Each sample took one inspector more than 40 minutes, limiting throughput to about 10 samples a day on average.
+
+**Workflow & architecture:** The agency's research laboratory developed a domestic AI-based rice grade analyzer. The device photographs the rice sample and AI analyzes each grain individually, marking damaged grains in blue or yellow so inspectors can easily pick them out and confirm the grade.
+
+**Tools & models used:**
+
+- AI-based rice grade analyzer (image capture plus per-grain AI analysis)
+
+**Verified results:**
+
+- Time to grade a sample fell from more than 40 minutes to 5–10 seconds.
+- In performance testing the analyzer identified damaged grains with 95.3–98.1% accuracy, within 1 percentage point of skilled inspectors' visual checks.
+
+**Lessons learned:**
+
+- Highlighting damaged grains visually keeps the inspector in the loop while removing the slowest manual step.
+- Validating against experienced inspectors before rollout built confidence in a century-old process change.
+
+**Primary sources:**
+
+- [Dong-A Ilbo — AI rice grade analyzer replaces 100-year-old visual inspection (Korean)](https://www.donga.com/news/Economy/article/all/20261230/135291672/1)
+
 ### Senpex: Senpex Dispatchers Get Logistics Answers in Under 60 Seconds with an AI Agent
 
 - Page: https://realworldairesults.com/cases/senpex-logistics-mcp-server-bedrock-agentcore/
@@ -379,6 +686,45 @@ Key facts:
 **Primary sources:**
 
 - [Altaf Ganihar on X — Post on Snaptrude and AI (30 Dec 2026)](https://x.com/altafganihar/status/2138192007981834278)
+
+### Velinora: Velinora Runs Marketing and Operations with AI Agents, Cutting Daily Workload by an Estimated 80%
+
+- Page: https://realworldairesults.com/cases/velinora-ai-agents-marketing-operations/
+- Company: Velinora
+- Sector: E-Commerce & Retail (https://realworldairesults.com/sectors/e-commerce-and-retail/)
+- Department: Marketing & Sales (https://realworldairesults.com/departments/marketing-and-sales/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2026-12-30
+- Tags: ai-agents, small-business, social-media, marketing-automation, shopify, founder
+
+**Summary:** Bed linen brand Velinora, founded in September 2026, is run by Aza Borshchigova and her son with a team of AI agents handling organization, social media, marketing, content and web design. Borshchigova estimates her daily workload has dropped by about 80% and she now spends at most one hour a day on the brand's organizational tasks.
+
+**Verified key outcome:** Daily workload reduced by an estimated 80%; at most 1 hour a day on organizational tasks
+
+**Initial problem:** Borshchigova wanted to build Velinora as an AI-driven company from the start, automating as many processes as possible without hiring a large team.
+
+**Workflow & architecture:** Velinora has 17 AI agents, five of them currently active. An 'AI managing director' agent coordinates the others, acts as her assistant, checks which tasks are due and forwards only selected decisions to her. Other agents handle marketing, content production and web design; she built the Shopify site with an agent. For social media she supplies raw material and the agents schedule Instagram posts, analyze trends, edit videos and publish. Borshchigova keeps creative decisions, fabric quality control and data protection for herself.
+
+**Tools & models used:**
+
+- Team of 17 AI agents (5 active)
+- AI coordinator agent
+- Shopify
+- Instagram
+
+**Verified results:**
+
+- Borshchigova estimates her daily workload has fallen by about 80%.
+- She now works at most one hour a day on the brand's organizational tasks.
+
+**Lessons learned:**
+
+- A coordinator agent that escalates only selected decisions reduces the founder's oversight load.
+- AI still made errors (wrong logo placement measurements) and cannot judge fabric quality, so creative and quality decisions stay human.
+
+**Primary sources:**
+
+- [Business Insider Deutschland — I built a company with 17 AI agents (German)](https://www.businessinsider.de/wirtschaft/ich-baute-mit-17-ki-agenten-eine-firma-auf-so-spare-ich-80-prozent-arbeitszeit/1d9ffyy/)
 
 ### Yeosu City Urban Management Corporation: Yeosu City Urban Management Corporation Cuts Health Administration Time 90% with In-House AI
 
@@ -784,6 +1130,46 @@ Key facts:
 **Primary sources:**
 
 - [Yonhap News Agency — 신세계V "AI 쇼핑파트너 이용고객 구매전환율, 일반 검색의 2배" (Korean)](https://www.yna.co.kr/view/AKR20261229063200030)
+
+### Sun Yat-sen University Cancer Center: Sun Yat-sen University Cancer Center Cuts Medical Record Coding from 30 to 5–6 Minutes with AI
+
+- Page: https://realworldairesults.com/cases/sun-yat-sen-university-cancer-center-ai-icd-coding/
+- Company: Sun Yat-sen University Cancer Center
+- Sector: Healthcare (https://realworldairesults.com/sectors/healthcare/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-29
+- Tags: healthcare, public-hospital, medical-coding, ai-agents, clinical-trials, human-in-the-loop
+
+**Summary:** Sun Yat-sen University Cancer Center, a large public hospital in China, embedded AI across clinical and administrative workflows on a hospital-wide platform with human review. Its redesigned ICD coding workflow, which shows suggested codes with the source text behind them, cut coding time per medical record from about 30 minutes to 5–6 minutes in 2026 with higher accuracy.
+
+**Verified key outcome:** ICD coding time per medical record cut from about 30 minutes to 5–6 minutes
+
+**Initial problem:** Early AI tools at the hospital, such as record-drafting assistants, were accurate but sat outside doctors' working interfaces and saw low sustained use. Medical record coding and clinical trial eligibility review were time-consuming, and as the number of AI agents grew into the hundreds the hospital needed unified governance.
+
+**Workflow & architecture:** The hospital's information center connected a data middle platform and an AI middle platform, embedded AI into the electronic medical record system with one-click insertion and human confirmation, and built a hospital-level AI platform (using Pingkai Loop as runtime and orchestration layer) to manage models, tools, knowledge and agents with identity, permissions and audit. In 2025 it redesigned the medical records system and checking process so the coding tool shows recommended ICD codes alongside the original text that supports them. A clinical trial enrollment review agent combines database queries, rule checkers and multi-time-window data extraction to reduce model guessing and keep evidence, with human review for high-risk tasks.
+
+**Tools & models used:**
+
+- Hospital AI middle platform and data middle platform
+- Intelligent ICD coding with source-text evidence
+- Clinical trial enrollment review agent
+- Agent runtime and orchestration platform (Pingkai Loop)
+
+**Verified results:**
+
+- In 2026, ICD coding time per medical record fell from about 30 minutes to 5–6 minutes, with accuracy also improving.
+- The clinical trial enrollment review agent reached 98.4% correctness in evaluation and blocked one ineligible participant the day after launch.
+- In multidisciplinary team (MDT) care, AI-assisted workflows shortened average decision time to 2 days, with a treatment plan execution rate above 90%.
+
+**Lessons learned:**
+
+- AI tools outside clinicians' working screens saw low use; embedding them into the EMR made them stick.
+- Algorithm gains only became job efficiency once the interface, evidence display and review process were redesigned together.
+
+**Primary sources:**
+
+- [China Economic Times Online — Sun Yat-sen University Cancer Center's hospital-wide AI practice (Chinese)](https://www.cet.com.cn/cms/show-10691377.html)
 
 ### WADIZ: WADIZ Cuts Crowdfunding Project Publication Time 79% with AI Monitoring
 
