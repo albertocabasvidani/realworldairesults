@@ -1,6 +1,6 @@
 # Real World AI Results
 
-> A curated directory of 109 verified, primary-source case studies from 106 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
+> A curated directory of 117 verified, primary-source case studies from 114 companies and public organizations, explaining in detail how they improved their processes with AI: initial problem, workflow and architecture, tools and models, verified results, and lessons learned.
 
 Base URL: https://realworldairesults.com/
 
@@ -9,7 +9,7 @@ Key facts:
 - Every case study is based on primary sources published by the organizations themselves (company engineering blogs, official public-body reports and press releases, founder or team write-ups, official technical reports, verified builder threads).
 - Every metric is extracted directly from the linked primary source; nothing is estimated or invented.
 - Each case study page opens with an "At a Glance" summary and ends with a citation block linking to the primary source.
-- Language: English. Latest primary source date: 2027-01-01.
+- Language: English. Latest primary source date: 2027-01-02.
 - Full Markdown digest of all case studies: https://realworldairesults.com/llms-full.txt
 
 ## Sectors
@@ -19,25 +19,26 @@ Key facts:
 - [Consumer & Media AI Case Studies](https://realworldairesults.com/sectors/consumer-and-media/): 11 case studies
 - [Cybersecurity AI Case Studies](https://realworldairesults.com/sectors/cybersecurity/): 3 case studies
 - [Developer Tools & Cloud AI Case Studies](https://realworldairesults.com/sectors/developer-tools-and-cloud/): 15 case studies
-- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 9 case studies
+- [E-Commerce & Retail AI Case Studies](https://realworldairesults.com/sectors/e-commerce-and-retail/): 10 case studies
 - [Enterprise Software & SaaS AI Case Studies](https://realworldairesults.com/sectors/enterprise-software-and-saas/): 15 case studies
 - [Finance & Fintech AI Case Studies](https://realworldairesults.com/sectors/finance-and-fintech/): 13 case studies
 - [Hardware & Automotive AI Case Studies](https://realworldairesults.com/sectors/hardware-and-automotive/): 2 case studies
-- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 5 case studies
+- [Healthcare AI Case Studies](https://realworldairesults.com/sectors/healthcare/): 6 case studies
 - [IT Services & Agencies AI Case Studies](https://realworldairesults.com/sectors/it-services-and-agencies/): 7 case studies
 - [Legal Services AI Case Studies](https://realworldairesults.com/sectors/legal-services/): 1 case study
 - [Logistics & Transportation AI Case Studies](https://realworldairesults.com/sectors/logistics-and-transportation/): 2 case studies
-- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 8 case studies
-- [Public Sector & Government AI Case Studies](https://realworldairesults.com/sectors/public-sector-and-government/): 9 case studies
-- [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 4 case studies
+- [Manufacturing AI Case Studies](https://realworldairesults.com/sectors/manufacturing/): 10 case studies
+- [Public Sector & Government AI Case Studies](https://realworldairesults.com/sectors/public-sector-and-government/): 11 case studies
+- [Real Estate & Hospitality AI Case Studies](https://realworldairesults.com/sectors/real-estate-and-hospitality/): 1 case study
+- [Telecom & Infrastructure AI Case Studies](https://realworldairesults.com/sectors/telecom-and-infrastructure/): 5 case studies
 
 ## Departments
 
-- [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 1 case study
+- [AI Case Studies in Customer Support](https://realworldairesults.com/departments/customer-support/): 3 case studies
 - [AI Case Studies in Data & Analytics](https://realworldairesults.com/departments/data-and-analytics/): 1 case study
 - [AI Case Studies in Finance & Back Office](https://realworldairesults.com/departments/finance-and-back-office/): 11 case studies
 - [AI Case Studies in Marketing & Sales](https://realworldairesults.com/departments/marketing-and-sales/): 11 case studies
-- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 40 case studies
+- [AI Case Studies in Operations & Cross-Team](https://realworldairesults.com/departments/operations-and-cross-team/): 46 case studies
 - [AI Case Studies in Research & R&D](https://realworldairesults.com/departments/research-and-r-and-d/): 6 case studies
 - [AI Case Studies in Security & IT Operations](https://realworldairesults.com/departments/security-and-it-operations/): 8 case studies
 - [AI Case Studies in Software Engineering](https://realworldairesults.com/departments/software-engineering/): 31 case studies
@@ -48,6 +49,42 @@ Key facts:
 - [AI Agents in Production: Real-World Examples and Results](https://realworldairesults.com/ai-agents-in-production/): 16 case studies. Real examples of AI agents in production across software engineering, finance, IT, customer service, and operations, with workflows, safeguards, and verified results.
 
 ## Case studies (full summaries)
+
+### SP Samhwa: SP Samhwa Cuts Paint Color Matching from Over 90 Minutes to Under 5 with AutoColor AI
+
+- Page: https://realworldairesults.com/cases/sp-samhwa-autocolor-ai-paint-color-matching/
+- Company: SP Samhwa
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2027-01-02
+- Tags: manufacturing, paint, color-matching, formulation, south-korea
+
+**Summary:** South Korean paint maker SP Samhwa launched AutoColor AI in September 2026, a system that automatically calculates the optimal paint mixing ratio for a target color. According to the company, finding a new color formula used to take more than 90 minutes on average and now takes 5 minutes or less.
+
+**Verified key outcome:** New color formula found in 5 minutes or less, versus over 90 minutes on average
+
+**Initial problem:** To find the mixing ratio for a new color, staff had to mix paints, apply them, wait for them to dry and then check the color, a trial-and-error loop that took over 90 minutes on average.
+
+**Workflow & architecture:** SP Samhwa combined AI with the data and know-how of its computerized automatic color-matching system 'AutoColor System', introduced in the early 2000s. The resulting AutoColor AI automatically calculates the optimal mixing ratio of paints to reproduce a target color.
+
+**Tools & models used:**
+
+- AutoColor AI (AI paint formulation)
+- AutoColor System historical color-matching data
+
+**Verified results:**
+
+- Finding a new color mixing ratio, which previously took more than 90 minutes on average, now takes 5 minutes or less, according to the company.
+
+**Lessons learned:**
+
+- Two decades of data from an existing computerized color-matching system gave the AI a strong starting point.
+- Replacing a physical mix-paint-dry-check loop with prediction removes most of the waiting time from the process.
+
+**Primary sources:**
+
+- [Seoul Economic Daily (서울경제) — Paint makers compete on AI color matching (Korean)](https://www.sedaily.com/article/20133353)
 
 ### GS Shop (GS Retail): GS Shop Halves AR Studio Production Time for TV Shopping Broadcasts with an In-House AI Agent
 
@@ -86,6 +123,43 @@ Key facts:
 **Primary sources:**
 
 - [Newsis — Retailers reshape operations with AI to cut costs (Korean)](https://www.newsis.com/view/NISX20261231_0003931821)
+
+### Lowe's: A Lowe's Military Recruiter Coordinates 13 AI Assistants and Reports Saving Two Hours a Day
+
+- Page: https://realworldairesults.com/cases/lowes-recruiter-13-ai-assistants/
+- Company: Lowe's
+- Sector: E-Commerce & Retail (https://realworldairesults.com/sectors/e-commerce-and-retail/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2027-01-01
+- Tags: retail, recruiting, human-resources, ai-assistants, multi-agent, human-in-the-loop
+
+**Summary:** Tenesha Wells, a military recruiter at Lowe's, built a team of 13 AI assistants coordinated by a 'chief of staff' assistant, seven of them for work such as candidate sourcing and data analysis. She says her AI workflows give her back two hours every workday; the figure is self-reported and Lowe's has not confirmed it.
+
+**Verified key outcome:** Two hours saved per workday (self-reported by the recruiter)
+
+**Initial problem:** Recruiting military talent involves repetitive work: building dashboards, writing the search strings used to find candidates, organizing candidate intake and coordinating first phone screens.
+
+**Workflow & architecture:** Wells was an early tester of Lowe's internal 'Chat' tool and took AI training through LowesU, the company's learning program. She set up 13 named AI assistants with job titles: seven for work (including a military talent strategist, a recruiting specialist, a data analyst, and assistants for the SkillBridge program, talent research, executive communications and her professional brand) and six for personal tasks, all coordinated by a chief-of-staff assistant. She uses them to build dashboards, write candidate search strings, organize intake and coordinate prescreens. Her chart states that external actions require her approval and that decision making is human-led.
+
+**Tools & models used:**
+
+- Lowe's internal Chat AI tool
+- 13 AI assistants coordinated by a chief-of-staff assistant
+- LowesU AI training
+
+**Verified results:**
+
+- Wells says her AI workflows give her back two hours every workday, which she estimates at up to 520 hours a year; she did not explain how she measured it, and Lowe's has not confirmed the figure.
+
+**Lessons learned:**
+
+- Giving each assistant a narrow role and a coordinating assistant on top makes a personal multi-agent setup manageable.
+- Keeping external actions behind human approval keeps AI close to, but outside of, hiring decisions.
+
+**Primary sources:**
+
+- [AIM Media House (Deployed) — The Lowe's recruiter who made herself CEO of 13 AI assistants](https://aimmediahouse.com/retail/the-lowes-recruiter-who-made-herself-ceo-of-13-ai-assistants)
 
 ### Manifest Law: Manifest Law Cuts Work Visa Preparation from 4 Hours to About 20 Minutes with Its AI Agent Team Stella
 
@@ -159,6 +233,122 @@ Key facts:
 
 - [Edaily — AI trained on skilled workers' experience cut defects 60% (Korean)](https://www.edaily.co.kr/News/Read?newsId=01374326648593456&mediaCodeNo=257)
 
+### TIM Brasil: TIM Brasil's AI Billing Agent Cuts Average Handling Time by 86% Versus Human Interactions
+
+- Page: https://realworldairesults.com/cases/tim-brasil-ai-billing-agent/
+- Company: TIM Brasil
+- Sector: Telecom & Infrastructure (https://realworldairesults.com/sectors/telecom-and-infrastructure/)
+- Department: Customer Support (https://realworldairesults.com/departments/customer-support/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2027-01-01
+- Tags: telecom, customer-service, ai-agents, billing, call-center, predictive-maintenance, brazil
+
+**Summary:** Brazilian mobile operator TIM Brasil uses AI agents in its billing and collection customer journeys and for predictive network maintenance. CEO Alberto Griselli said on the third-quarter 2026 results call that the billing agent reduces average handling time by 86% compared with human interactions.
+
+**Verified key outcome:** Average handling time on billing queries cut by 86% versus human interactions
+
+**Initial problem:** Customer care for billing and collection, and routine network maintenance, are large operating cost items for a telecom operator, with call center operating expenses tied to how long each interaction takes.
+
+**Workflow & architecture:** TIM deployed AI agents to support customer billing and collection journeys and uses AI agents for predictive network maintenance. The billing agent handles customer billing queries that previously went to human call center staff.
+
+**Tools & models used:**
+
+- AI billing and collection agents
+- AI agents for predictive network maintenance
+
+**Verified results:**
+
+- The billing agent reduces average handling time by 86% compared with human interactions, according to CEO Alberto Griselli.
+- The company links these AI agents to lower call center operating expenses and faster resolution of customer requests.
+
+**Lessons learned:**
+
+- High-volume, well-defined journeys such as billing questions are a natural first target for customer service AI agents.
+- Comparing agent handling time directly with human interactions gives a clear operating metric for call center automation.
+
+**Primary sources:**
+
+- [The Motley Fool — TIM: 3 key takeaways for long-term investors (Q3 2026 earnings call)](https://www.fool.com/earnings/takeaways/2027/01/01/tim-3-key-takeaways-for-long-term-investors/)
+
+### AIMATICS: AI Vision Inspection Cuts New-Product Setup from 72 to 4 Hours on an Electronics Line in Vietnam
+
+- Page: https://realworldairesults.com/cases/aimatics-aim-t1-ai-vision-inspection-vietnam/
+- Company: AIMATICS
+- Sector: Manufacturing (https://realworldairesults.com/sectors/manufacturing/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: manufacturing, quality-control, computer-vision, visual-inspection, few-shot, electronics, vietnam
+
+**Summary:** AIMATICS deployed its AI vision inspection platform AIM-T1 on a connector assembly line at the Vietnam plant of a major Korean electronics company (not named). Setup time for inspecting a new product fell from 72 to 4 hours, line productivity rose 26%, and the defect escape rate stayed below 0.001%, figures the company says the customer verified.
+
+**Verified key outcome:** New-product inspection setup cut from 72 to 4 hours (about 94%), line productivity up 26%
+
+**Initial problem:** In electronics parts, product cycles are getting shorter and visual inspection needs new criteria whenever a product's shape or specifications change. Rule-based inspection misses complex defects outside preset criteria, and typical AI inspection requires collecting and labeling images of each new product and retraining the model.
+
+**Workflow & architecture:** AIM-T1 builds an inspection model for a new product from just 3–5 good samples registered as references, and on-site workers can handle labeling, training and optimization without AI engineers. It uses liquid lens and focus stacking to produce sharp images of parts at different heights, keeps learning from production data, and integrates with the manufacturing execution system (MES) to manage product-specific inspection histories. It was deployed in a connector assembly process at the customer's plant in Vietnam.
+
+**Tools & models used:**
+
+- AIMATICS AIM-T1 AI vision inspection platform
+- Few-shot inspection models from 3–5 good samples
+- Liquid lens and focus stacking imaging
+- MES integration
+
+**Verified results:**
+
+- Setup time for a new product inspection environment fell from 72 hours to 4 hours, about 94% less.
+- Productivity on the production line increased by 26% after deployment.
+- On a line inspecting up to 75,000 products a day, the defect escape rate was below 0.001% and the overkill rate (good products flagged as defective) was 3.1%; the company says both metrics were verified by the customer.
+
+**Lessons learned:**
+
+- Few-shot models built from a handful of good samples fit production lines with frequent product changes better than models that need large labeled datasets.
+- Letting on-site workers train and tune models removes the dependency on scarce AI engineers.
+
+**Primary sources:**
+
+- [VentureSquare — AIMATICS cuts new product inspection setup from 72 hours to 4 with AI](https://www.venturesquare.net/en/1141295/)
+
+### Dalin Tzu Chi Hospital: Dalin Tzu Chi Hospital Saves Up to 80% of Nursing Data-Entry Time with AI
+
+- Page: https://realworldairesults.com/cases/dalin-tzu-chi-hospital-ai-smart-healthcare-brain/
+- Company: Dalin Tzu Chi Hospital
+- Sector: Healthcare (https://realworldairesults.com/sectors/healthcare/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: healthcare, hospital, nursing, computer-vision, speech-recognition, generative-ai, taiwan
+
+**Summary:** Dalin Tzu Chi Hospital in Chiayi, Taiwan, built an AI platform that connects registration, clinical records and home health monitoring. Nurses photograph blood pressure monitors and the AI reads and records the values, and AI also helps write nursing records; the hospital reports time savings of up to 80% on these tasks.
+
+**Verified key outcome:** Up to 80% of task time saved on data entry such as recording blood pressure readings
+
+**Initial problem:** Elderly patients often wandered hospital corridors with stacks of paperwork looking for where to go, while doctors spent a lot of time looking up data and writing records. Nurses manually entered readings such as blood pressure values into the system.
+
+**Workflow & architecture:** The hospital's Smart Healthcare Innovation Center developed an 'always-on sensing smart healthcare brain' that links the patient journey before, during and after a visit, across departments and at home. Older patients can register by voice, including in Taiwanese Hokkien. When a nurse photographs a blood pressure monitor, AI recognizes the values and enters them into the record system; generative AI also assists with writing nursing records. According to the award judges, the platform combines voice sensing, hospital information system APIs and generative AI decision support in an end-to-end loop from medical records to medication, supporting outpatient, emergency and inpatient care.
+
+**Tools & models used:**
+
+- Voice registration with Taiwanese speech recognition
+- AI recognition of blood pressure monitor readings from photos
+- Generative AI for nursing documentation
+- Hospital information system APIs
+
+**Verified results:**
+
+- Automatically recognizing and recording values such as blood pressure readings saves up to 80% of the working time for these tasks, according to the report.
+- The platform won the 23rd National Innovation Award (academic and research innovation category), the hospital's first win of the award.
+
+**Lessons learned:**
+
+- The project started from real front-line needs: changing the model from 'people searching for information' to information reaching people at each care stage.
+- The team frames AI as removing repetitive administrative work so clinicians have more time for patients, not as replacing staff.
+
+**Primary sources:**
+
+- [United Daily News (聯合報) — Dalin Tzu Chi Hospital's AI healthcare platform wins National Innovation Award (Chinese)](https://udn.com/news/story/7326/9972503)
+
 ### Federal Aviation Administration (FAA): FAA's SMART AI Tool Reroutes 1,000+ Flights, Saving Passengers an Average of 12 Minutes
 
 - Page: https://realworldairesults.com/cases/faa-smart-ai-airspace-congestion-prediction/
@@ -199,6 +389,43 @@ Key facts:
 
 - [FAA — Transportation Department signs deal with Air Space Intelligence as SMART helps reduce flight delays](https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart)
 - [iThome — FAA uses AI to reroute over 1,000 flights (Chinese)](https://www.ithome.com.tw/news/181861)
+
+### Hayden Laverty's vacation rental business (Stay Portland): AI Handles 88% of Guest Messages Across Nearly 300 Vacation Rentals, Saving About $15k a Month
+
+- Page: https://realworldairesults.com/cases/hayden-laverty-vacation-rental-ai-guest-communications/
+- Company: Hayden Laverty's vacation rental business (Stay Portland)
+- Sector: Real Estate & Hospitality (https://realworldairesults.com/sectors/real-estate-and-hospitality/)
+- Department: Customer Support (https://realworldairesults.com/departments/customer-support/)
+- Impact area: Customer, Sales & Marketing
+- Primary source date: 2026-12-31
+- Tags: hospitality, vacation-rentals, guest-communications, customer-support, small-business
+
+**Summary:** Hayden Laverty, whose X profile lists Stay Portland among his real estate, hospitality and retail businesses, spent 2026 implementing AI in his own companies. AI now handles 88% of guest communications across nearly 300 vacation rentals, the team answering messages went from 9 people to 2, saving about $15,000 a month, and the communication rating rose from 4.90 to 4.97.
+
+**Verified key outcome:** Guest messaging team cut from 9 to 2 people, saving ~$15k/month, with rating up from 4.90 to 4.97
+
+**Initial problem:** Guest communications across a portfolio of nearly 300 vacation rentals required a team of 9 people answering messages.
+
+**Workflow & architecture:** During 2026 Laverty implemented AI across his own businesses, giving AI the bulk of guest communications for the vacation rental portfolio while a smaller human team handles the remaining messages.
+
+**Tools & models used:**
+
+- AI guest messaging
+
+**Verified results:**
+
+- AI handles 88% of guest communications across nearly 300 vacation rentals.
+- The number of people answering messages went from 9 to 2, saving about $15,000 per month.
+- The communication rating increased from 4.90 to 4.97 over the same period.
+
+**Lessons learned:**
+
+- Guest messaging in short-term rentals is repetitive enough for AI to take most of it without hurting guest satisfaction.
+- Tracking the guest communication rating alongside cost savings shows whether automation is degrading the service.
+
+**Primary sources:**
+
+- [Hayden Laverty on X — AI across his businesses in 2026](https://x.com/HaydenLaverty/status/2138695360759595103)
 
 ### Israel Ministry of Finance: Israel's Ministry of Finance Cuts Tax Revenue Forecast Errors by up to 40% with AI
 
@@ -275,6 +502,85 @@ Key facts:
 **Primary sources:**
 
 - [VentureSquare — Farm log entries from 10 minutes to 31 seconds: Jeju Mieden Farm wins two small business AI awards](https://www.venturesquare.net/1141293/)
+
+### Korea Land & Housing Corporation (LH): Korea Land & Housing Corporation Cuts Apartment Heating Costs by 10.4% with AI Demand Prediction
+
+- Page: https://realworldairesults.com/cases/lh-ai-heating-demand-prediction/
+- Company: Korea Land & Housing Corporation (LH)
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: public-sector, public-housing, energy-efficiency, demand-forecasting, predictive-maintenance, south-korea
+
+**Summary:** Korea Land & Housing Corporation (LH), South Korea's public housing agency, piloted an AI system that predicts heating demand in apartment complexes and adjusts the heat supplied. In a two-month pilot across 3,146 households, heating costs fell by an average of 10.4% compared with the same period a year earlier.
+
+**Verified key outcome:** Heating costs down 10.4% on average across 3,146 households in a two-month pilot
+
+**Initial problem:** Heating systems in apartment complexes mainly set supply temperature based on outdoor temperature. Even when residents adjusted the temperature in their homes, the heat supplied to the complex could exceed actual demand, wasting energy.
+
+**Workflow & architecture:** From October 2026 LH ran an 'AI-based heating demand prediction and control system' for two months in two district-heated apartment complexes in the Seoul metropolitan area. The system uses AI to analyze per-household heating use, weather data and equipment operating data, predicts heating demand and adjusts the heat supply accordingly. It also includes AI-based sensor anomaly detection to spot signs of equipment failure before breakdowns.
+
+**Tools & models used:**
+
+- AI heating demand prediction and control system
+- Per-household heating usage, weather and equipment data
+- AI sensor anomaly detection
+
+**Verified results:**
+
+- Heating costs in the two complexes fell by an average of 10.4% compared with the same period the previous year (9.7% and 12.5% respectively).
+- LH estimates annual savings of about KRW 118 million across the two complexes, roughly KRW 37,500 per household per year.
+- LH plans to extend the technology step by step, starting with newly built apartment complexes, and to develop a standard operating approach from the pilot data.
+
+**Lessons learned:**
+
+- Controlling supply from predicted household demand, rather than outdoor temperature alone, removed over-supply of heat.
+- The same data pipeline also supports predictive maintenance through sensor anomaly detection.
+
+**Primary sources:**
+
+- [Bridge Economy (브릿지경제) — LH predicts apartment heating demand with AI (Korean)](https://www.viva100.com/article/20261231500252)
+
+### Miaoli County Government: Miaoli County Cuts Official Document Handling from 30 to 5 Minutes with On-Premises Generative AI
+
+- Page: https://realworldairesults.com/cases/miaoli-county-ai-official-document-system/
+- Company: Miaoli County Government
+- Sector: Public Sector & Government (https://realworldairesults.com/sectors/public-sector-and-government/)
+- Department: Operations & Cross-Team (https://realworldairesults.com/departments/operations-and-cross-team/)
+- Impact area: Internal Operations
+- Primary source date: 2026-12-31
+- Tags: public-sector, local-government, generative-ai, document-drafting, on-premises, taiwan
+
+**Summary:** Miaoli County Government in Taiwan launched an on-premises generative AI system for official documents, built on more than 1.02 million past document templates. According to the county, average handling time per document fell from 30 to 5 minutes, and automatic routing to the right office was 93% accurate in a test on 5,000 documents.
+
+**Verified key outcome:** Average handling time per official document cut from 30 to 5 minutes
+
+**Initial problem:** County staff spent a lot of time on repetitive paperwork: drafting official documents, checking typos and formatting, and manually routing each document to the responsible office, a step that took minutes per document. Documents with errors were sent back, adding rework.
+
+**Workflow & architecture:** The county, which set up a Department of Digital Research and Evaluation in March 2026, deployed a locally hosted (on-premises) generative AI document system together with a one-stop digital document toolbox, and signed an MOU with software company 叡揚資訊 (Galaxy Software Services). The system draws on more than 1.02 million historical document templates and offers four core functions: smart template retrieval, AI document generation, smart routing to offices, and automatic error correction. Through a conversational assistant, staff describe the business situation and need, and the system produces a first draft and checks typos and formatting in real time.
+
+**Tools & models used:**
+
+- On-premises generative AI official document system
+- Conversational document assistant
+- Smart document routing
+- Automatic typo and format checking
+
+**Verified results:**
+
+- Average handling time per official document fell from 30 minutes to 5 minutes after introducing AI-generated documents, according to the county.
+- In a test on 5,000 documents, smart routing was 93% accurate and cut a manual step that took minutes to a few seconds.
+- Based on about 160,000 documents a year, the county estimates savings of over 67,000 hours, equal to 8,400 working days, the workload of 34 staff and NT$26.5 million in administrative costs per year.
+
+**Lessons learned:**
+
+- Grounding drafts in a large archive of the organization's own past documents lets generative AI match local formats and conventions.
+- Running the model on the county's own servers kept official documents in-house while still automating drafting, checking and routing.
+
+**Primary sources:**
+
+- [China Review News Agency (中評社) — Miaoli launches Taiwan's first AI official document system (Chinese)](https://www.crntt.tw/articles/510000000000645)
 
 ### TAMKO Building Products: TAMKO Uses Claude to Cut Production Line Restarts 95% and Avoid a $60 Million Factory
 

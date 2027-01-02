@@ -6,7 +6,17 @@
     <atom:link href="https://realworldairesults.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified, primary-source case studies on how companies and public organizations improve their processes with AI.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>SP Samhwa: SP Samhwa Cuts Paint Color Matching from Over 90 Minutes to Under 5 with AutoColor AI</title>
+      <link>https://realworldairesults.com/cases/sp-samhwa-autocolor-ai-paint-color-matching/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/sp-samhwa-autocolor-ai-paint-color-matching/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>South Korean paint maker SP Samhwa launched AutoColor AI in September 2026, a system that automatically calculates the optimal paint mixing ratio for a target color. According to the company, finding a new color formula used to take more than 90 minutes on average and now takes 5 minutes or less. Verified key outcome: New color formula found in 5 minutes or less, versus over 90 minutes on average. Primary source: https://www.sedaily.com/article/20133353</description>
+    </item>
     <item>
       <title>GS Shop (GS Retail): GS Shop Halves AR Studio Production Time for TV Shopping Broadcasts with an In-House AI Agent</title>
       <link>https://realworldairesults.com/cases/gs-shop-ai-agent-ar-studio-production/</link>
@@ -16,6 +26,16 @@
       <category>E-Commerce &amp; Retail</category>
       <category>Operations &amp; Cross-Team</category>
       <description>South Korean TV home-shopping channel GS Shop uses an AI agent it developed in-house to build 3D sets for its broadcasts. The agent operates professional video production software directly and cut the average time to build an augmented reality (AR) studio from 20 days to 10. Verified key outcome: Average AR studio production time cut 50%, from 20 days to 10 days. Primary source: https://www.newsis.com/view/NISX20261231_0003931821</description>
+    </item>
+    <item>
+      <title>Lowe&apos;s: A Lowe&apos;s Military Recruiter Coordinates 13 AI Assistants and Reports Saving Two Hours a Day</title>
+      <link>https://realworldairesults.com/cases/lowes-recruiter-13-ai-assistants/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/lowes-recruiter-13-ai-assistants/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>E-Commerce &amp; Retail</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Tenesha Wells, a military recruiter at Lowe&apos;s, built a team of 13 AI assistants coordinated by a &apos;chief of staff&apos; assistant, seven of them for work such as candidate sourcing and data analysis. She says her AI workflows give her back two hours every workday; the figure is self-reported and Lowe&apos;s has not confirmed it. Verified key outcome: Two hours saved per workday (self-reported by the recruiter). Primary source: https://aimmediahouse.com/retail/the-lowes-recruiter-who-made-herself-ceo-of-13-ai-assistants</description>
     </item>
     <item>
       <title>Manifest Law: Manifest Law Cuts Work Visa Preparation from 4 Hours to About 20 Minutes with Its AI Agent Team Stella</title>
@@ -38,6 +58,36 @@
       <description>At its Gwangyang plant, South Korean stainless steel pipe maker Seongwon uses an AI system that tracks the weld seam in real time and analyzes seam movement and equipment position to detect quality anomalies, a check that used to depend on operators&apos; eyes and experience. The surface defect rate fell from 3% to 1.2%. Verified key outcome: Surface defect rate down 60%, from 3% to 1.2%. Primary source: https://www.edaily.co.kr/News/Read?newsId=01374326648593456&amp;mediaCodeNo=257</description>
     </item>
     <item>
+      <title>TIM Brasil: TIM Brasil&apos;s AI Billing Agent Cuts Average Handling Time by 86% Versus Human Interactions</title>
+      <link>https://realworldairesults.com/cases/tim-brasil-ai-billing-agent/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/tim-brasil-ai-billing-agent/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Telecom &amp; Infrastructure</category>
+      <category>Customer Support</category>
+      <description>Brazilian mobile operator TIM Brasil uses AI agents in its billing and collection customer journeys and for predictive network maintenance. CEO Alberto Griselli said on the third-quarter 2026 results call that the billing agent reduces average handling time by 86% compared with human interactions. Verified key outcome: Average handling time on billing queries cut by 86% versus human interactions. Primary source: https://www.fool.com/earnings/takeaways/2027/01/01/tim-3-key-takeaways-for-long-term-investors/</description>
+    </item>
+    <item>
+      <title>AIMATICS: AI Vision Inspection Cuts New-Product Setup from 72 to 4 Hours on an Electronics Line in Vietnam</title>
+      <link>https://realworldairesults.com/cases/aimatics-aim-t1-ai-vision-inspection-vietnam/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/aimatics-aim-t1-ai-vision-inspection-vietnam/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Manufacturing</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>AIMATICS deployed its AI vision inspection platform AIM-T1 on a connector assembly line at the Vietnam plant of a major Korean electronics company (not named). Setup time for inspecting a new product fell from 72 to 4 hours, line productivity rose 26%, and the defect escape rate stayed below 0.001%, figures the company says the customer verified. Verified key outcome: New-product inspection setup cut from 72 to 4 hours (about 94%), line productivity up 26%. Primary source: https://www.venturesquare.net/en/1141295/</description>
+    </item>
+    <item>
+      <title>Dalin Tzu Chi Hospital: Dalin Tzu Chi Hospital Saves Up to 80% of Nursing Data-Entry Time with AI</title>
+      <link>https://realworldairesults.com/cases/dalin-tzu-chi-hospital-ai-smart-healthcare-brain/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/dalin-tzu-chi-hospital-ai-smart-healthcare-brain/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Healthcare</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Dalin Tzu Chi Hospital in Chiayi, Taiwan, built an AI platform that connects registration, clinical records and home health monitoring. Nurses photograph blood pressure monitors and the AI reads and records the values, and AI also helps write nursing records; the hospital reports time savings of up to 80% on these tasks. Verified key outcome: Up to 80% of task time saved on data entry such as recording blood pressure readings. Primary source: https://udn.com/news/story/7326/9972503</description>
+    </item>
+    <item>
       <title>Federal Aviation Administration (FAA): FAA&apos;s SMART AI Tool Reroutes 1,000+ Flights, Saving Passengers an Average of 12 Minutes</title>
       <link>https://realworldairesults.com/cases/faa-smart-ai-airspace-congestion-prediction/</link>
       <guid isPermaLink="true">https://realworldairesults.com/cases/faa-smart-ai-airspace-congestion-prediction/</guid>
@@ -46,6 +96,16 @@
       <category>Public Sector &amp; Government</category>
       <category>Operations &amp; Cross-Team</category>
       <description>The U.S. Federal Aviation Administration uses SMART, an AI-assisted tool developed with Air Space Intelligence, to anticipate airspace congestion and recommend flight-plan changes. Since rollout it has helped reroute more than 1,000 flights, saving nearly 131,000 passengers an average of 12 minutes and nearly 100 gallons of fuel per flight. Verified key outcome: 1,000+ flights rerouted, average 12 minutes saved and nearly 100 gallons of fuel saved per flight. Primary source: https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart , https://www.ithome.com.tw/news/181861</description>
+    </item>
+    <item>
+      <title>Hayden Laverty&apos;s vacation rental business (Stay Portland): AI Handles 88% of Guest Messages Across Nearly 300 Vacation Rentals, Saving About $15k a Month</title>
+      <link>https://realworldairesults.com/cases/hayden-laverty-vacation-rental-ai-guest-communications/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/hayden-laverty-vacation-rental-ai-guest-communications/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Real Estate &amp; Hospitality</category>
+      <category>Customer Support</category>
+      <description>Hayden Laverty, whose X profile lists Stay Portland among his real estate, hospitality and retail businesses, spent 2026 implementing AI in his own companies. AI now handles 88% of guest communications across nearly 300 vacation rentals, the team answering messages went from 9 people to 2, saving about $15,000 a month, and the communication rating rose from 4.90 to 4.97. Verified key outcome: Guest messaging team cut from 9 to 2 people, saving ~$15k/month, with rating up from 4.90 to 4.97. Primary source: https://x.com/HaydenLaverty/status/2138695360759595103</description>
     </item>
     <item>
       <title>Israel Ministry of Finance: Israel&apos;s Ministry of Finance Cuts Tax Revenue Forecast Errors by up to 40% with AI</title>
@@ -66,6 +126,26 @@
       <category>Agriculture</category>
       <category>Operations &amp; Cross-Team</category>
       <description>With support from the Jeju Center for Creative Economy &amp; Innovation, Jeju Mieden Farm adopted an AI farm management assistant that turns spoken descriptions of farm work into log entries. Recording an entry fell from about 10 minutes to an average of 31 seconds. Verified key outcome: Farm log entry time reduced about 95%, from about 10 minutes to an average of 31 seconds. Primary source: https://www.venturesquare.net/1141293/</description>
+    </item>
+    <item>
+      <title>Korea Land &amp; Housing Corporation (LH): Korea Land &amp; Housing Corporation Cuts Apartment Heating Costs by 10.4% with AI Demand Prediction</title>
+      <link>https://realworldairesults.com/cases/lh-ai-heating-demand-prediction/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/lh-ai-heating-demand-prediction/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Korea Land &amp; Housing Corporation (LH), South Korea&apos;s public housing agency, piloted an AI system that predicts heating demand in apartment complexes and adjusts the heat supplied. In a two-month pilot across 3,146 households, heating costs fell by an average of 10.4% compared with the same period a year earlier. Verified key outcome: Heating costs down 10.4% on average across 3,146 households in a two-month pilot. Primary source: https://www.viva100.com/article/20261231500252</description>
+    </item>
+    <item>
+      <title>Miaoli County Government: Miaoli County Cuts Official Document Handling from 30 to 5 Minutes with On-Premises Generative AI</title>
+      <link>https://realworldairesults.com/cases/miaoli-county-ai-official-document-system/</link>
+      <guid isPermaLink="true">https://realworldairesults.com/cases/miaoli-county-ai-official-document-system/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Alberto Cabas Vidani</dc:creator>
+      <category>Public Sector &amp; Government</category>
+      <category>Operations &amp; Cross-Team</category>
+      <description>Miaoli County Government in Taiwan launched an on-premises generative AI system for official documents, built on more than 1.02 million past document templates. According to the county, average handling time per document fell from 30 to 5 minutes, and automatic routing to the right office was 93% accurate in a test on 5,000 documents. Verified key outcome: Average handling time per official document cut from 30 to 5 minutes. Primary source: https://www.crntt.tw/articles/510000000000645</description>
     </item>
     <item>
       <title>TAMKO Building Products: TAMKO Uses Claude to Cut Production Line Restarts 95% and Avoid a $60 Million Factory</title>
